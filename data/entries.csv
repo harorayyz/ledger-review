@@ -1,0 +1,2001 @@
+entry_id,date,user,approver,account,amount,description
+JE00000,2026-09-16,carla,maria,6100 Rent,1998.92,Monthly rent ref 1773
+JE00001,2026-03-09,asha,john,6400 Travel,1214.72,Staff travel expense ref 9779
+JE00002,2026-09-21,carla,maria,6400 Travel,554.22,Staff travel expense ref 5502
+JE00003,2026-03-03,dev,john,6200 Utilities,2702.12,Utility bill ref 6794
+JE00004,2026-05-28,ben,maria,6300 Office Supplies,1472.92,Office supplies purchase ref 8990
+JE00005,2026-10-14,dev,maria,6100 Rent,945.87,Monthly rent ref 6684
+JE00006,2026-04-29,asha,john,6400 Travel,969.11,Staff travel expense ref 7100
+JE00007,2026-09-10,asha,maria,6400 Travel,1469.03,Staff travel expense ref 5200
+JE00008,2026-02-20,carla,john,6300 Office Supplies,6083.39,Office supplies purchase ref 4299
+JE00009,2026-05-18,ben,john,6500 Professional Fees,1795.04,Consulting invoice ref 4333
+JE00010,2026-03-05,ben,maria,6400 Travel,559.97,Staff travel expense ref 3971
+JE00011,2026-07-08,carla,john,6200 Utilities,1693.45,Utility bill ref 4933
+JE00012,2026-10-06,ben,john,6400 Travel,1203.93,Staff travel expense ref 9081
+JE00013,2026-03-28,carla,john,6200 Utilities,1887.73,Utility bill ref 2257
+JE00014,2026-01-02,dev,john,6500 Professional Fees,1817.16,Consulting invoice ref 5243
+JE00015,2026-04-02,dev,john,6400 Travel,657.8,Staff travel expense ref 5129
+JE00016,2026-02-17,asha,maria,6100 Rent,548.58,Monthly rent ref 6889
+JE00017,2026-10-13,carla,maria,6300 Office Supplies,1249.13,Office supplies purchase ref 7884
+JE00018,2026-07-03,asha,john,6300 Office Supplies,2068.7,Office supplies purchase ref 6424
+JE00019,2026-04-27,ben,john,6100 Rent,941.01,adj
+JE00020,2026-10-13,asha,maria,6500 Professional Fees,525.55,Consulting invoice ref 8700
+JE00021,2026-11-03,ben,maria,6200 Utilities,779.15,Utility bill ref 6956
+JE00022,2026-09-18,dev,john,6300 Office Supplies,856.22,Office supplies purchase ref 4761
+JE00023,2026-04-17,asha,maria,6500 Professional Fees,808.04,Consulting invoice ref 1204
+JE00024,2026-08-28,carla,maria,6400 Travel,753.31,Staff travel expense ref 9104
+JE00025,2026-11-10,asha,maria,6300 Office Supplies,1867.41,Office supplies purchase ref 7266
+JE00026,2026-05-07,asha,maria,6100 Rent,1028.88,Monthly rent ref 6464
+JE00027,2026-11-17,asha,maria,6200 Utilities,493.84,Utility bill ref 2061
+JE00028,2026-10-30,ben,john,6200 Utilities,9659.87,Utility bill ref 7877
+JE00029,2026-03-30,dev,maria,6500 Professional Fees,519.62,Consulting invoice ref 7451
+JE00030,2026-04-01,asha,maria,6400 Travel,836.12,Staff travel expense ref 2148
+JE00031,2026-08-24,asha,john,6300 Office Supplies,1326.35,Office supplies purchase ref 3753
+JE00032,2026-03-02,ben,john,6300 Office Supplies,1161.77,Office supplies purchase ref 5434
+JE00033,2026-08-10,ben,maria,6400 Travel,3949.81,Staff travel expense ref 6645
+JE00034,2026-08-05,carla,maria,6100 Rent,9941.11,Monthly rent ref 8081
+JE00035,2026-03-02,ben,maria,6100 Rent,1458.99,Monthly rent ref 3968
+JE00036,2026-02-04,asha,john,6400 Travel,657.34,Staff travel expense ref 3699
+JE00037,2026-11-26,carla,maria,6500 Professional Fees,1822.78,Consulting invoice ref 4121
+JE00038,2026-01-08,asha,john,6200 Utilities,486.65,Utility bill ref 5203
+JE00039,2026-01-22,asha,maria,6400 Travel,11283.42,Staff travel expense ref 5379
+JE00040,2026-11-10,asha,john,6300 Office Supplies,199.21,Office supplies purchase ref 8267
+JE00041,2026-11-13,ben,john,6200 Utilities,672.04,Utility bill ref 5685
+JE00042,2026-01-08,ben,john,6200 Utilities,1243.44,Utility bill ref 5884
+JE00043,2026-04-10,carla,maria,6100 Rent,743.19,Monthly rent ref 1977
+JE00044,2026-04-03,asha,john,6100 Rent,4511.31,Monthly rent ref 9447
+JE00045,2026-04-17,asha,john,6400 Travel,424.98,Staff travel expense ref 9243
+JE00046,2026-01-13,asha,john,6200 Utilities,6019.6,Utility bill ref 3789
+JE00047,2026-06-03,dev,john,6500 Professional Fees,2310.59,Consulting invoice ref 3853
+JE00048,2026-04-08,carla,john,6400 Travel,1061.45,Staff travel expense ref 9921
+JE00049,2026-03-03,asha,john,6500 Professional Fees,411.38,Consulting invoice ref 1404
+JE00050,2026-11-27,asha,asha,6500 Professional Fees,3878.77,Consulting invoice ref 8609
+JE00051,2026-03-17,dev,maria,6500 Professional Fees,3117.55,Consulting invoice ref 5669
+JE00052,2026-09-15,ben,john,6100 Rent,2657.21,Monthly rent ref 8975
+JE00053,2026-09-03,carla,maria,6100 Rent,411.75,Monthly rent ref 3361
+JE00054,2026-03-23,asha,maria,6500 Professional Fees,4354.36,Consulting invoice ref 9026
+JE00055,2026-09-07,asha,maria,6100 Rent,452.31,Monthly rent ref 6393
+JE00056,2026-04-14,dev,john,6200 Utilities,799.76,Utility bill ref 5493
+JE00057,2026-05-26,asha,john,6300 Office Supplies,3381.2,Office supplies purchase ref 1125
+JE00058,2026-02-13,asha,john,6200 Utilities,212.7,Utility bill ref 3668
+JE00059,2026-11-05,carla,john,6300 Office Supplies,543.2,Office supplies purchase ref 6229
+JE00060,2026-09-25,asha,john,6500 Professional Fees,379.51,Consulting invoice ref 8432
+JE00061,2026-05-26,asha,john,6100 Rent,744.46,Monthly rent ref 9347
+JE00062,2026-04-10,asha,maria,6500 Professional Fees,1686.64,Consulting invoice ref 3823
+JE00063,2026-06-24,ben,john,6500 Professional Fees,916.82,Consulting invoice ref 9322
+JE00064,2026-07-06,asha,john,6300 Office Supplies,460.58,Office supplies purchase ref 7509
+JE00065,2026-09-08,ben,maria,6100 Rent,4922.03,Monthly rent ref 9695
+JE00066,2026-11-09,carla,john,6100 Rent,340.1,Monthly rent ref 6708
+JE00067,2026-10-09,asha,john,6400 Travel,612.0,Staff travel expense ref 1982
+JE00068,2026-09-23,ben,maria,6200 Utilities,962.82,Utility bill ref 7885
+JE00069,2026-11-09,dev,john,6400 Travel,717.98,Staff travel expense ref 6427
+JE00070,2026-05-06,dev,maria,6100 Rent,1016.98,Monthly rent ref 9662
+JE00071,2026-04-02,ben,john,6500 Professional Fees,391.53,Consulting invoice ref 3230
+JE00072,2026-09-07,dev,john,6500 Professional Fees,11204.31,Consulting invoice ref 8933
+JE00073,2026-06-09,carla,maria,6100 Rent,4371.92,Monthly rent ref 2315
+JE00074,2026-04-14,dev,maria,6200 Utilities,2042.38,Utility bill ref 6386
+JE00075,2026-02-23,ben,john,6100 Rent,365.07,Monthly rent ref 2382
+JE00076,2026-01-08,carla,maria,6300 Office Supplies,1320.46,Office supplies purchase ref 8478
+JE00077,2026-05-25,carla,john,6100 Rent,1241.83,Monthly rent ref 7125
+JE00078,2026-04-16,dev,john,6500 Professional Fees,1096.71,Consulting invoice ref 8133
+JE00079,2026-06-29,asha,maria,6500 Professional Fees,10417.76,Consulting invoice ref 2633
+JE00080,2026-03-25,carla,john,6200 Utilities,1493.2,Utility bill ref 3540
+JE00081,2026-01-02,ben,john,6100 Rent,450.37,Monthly rent ref 5713
+JE00082,2026-10-06,asha,maria,6100 Rent,1610.2,Monthly rent ref 7203
+JE00083,2026-10-07,dev,john,6100 Rent,451.08,Monthly rent ref 9122
+JE00084,2026-09-24,carla,john,6200 Utilities,1143.64,Utility bill ref 6545
+JE00085,2026-09-03,asha,john,6400 Travel,1238.99,Staff travel expense ref 5824
+JE00086,2026-10-14,dev,maria,6500 Professional Fees,20000.0,Consulting invoice ref 7174
+JE00087,2026-03-25,ben,maria,6400 Travel,268.98,Staff travel expense ref 2257
+JE00088,2026-05-20,carla,maria,6100 Rent,321.47,Monthly rent ref 5544
+JE00089,2026-09-03,ben,maria,6200 Utilities,472.33,Utility bill ref 4414
+JE00090,2026-04-09,dev,john,6200 Utilities,1747.82,Utility bill ref 8686
+JE00091,2026-09-15,ben,maria,6300 Office Supplies,4425.54,Office supplies purchase ref 5818
+JE00092,2026-08-06,asha,john,6300 Office Supplies,865.01,Office supplies purchase ref 7895
+JE00093,2026-01-26,ben,maria,6400 Travel,427.24,Staff travel expense ref 7613
+JE00094,2026-08-20,carla,john,6300 Office Supplies,1160.17,Office supplies purchase ref 9571
+JE00095,2026-07-31,asha,john,6400 Travel,1967.7,Staff travel expense ref 7530
+JE00096,2026-11-09,carla,maria,6300 Office Supplies,429.4,Office supplies purchase ref 2524
+JE00097,2026-05-15,carla,maria,6500 Professional Fees,626.94,Consulting invoice ref 8042
+JE00098,2026-11-12,asha,maria,6500 Professional Fees,414.37,Consulting invoice ref 1451
+JE00099,2026-06-23,carla,maria,6100 Rent,2763.49,Monthly rent ref 2541
+JE00100,2026-07-10,ben,maria,6100 Rent,1398.97,Monthly rent ref 7549
+JE00101,2026-11-03,dev,john,6400 Travel,210.48,Staff travel expense ref 5428
+JE00102,2026-11-06,dev,maria,6100 Rent,309.43,Monthly rent ref 7490
+JE00103,2026-06-12,carla,john,6100 Rent,694.54,Monthly rent ref 4767
+JE00104,2026-08-12,carla,maria,6200 Utilities,1321.21,Utility bill ref 8353
+JE00105,2026-07-31,ben,john,6400 Travel,974.55,Staff travel expense ref 4277
+JE00106,2026-02-23,dev,maria,6200 Utilities,2440.26,Utility bill ref 5994
+JE00107,2026-09-03,ben,maria,6300 Office Supplies,604.94,Office supplies purchase ref 7566
+JE00108,2026-11-09,ben,john,6500 Professional Fees,2154.92,Consulting invoice ref 2259
+JE00109,2026-08-06,dev,maria,6200 Utilities,2150.5,Utility bill ref 7459
+JE00110,2026-02-10,ben,john,6300 Office Supplies,930.64,Office supplies purchase ref 2104
+JE00111,2026-06-09,carla,maria,6100 Rent,1195.48,Monthly rent ref 7174
+JE00112,2026-06-02,carla,john,6100 Rent,402.9,Monthly rent ref 9713
+JE00113,2026-04-16,ben,maria,6300 Office Supplies,1667.95,Office supplies purchase ref 3717
+JE00114,2026-09-17,carla,carla,6400 Travel,172.76,Staff travel expense ref 1397
+JE00115,2026-08-17,ben,john,6500 Professional Fees,1922.85,Consulting invoice ref 8531
+JE00116,2026-11-30,asha,john,6400 Travel,1224.87,Staff travel expense ref 6609
+JE00117,2026-08-17,dev,john,6100 Rent,624.07,Monthly rent ref 1260
+JE00118,2026-02-18,dev,john,6300 Office Supplies,2114.18,Office supplies purchase ref 1131
+JE00119,2026-04-07,carla,john,6500 Professional Fees,998.21,Consulting invoice ref 1325
+JE00120,2026-01-19,dev,john,6100 Rent,50000.0,Monthly rent ref 9667
+JE00121,2026-04-07,dev,maria,6200 Utilities,1997.29,Utility bill ref 1515
+JE00122,2026-11-05,asha,asha,6500 Professional Fees,2621.16,Consulting invoice ref 8377
+JE00123,2026-05-29,asha,maria,6500 Professional Fees,3238.51,Consulting invoice ref 2815
+JE00124,2026-07-29,asha,john,6300 Office Supplies,681.63,Office supplies purchase ref 8319
+JE00125,2026-01-19,asha,maria,6400 Travel,2085.72,Staff travel expense ref 3436
+JE00126,2026-11-24,carla,john,6300 Office Supplies,1501.56,Office supplies purchase ref 1631
+JE00127,2026-01-02,asha,maria,6400 Travel,253.48,Staff travel expense ref 8956
+JE00128,2026-02-27,ben,maria,6300 Office Supplies,715.43,Office supplies purchase ref 4387
+JE00129,2026-07-16,ben,john,6500 Professional Fees,942.56,Consulting invoice ref 8055
+JE00130,2026-07-10,ben,maria,6500 Professional Fees,3154.32,Consulting invoice ref 5870
+JE00131,2026-05-20,carla,john,6200 Utilities,841.18,Utility bill ref 7297
+JE00132,2026-11-10,asha,maria,6300 Office Supplies,987.41,Office supplies purchase ref 7217
+JE00133,2026-11-02,ben,maria,6300 Office Supplies,1159.22,Office supplies purchase ref 2072
+JE00134,2026-04-03,asha,maria,6500 Professional Fees,557.5,Consulting invoice ref 8069
+JE00135,2026-05-14,carla,john,6400 Travel,563.01,Staff travel expense ref 4705
+JE00136,2026-03-13,dev,john,6500 Professional Fees,448.58,Consulting invoice ref 9283
+JE00137,2026-04-10,ben,maria,6100 Rent,2656.58,Monthly rent ref 5266
+JE00138,2026-07-10,ben,john,6100 Rent,791.82,Monthly rent ref 5922
+JE00139,2026-07-15,carla,john,6400 Travel,835.97,Staff travel expense ref 3845
+JE00140,2026-07-02,asha,maria,6200 Utilities,1102.21,Utility bill ref 5736
+JE00141,2026-11-17,carla,john,6200 Utilities,1179.94,Utility bill ref 7629
+JE00142,2026-11-04,dev,john,6100 Rent,956.88,Monthly rent ref 3418
+JE00143,2026-03-24,ben,john,6400 Travel,1867.71,Staff travel expense ref 8535
+JE00144,2026-10-08,dev,maria,6500 Professional Fees,872.18,Consulting invoice ref 6087
+JE00145,2026-06-12,asha,john,6200 Utilities,253.38,Utility bill ref 3824
+JE00146,2026-01-06,ben,john,6500 Professional Fees,331.61,Consulting invoice ref 4736
+JE00147,2026-08-25,asha,maria,6200 Utilities,329.64,Utility bill ref 6406
+JE00148,2026-05-01,carla,john,6300 Office Supplies,7603.26,Office supplies purchase ref 5045
+JE00149,2026-05-22,ben,john,6400 Travel,314.58,Staff travel expense ref 7188
+JE00150,2026-05-11,dev,john,6400 Travel,9732.25,Staff travel expense ref 7073
+JE00151,2026-09-10,carla,maria,6200 Utilities,632.26,Utility bill ref 2473
+JE00152,2026-10-07,dev,john,6300 Office Supplies,504.66,Office supplies purchase ref 2804
+JE00153,2026-09-24,dev,john,6500 Professional Fees,3371.31,Consulting invoice ref 2274
+JE00154,2026-05-12,ben,maria,6500 Professional Fees,1218.27,Consulting invoice ref 1371
+JE00155,2026-06-10,ben,john,6300 Office Supplies,516.51,Office supplies purchase ref 2355
+JE00156,2026-10-29,dev,maria,6200 Utilities,313.37,Utility bill ref 2732
+JE00157,2026-03-06,ben,john,6200 Utilities,161.51,Utility bill ref 6277
+JE00158,2026-01-29,ben,maria,6100 Rent,566.24,Monthly rent ref 8686
+JE00159,2026-07-06,carla,maria,6400 Travel,965.51,Staff travel expense ref 7031
+JE00160,2026-01-20,carla,maria,6400 Travel,1930.39,Staff travel expense ref 8929
+JE00161,2026-11-06,dev,maria,6200 Utilities,1390.1,Utility bill ref 5342
+JE00162,2026-10-12,ben,john,6400 Travel,857.77,Staff travel expense ref 3744
+JE00163,2026-02-10,dev,maria,6300 Office Supplies,538.59,Office supplies purchase ref 4064
+JE00164,2026-05-13,dev,john,6100 Rent,1142.43,Monthly rent ref 4523
+JE00165,2026-01-05,ben,maria,6100 Rent,965.15,Monthly rent ref 2724
+JE00166,2026-11-05,carla,maria,6400 Travel,1274.59,Staff travel expense ref 2281
+JE00167,2026-07-08,asha,maria,6300 Office Supplies,533.92,Office supplies purchase ref 3501
+JE00168,2026-07-30,carla,john,6300 Office Supplies,3193.74,Office supplies purchase ref 8910
+JE00169,2026-11-25,dev,john,6300 Office Supplies,159.5,Office supplies purchase ref 9129
+JE00170,2026-11-18,carla,john,6200 Utilities,465.12,Utility bill ref 1667
+JE00171,2026-06-18,carla,john,6100 Rent,561.17,Monthly rent ref 4960
+JE00172,2026-08-06,ben,john,6500 Professional Fees,20000.0,Consulting invoice ref 2385
+JE00173,2026-10-01,carla,john,6200 Utilities,781.23,Utility bill ref 7749
+JE00174,2026-02-11,ben,maria,6100 Rent,781.42,Monthly rent ref 9668
+JE00175,2026-10-20,dev,john,6300 Office Supplies,265.08,Office supplies purchase ref 5184
+JE00176,2026-05-18,asha,john,6200 Utilities,3039.83,Utility bill ref 2997
+JE00177,2026-06-30,dev,maria,6300 Office Supplies,2018.97,Office supplies purchase ref 9321
+JE00178,2026-01-13,asha,maria,6200 Utilities,1686.53,Utility bill ref 4320
+JE00179,2026-11-06,carla,john,6100 Rent,9925.85,Monthly rent ref 7418
+JE00180,2026-10-15,carla,john,6100 Rent,1941.19,Monthly rent ref 4435
+JE00181,2026-10-30,asha,maria,6100 Rent,770.84,Monthly rent ref 6596
+JE00182,2026-01-02,dev,john,6300 Office Supplies,667.99,Office supplies purchase ref 5774
+JE00183,2026-09-10,ben,john,6100 Rent,3262.06,Monthly rent ref 9059
+JE00184,2026-03-20,ben,john,6200 Utilities,3978.86,Utility bill ref 8015
+JE00185,2026-10-28,ben,john,6500 Professional Fees,855.44,Consulting invoice ref 6312
+JE00186,2026-04-02,carla,john,6100 Rent,450.02,Monthly rent ref 7113
+JE00187,2026-08-13,ben,maria,6100 Rent,1918.61,Monthly rent ref 7458
+JE00188,2026-11-30,carla,maria,6300 Office Supplies,837.26,Office supplies purchase ref 5806
+JE00189,2026-02-10,carla,maria,6100 Rent,396.78,Monthly rent ref 9977
+JE00190,2026-07-17,asha,maria,6400 Travel,802.42,Staff travel expense ref 2975
+JE00191,2026-04-24,asha,maria,6300 Office Supplies,453.51,Office supplies purchase ref 4288
+JE00192,2026-03-10,carla,maria,6200 Utilities,547.17,Utility bill ref 9667
+JE00193,2026-10-21,ben,maria,6400 Travel,283.28,Staff travel expense ref 4783
+JE00194,2026-09-08,carla,john,6500 Professional Fees,833.91,Consulting invoice ref 4120
+JE00195,2026-05-08,asha,john,6500 Professional Fees,1612.68,Consulting invoice ref 3927
+JE00196,2026-06-26,dev,john,6200 Utilities,2054.68,Utility bill ref 6578
+JE00197,2026-01-08,ben,john,6400 Travel,2140.18,Staff travel expense ref 3172
+JE00198,2026-02-20,ben,john,6100 Rent,1492.31,Monthly rent ref 1545
+JE00199,2026-03-25,dev,john,6300 Office Supplies,2107.84,Office supplies purchase ref 8053
+JE00200,2026-06-09,dev,john,6500 Professional Fees,722.66,Consulting invoice ref 3300
+JE00201,2026-08-12,dev,maria,6500 Professional Fees,747.49,Consulting invoice ref 8087
+JE00202,2026-07-07,ben,maria,6100 Rent,759.7,Monthly rent ref 3870
+JE00203,2026-09-17,carla,john,6500 Professional Fees,2348.76,Consulting invoice ref 4896
+JE00204,2026-11-17,carla,maria,6500 Professional Fees,586.44,Consulting invoice ref 1461
+JE00205,2026-07-10,asha,john,6200 Utilities,933.66,Utility bill ref 5095
+JE00206,2026-04-15,asha,maria,6400 Travel,480.75,Staff travel expense ref 6719
+JE00207,2026-09-17,asha,john,6200 Utilities,529.29,Utility bill ref 7283
+JE00208,2026-04-10,ben,maria,6500 Professional Fees,1840.86,Consulting invoice ref 2363
+JE00209,2026-04-08,asha,maria,6100 Rent,1086.08,Monthly rent ref 8764
+JE00210,2026-06-18,ben,maria,6100 Rent,313.94,Monthly rent ref 4690
+JE00211,2026-07-03,dev,maria,6300 Office Supplies,1015.42,Office supplies purchase ref 8569
+JE00212,2026-04-17,carla,maria,6200 Utilities,331.19,Utility bill ref 8768
+JE00213,2026-04-22,asha,john,6400 Travel,2026.07,Staff travel expense ref 3976
+JE00214,2026-01-16,ben,maria,6300 Office Supplies,1569.09,Office supplies purchase ref 2722
+JE00215,2026-07-21,asha,maria,6100 Rent,1369.93,Monthly rent ref 2243
+JE00216,2026-01-05,dev,maria,6100 Rent,2091.44,Monthly rent ref 2381
+JE00217,2026-08-25,carla,maria,6100 Rent,2836.09,Monthly rent ref 3174
+JE00218,2026-07-16,carla,john,6200 Utilities,1187.05,Utility bill ref 3525
+JE00219,2026-06-26,carla,maria,6500 Professional Fees,814.54,Consulting invoice ref 2464
+JE00220,2026-10-13,ben,maria,6500 Professional Fees,863.15,Consulting invoice ref 6011
+JE00221,2026-11-19,carla,john,6300 Office Supplies,2721.23,Office supplies purchase ref 9860
+JE00222,2026-09-29,asha,maria,6400 Travel,1829.32,Staff travel expense ref 2016
+JE00223,2026-04-09,asha,john,6400 Travel,1982.3,Staff travel expense ref 4725
+JE00224,2026-01-27,dev,maria,6500 Professional Fees,263.25,Consulting invoice ref 4449
+JE00225,2026-08-24,asha,john,6100 Rent,4210.99,Monthly rent ref 7525
+JE00226,2026-09-03,dev,maria,6200 Utilities,1345.03,Utility bill ref 2331
+JE00227,2026-03-20,asha,john,6300 Office Supplies,457.25,Office supplies purchase ref 2293
+JE00228,2026-02-28,dev,john,6100 Rent,386.79,Monthly rent ref 3384
+JE00229,2026-11-04,asha,john,6100 Rent,2242.55,Monthly rent ref 9936
+JE00230,2026-02-12,carla,john,6200 Utilities,1136.12,Utility bill ref 4735
+JE00231,2026-02-25,carla,maria,6300 Office Supplies,603.73,Office supplies purchase ref 3458
+JE00232,2026-07-17,asha,maria,6300 Office Supplies,1499.69,Office supplies purchase ref 9789
+JE00233,2026-03-05,asha,maria,6500 Professional Fees,2559.02,Consulting invoice ref 6360
+JE00234,2026-10-19,dev,maria,6500 Professional Fees,557.78,Consulting invoice ref 2667
+JE00235,2026-06-25,ben,john,6300 Office Supplies,3071.33,Office supplies purchase ref 7097
+JE00236,2026-07-08,ben,john,6400 Travel,405.3,Staff travel expense ref 2347
+JE00237,2026-11-04,carla,john,6300 Office Supplies,690.69,Office supplies purchase ref 1112
+JE00238,2026-06-23,ben,maria,6200 Utilities,663.51,Utility bill ref 7949
+JE00239,2026-08-07,ben,maria,6500 Professional Fees,1364.53,Consulting invoice ref 7142
+JE00240,2026-11-17,ben,maria,6200 Utilities,3464.15,Utility bill ref 9278
+JE00241,2026-11-25,dev,maria,6500 Professional Fees,201.68,Consulting invoice ref 2909
+JE00242,2026-09-02,carla,john,6500 Professional Fees,1124.1,Consulting invoice ref 4716
+JE00243,2026-01-30,carla,john,6300 Office Supplies,1505.3,Office supplies purchase ref 7579
+JE00244,2026-07-09,ben,maria,6500 Professional Fees,809.29,Consulting invoice ref 7294
+JE00245,2026-10-14,dev,john,6500 Professional Fees,3435.74,Consulting invoice ref 1898
+JE00246,2026-09-04,ben,maria,6300 Office Supplies,5034.39,Office supplies purchase ref 9891
+JE00247,2026-09-25,carla,john,6200 Utilities,1217.85,Utility bill ref 8987
+JE00248,2026-04-16,ben,john,6400 Travel,2166.85,Staff travel expense ref 4461
+JE00249,2026-01-05,carla,john,6300 Office Supplies,741.15,Office supplies purchase ref 9417
+JE00250,2026-03-06,ben,maria,6100 Rent,1370.4,Monthly rent ref 7919
+JE00251,2026-04-22,asha,maria,6100 Rent,232.86,Monthly rent ref 7160
+JE00252,2026-11-16,carla,maria,6100 Rent,345.9,Monthly rent ref 5255
+JE00253,2026-07-15,dev,maria,6400 Travel,2132.02,Staff travel expense ref 3502
+JE00254,2026-03-04,ben,john,6500 Professional Fees,686.84,Consulting invoice ref 5091
+JE00255,2026-02-12,asha,maria,6200 Utilities,1957.51,Utility bill ref 5332
+JE00256,2026-08-06,carla,maria,6200 Utilities,228.86,Utility bill ref 3106
+JE00257,2026-02-16,ben,maria,6200 Utilities,1072.36,Utility bill ref 7882
+JE00258,2026-10-28,asha,john,6400 Travel,450.84,Staff travel expense ref 4193
+JE00259,2026-07-16,asha,maria,6500 Professional Fees,2968.93,Consulting invoice ref 2240
+JE00260,2026-07-03,ben,maria,6200 Utilities,280.57,Utility bill ref 7685
+JE00261,2026-05-14,carla,john,6400 Travel,1131.01,Staff travel expense ref 2487
+JE00262,2026-02-24,asha,john,6300 Office Supplies,638.54,Office supplies purchase ref 5715
+JE00263,2026-09-04,ben,john,6400 Travel,1497.8,Staff travel expense ref 4340
+JE00264,2026-09-10,asha,john,6100 Rent,3907.37,Monthly rent ref 6429
+JE00265,2026-05-18,asha,maria,6500 Professional Fees,394.8,Consulting invoice ref 9064
+JE00266,2026-03-30,asha,john,6200 Utilities,601.0,Utility bill ref 6855
+JE00267,2026-01-21,ben,maria,6300 Office Supplies,2416.13,Office supplies purchase ref 3207
+JE00268,2026-10-12,carla,john,6100 Rent,507.59,Monthly rent ref 5813
+JE00269,2026-08-28,asha,maria,6300 Office Supplies,850.37,Office supplies purchase ref 3202
+JE00270,2026-11-10,asha,john,6100 Rent,694.26,Monthly rent ref 3955
+JE00271,2026-04-06,ben,ben,6300 Office Supplies,1526.96,Office supplies purchase ref 5767
+JE00272,2026-05-26,ben,maria,6500 Professional Fees,1101.92,Consulting invoice ref 2642
+JE00273,2026-01-30,ben,john,6500 Professional Fees,1404.86,Consulting invoice ref 9577
+JE00274,2026-07-03,dev,maria,6200 Utilities,1022.19,Utility bill ref 8868
+JE00275,2026-05-07,asha,maria,6100 Rent,2228.57,Monthly rent ref 9250
+JE00276,2026-07-22,asha,maria,6500 Professional Fees,1382.28,Consulting invoice ref 5757
+JE00277,2026-08-10,asha,john,6300 Office Supplies,1489.67,Office supplies purchase ref 9896
+JE00278,2026-09-04,ben,maria,6500 Professional Fees,1574.06,Consulting invoice ref 8457
+JE00279,2026-02-27,ben,john,6300 Office Supplies,715.43,Office supplies purchase ref 4387
+JE00280,2026-09-23,carla,john,6100 Rent,1094.95,Monthly rent ref 6735
+JE00281,2026-10-02,asha,maria,6400 Travel,491.83,Staff travel expense ref 9313
+JE00282,2026-08-03,dev,maria,6200 Utilities,368.05,Utility bill ref 3525
+JE00283,2026-10-20,asha,maria,6200 Utilities,1127.42,Utility bill ref 5123
+JE00284,2026-02-20,dev,john,6300 Office Supplies,1310.94,Office supplies purchase ref 2378
+JE00285,2026-08-05,ben,ben,6500 Professional Fees,2653.79,Consulting invoice ref 7534
+JE00286,2026-08-10,carla,john,6200 Utilities,1564.08,Utility bill ref 6524
+JE00287,2026-06-25,ben,john,6500 Professional Fees,1975.28,Consulting invoice ref 2594
+JE00288,2026-10-09,carla,maria,6500 Professional Fees,356.59,Consulting invoice ref 3606
+JE00289,2026-09-07,carla,maria,6500 Professional Fees,860.84,Consulting invoice ref 9925
+JE00290,2026-08-10,asha,maria,6400 Travel,3581.08,Staff travel expense ref 7429
+JE00291,2026-09-02,carla,maria,6200 Utilities,1454.15,Utility bill ref 4627
+JE00292,2026-08-28,carla,john,6100 Rent,1217.57,Monthly rent ref 3973
+JE00293,2026-03-05,carla,maria,6300 Office Supplies,787.15,Office supplies purchase ref 4080
+JE00294,2026-05-27,ben,maria,6300 Office Supplies,1439.67,Office supplies purchase ref 3923
+JE00295,2026-02-13,carla,john,6400 Travel,1484.86,Staff travel expense ref 6965
+JE00296,2026-04-20,dev,maria,6500 Professional Fees,734.66,Consulting invoice ref 9456
+JE00297,2026-09-08,asha,john,6500 Professional Fees,1143.37,Consulting invoice ref 7009
+JE00298,2026-04-02,dev,maria,6500 Professional Fees,1800.4,Consulting invoice ref 3529
+JE00299,2026-11-02,dev,john,6400 Travel,1795.26,Staff travel expense ref 2822
+JE00300,2026-08-21,dev,john,6300 Office Supplies,191.68,Office supplies purchase ref 7709
+JE00301,2026-04-14,carla,maria,6200 Utilities,2835.88,Utility bill ref 3884
+JE00302,2026-05-14,ben,john,6300 Office Supplies,1616.68,Office supplies purchase ref 5852
+JE00303,2026-08-21,dev,john,6300 Office Supplies,701.89,Office supplies purchase ref 6491
+JE00304,2026-11-09,dev,john,6100 Rent,510.9,Monthly rent ref 8708
+JE00305,2026-08-24,ben,maria,6300 Office Supplies,595.94,Office supplies purchase ref 6689
+JE00306,2026-03-24,ben,john,6500 Professional Fees,1692.69,Consulting invoice ref 3844
+JE00307,2026-11-09,dev,maria,6500 Professional Fees,931.45,Consulting invoice ref 7704
+JE00308,2026-09-11,asha,maria,6200 Utilities,364.36,Utility bill ref 7297
+JE00309,2026-07-22,carla,john,6200 Utilities,1205.53,Utility bill ref 3603
+JE00310,2026-07-15,ben,maria,6300 Office Supplies,3509.54,Office supplies purchase ref 6916
+JE00311,2026-04-08,dev,john,6500 Professional Fees,1045.03,Consulting invoice ref 2509
+JE00312,2026-04-22,ben,john,6100 Rent,20000.0,Monthly rent ref 3110
+JE00313,2026-08-21,dev,john,6100 Rent,912.84,Monthly rent ref 2041
+JE00314,2026-11-30,ben,maria,6300 Office Supplies,50000.0,Office supplies purchase ref 1237
+JE00315,2026-05-14,carla,john,6300 Office Supplies,3457.29,Office supplies purchase ref 9395
+JE00316,2026-01-23,dev,maria,6400 Travel,1550.1,Staff travel expense ref 3244
+JE00317,2026-06-09,dev,maria,6200 Utilities,358.35,Utility bill ref 6970
+JE00318,2026-10-10,carla,maria,6400 Travel,878.87,Staff travel expense ref 5557
+JE00319,2026-03-23,carla,maria,6300 Office Supplies,1266.85,Office supplies purchase ref 7174
+JE00320,2026-11-27,asha,john,6100 Rent,1039.34,Monthly rent ref 1953
+JE00321,2026-08-17,carla,maria,6100 Rent,2961.85,Monthly rent ref 9789
+JE00322,2026-06-03,asha,maria,6200 Utilities,1769.9,Utility bill ref 4318
+JE00323,2026-09-11,ben,maria,6400 Travel,370.68,Staff travel expense ref 8086
+JE00324,2026-10-01,dev,maria,6500 Professional Fees,2147.75,Consulting invoice ref 3116
+JE00325,2026-08-27,dev,maria,6400 Travel,904.74,Staff travel expense ref 5420
+JE00326,2026-02-18,carla,john,6200 Utilities,2716.08,Utility bill ref 3932
+JE00327,2026-04-14,carla,maria,6100 Rent,1572.24,Monthly rent ref 1607
+JE00328,2026-01-01,asha,maria,6200 Utilities,908.08,Utility bill ref 1889
+JE00329,2026-04-23,carla,john,6100 Rent,1013.58,Monthly rent ref 8407
+JE00330,2026-02-18,asha,john,6100 Rent,536.27,Monthly rent ref 5977
+JE00331,2026-06-02,dev,maria,6300 Office Supplies,961.07,Office supplies purchase ref 1834
+JE00332,2026-09-03,carla,maria,6300 Office Supplies,1129.78,Office supplies purchase ref 2813
+JE00333,2026-06-30,dev,john,6300 Office Supplies,171.45,Office supplies purchase ref 5181
+JE00334,2026-03-16,carla,maria,6300 Office Supplies,1109.45,Office supplies purchase ref 9655
+JE00335,2026-09-10,asha,maria,6100 Rent,2478.07,Monthly rent ref 2586
+JE00336,2026-10-01,asha,maria,6100 Rent,2368.77,Monthly rent ref 8682
+JE00337,2026-11-26,carla,maria,6100 Rent,1198.1,Monthly rent ref 5038
+JE00338,2026-10-20,dev,john,6100 Rent,154.36,Monthly rent ref 5089
+JE00339,2026-07-24,asha,maria,6100 Rent,894.54,Monthly rent ref 6904
+JE00340,2026-09-02,asha,john,6200 Utilities,550.78,Utility bill ref 4455
+JE00341,2026-05-05,carla,maria,6500 Professional Fees,819.86,Consulting invoice ref 1239
+JE00342,2026-07-21,ben,maria,6500 Professional Fees,998.74,Consulting invoice ref 3595
+JE00343,2026-03-27,dev,dev,6300 Office Supplies,596.11,Office supplies purchase ref 8438
+JE00344,2026-05-08,dev,maria,6100 Rent,1531.46,Monthly rent ref 2462
+JE00345,2026-06-01,carla,john,6200 Utilities,1819.44,Utility bill ref 7089
+JE00346,2026-01-01,asha,maria,6200 Utilities,851.54,Utility bill ref 7961
+JE00347,2026-09-17,asha,john,6400 Travel,3734.7,Staff travel expense ref 9011
+JE00348,2026-06-09,dev,john,6500 Professional Fees,1998.39,Consulting invoice ref 4060
+JE00349,2026-06-08,carla,maria,6200 Utilities,522.58,Utility bill ref 2759
+JE00350,2026-03-12,dev,maria,6100 Rent,380.68,Monthly rent ref 1941
+JE00351,2026-06-24,asha,maria,6300 Office Supplies,651.68,Office supplies purchase ref 2212
+JE00352,2026-04-17,ben,maria,6100 Rent,542.61,Monthly rent ref 5725
+JE00353,2026-04-24,ben,john,6200 Utilities,741.55,Utility bill ref 6493
+JE00354,2026-10-23,asha,john,6500 Professional Fees,131.45,Consulting invoice ref 7777
+JE00355,2026-01-19,asha,maria,6100 Rent,421.45,Monthly rent ref 6575
+JE00356,2026-10-12,dev,john,6100 Rent,3079.28,Monthly rent ref 7227
+JE00357,2026-02-18,dev,maria,6300 Office Supplies,1667.63,Office supplies purchase ref 1397
+JE00358,2026-04-20,ben,john,6100 Rent,1715.8,Monthly rent ref 9240
+JE00359,2026-11-05,asha,john,6500 Professional Fees,425.26,Consulting invoice ref 9806
+JE00360,2026-06-15,ben,john,6300 Office Supplies,1175.21,Office supplies purchase ref 8246
+JE00361,2026-09-23,carla,maria,6200 Utilities,1730.96,Utility bill ref 2152
+JE00362,2026-03-05,dev,maria,6200 Utilities,3046.0,Utility bill ref 1279
+JE00363,2026-07-13,ben,john,6300 Office Supplies,2529.81,Office supplies purchase ref 4677
+JE00364,2026-07-30,ben,john,6500 Professional Fees,258.23,Consulting invoice ref 7573
+JE00365,2026-09-15,ben,maria,6200 Utilities,3690.19,Utility bill ref 5058
+JE00366,2026-06-03,ben,john,6200 Utilities,613.81,Utility bill ref 4327
+JE00367,2026-11-19,ben,maria,6200 Utilities,4410.39,Utility bill ref 4406
+JE00368,2026-02-25,carla,john,6200 Utilities,1185.51,Utility bill ref 8768
+JE00369,2026-09-17,carla,john,6200 Utilities,999.85,Utility bill ref 7799
+JE00370,2026-10-02,dev,john,6300 Office Supplies,1844.93,Office supplies purchase ref 1941
+JE00371,2026-11-27,asha,john,6400 Travel,812.44,Staff travel expense ref 9508
+JE00372,2026-11-04,dev,john,6100 Rent,1117.32,Monthly rent ref 6548
+JE00373,2026-11-09,carla,john,6100 Rent,921.11,Monthly rent ref 6063
+JE00374,2026-09-04,asha,john,6200 Utilities,218.92,Utility bill ref 2827
+JE00375,2026-06-01,asha,john,6300 Office Supplies,379.51,Office supplies purchase ref 8079
+JE00376,2026-10-21,dev,maria,6500 Professional Fees,2120.4,Consulting invoice ref 1524
+JE00377,2026-08-12,asha,maria,6200 Utilities,199.67,Utility bill ref 7973
+JE00378,2026-06-29,asha,john,6200 Utilities,310.91,Utility bill ref 8126
+JE00379,2026-10-12,asha,john,6500 Professional Fees,1144.57,Consulting invoice ref 6347
+JE00380,2026-05-06,asha,maria,6300 Office Supplies,1792.59,Office supplies purchase ref 5547
+JE00381,2026-03-24,carla,john,6300 Office Supplies,494.16,Office supplies purchase ref 9838
+JE00382,2026-05-22,dev,maria,6500 Professional Fees,830.46,Consulting invoice ref 2158
+JE00383,2026-10-21,dev,maria,6100 Rent,1514.99,Monthly rent ref 8538
+JE00384,2026-04-13,carla,john,6400 Travel,932.29,Staff travel expense ref 9459
+JE00385,2026-06-18,ben,maria,6300 Office Supplies,596.81,Office supplies purchase ref 7210
+JE00386,2026-08-12,asha,maria,6400 Travel,314.09,Staff travel expense ref 2227
+JE00387,2026-07-14,ben,john,6100 Rent,307.63,Monthly rent ref 5699
+JE00388,2026-02-17,carla,maria,6300 Office Supplies,244.11,Office supplies purchase ref 2671
+JE00389,2026-06-19,dev,maria,6100 Rent,1524.74,Monthly rent ref 4644
+JE00390,2026-11-20,asha,maria,6300 Office Supplies,1856.24,Office supplies purchase ref 9915
+JE00391,2026-10-22,carla,maria,6500 Professional Fees,1544.16,Consulting invoice ref 4860
+JE00392,2026-01-13,asha,john,6200 Utilities,480.14,Utility bill ref 5306
+JE00393,2026-08-15,asha,maria,6500 Professional Fees,2281.86,Consulting invoice ref 7351
+JE00394,2026-10-28,ben,maria,6300 Office Supplies,1719.55,Office supplies purchase ref 7855
+JE00395,2026-10-30,asha,maria,6500 Professional Fees,5066.29,Consulting invoice ref 1538
+JE00396,2026-02-23,carla,john,6500 Professional Fees,730.93,Consulting invoice ref 8840
+JE00397,2026-08-25,ben,john,6300 Office Supplies,2282.55,Office supplies purchase ref 5004
+JE00398,2026-11-19,ben,maria,6100 Rent,809.37,Monthly rent ref 5621
+JE00399,2026-03-09,dev,maria,6200 Utilities,2970.57,Utility bill ref 1848
+JE00400,2026-08-25,carla,john,6100 Rent,2128.76,Monthly rent ref 6571
+JE00401,2026-05-01,dev,john,6500 Professional Fees,1467.96,Consulting invoice ref 2142
+JE00402,2026-07-01,ben,john,6200 Utilities,1384.35,Utility bill ref 2939
+JE00403,2026-05-27,carla,carla,6500 Professional Fees,850.69,Consulting invoice ref 5345
+JE00404,2026-05-08,ben,maria,6500 Professional Fees,1182.45,Consulting invoice ref 2026
+JE00405,2026-08-31,asha,john,6100 Rent,527.07,Monthly rent ref 8018
+JE00406,2026-11-06,dev,john,6100 Rent,710.49,Monthly rent ref 3836
+JE00407,2026-10-14,asha,maria,6100 Rent,1776.01,Monthly rent ref 9780
+JE00408,2026-06-22,carla,john,6200 Utilities,355.01,Utility bill ref 1365
+JE00409,2026-07-07,asha,maria,6200 Utilities,740.02,Utility bill ref 2382
+JE00410,2026-03-06,asha,john,6100 Rent,1345.78,Monthly rent ref 3347
+JE00411,2026-08-10,carla,john,6300 Office Supplies,784.4,Office supplies purchase ref 2816
+JE00412,2026-07-27,carla,john,6500 Professional Fees,3007.16,Consulting invoice ref 2148
+JE00413,2026-02-06,asha,maria,6200 Utilities,2431.81,Utility bill ref 3033
+JE00414,2026-11-12,dev,maria,6400 Travel,921.7,Staff travel expense ref 2112
+JE00415,2026-05-21,asha,john,6300 Office Supplies,1267.82,Office supplies purchase ref 3886
+JE00416,2026-08-13,asha,maria,6100 Rent,2291.41,Monthly rent ref 7907
+JE00417,2026-10-28,asha,john,6400 Travel,521.55,Staff travel expense ref 9429
+JE00418,2026-02-05,carla,maria,6500 Professional Fees,1325.52,Consulting invoice ref 1283
+JE00419,2026-11-09,ben,maria,6300 Office Supplies,404.3,Office supplies purchase ref 9952
+JE00420,2026-06-09,dev,maria,6300 Office Supplies,1463.33,Office supplies purchase ref 7604
+JE00421,2026-03-23,asha,john,6300 Office Supplies,1383.03,Office supplies purchase ref 6737
+JE00422,2026-11-24,asha,maria,6300 Office Supplies,858.12,Office supplies purchase ref 3545
+JE00423,2026-08-27,asha,john,6300 Office Supplies,1008.1,Office supplies purchase ref 8399
+JE00424,2026-09-18,dev,maria,6400 Travel,1000.88,Staff travel expense ref 2737
+JE00425,2026-09-15,carla,maria,6500 Professional Fees,1459.51,Consulting invoice ref 4128
+JE00426,2026-08-12,dev,john,6400 Travel,553.9,Staff travel expense ref 6391
+JE00427,2026-07-29,dev,maria,6300 Office Supplies,391.85,Office supplies purchase ref 5551
+JE00428,2026-06-03,carla,maria,6300 Office Supplies,9851.09,Office supplies purchase ref 4146
+JE00429,2026-05-11,asha,maria,6100 Rent,179.77,Monthly rent ref 6640
+JE00430,2026-10-26,carla,maria,6200 Utilities,5865.24,Utility bill ref 1897
+JE00431,2026-09-24,asha,maria,6500 Professional Fees,1571.81,Consulting invoice ref 2778
+JE00432,2026-06-25,asha,john,6200 Utilities,1427.89,Utility bill ref 2525
+JE00433,2026-10-07,asha,john,6400 Travel,365.62,Staff travel expense ref 4218
+JE00434,2026-02-19,ben,maria,6500 Professional Fees,669.79,Consulting invoice ref 4441
+JE00435,2026-08-25,carla,john,6100 Rent,826.42,Monthly rent ref 7344
+JE00436,2026-06-10,asha,john,6300 Office Supplies,437.0,Office supplies purchase ref 1980
+JE00437,2026-03-11,ben,maria,6500 Professional Fees,665.35,Consulting invoice ref 8384
+JE00438,2026-04-30,asha,maria,6200 Utilities,925.76,Utility bill ref 4089
+JE00439,2026-08-28,asha,john,6200 Utilities,5420.87,Utility bill ref 7765
+JE00440,2026-04-01,ben,maria,6100 Rent,1700.2,Monthly rent ref 7308
+JE00441,2026-10-14,ben,john,6200 Utilities,1297.55,Utility bill ref 3123
+JE00442,2026-11-06,ben,maria,6100 Rent,852.23,Monthly rent ref 1212
+JE00443,2026-07-28,dev,maria,6500 Professional Fees,909.32,Consulting invoice ref 6521
+JE00444,2026-10-30,carla,john,6500 Professional Fees,2599.57,Consulting invoice ref 7841
+JE00445,2026-08-26,asha,john,6100 Rent,1796.91,Monthly rent ref 5294
+JE00446,2026-05-15,ben,john,6300 Office Supplies,2404.71,Office supplies purchase ref 6782
+JE00447,2026-11-26,asha,john,6500 Professional Fees,1996.95,Consulting invoice ref 3026
+JE00448,2026-10-09,dev,john,6100 Rent,3688.94,Monthly rent ref 2066
+JE00449,2026-02-24,ben,maria,6500 Professional Fees,1008.31,Consulting invoice ref 4614
+JE00450,2026-07-22,carla,john,6500 Professional Fees,25000.0,Consulting invoice ref 9949
+JE00451,2026-07-24,ben,maria,6300 Office Supplies,313.05,Office supplies purchase ref 2528
+JE00452,2026-01-20,carla,john,6400 Travel,818.62,Staff travel expense ref 1534
+JE00453,2026-01-01,carla,john,6500 Professional Fees,2032.92,Consulting invoice ref 2727
+JE00454,2026-09-29,dev,maria,6200 Utilities,801.41,Utility bill ref 7923
+JE00455,2026-04-10,carla,john,6100 Rent,516.89,Monthly rent ref 8329
+JE00456,2026-04-02,ben,john,6500 Professional Fees,1248.44,Consulting invoice ref 1048
+JE00457,2026-11-25,ben,john,6300 Office Supplies,919.7,Office supplies purchase ref 3277
+JE00458,2026-09-15,carla,maria,6400 Travel,342.79,Staff travel expense ref 8568
+JE00459,2026-08-14,asha,john,6200 Utilities,186.54,Utility bill ref 6139
+JE00460,2026-01-14,asha,maria,6500 Professional Fees,970.27,Consulting invoice ref 7559
+JE00461,2026-09-14,asha,maria,6500 Professional Fees,299.85,Consulting invoice ref 4556
+JE00462,2026-05-05,asha,maria,6100 Rent,498.7,Monthly rent ref 6078
+JE00463,2026-05-26,ben,john,6300 Office Supplies,954.25,Office supplies purchase ref 8755
+JE00464,2026-08-19,asha,john,6400 Travel,9892.59,Staff travel expense ref 6872
+JE00465,2026-03-23,dev,maria,6300 Office Supplies,466.81,Office supplies purchase ref 3212
+JE00466,2026-09-09,dev,maria,6100 Rent,3015.83,adj
+JE00467,2026-02-27,asha,maria,6200 Utilities,1646.59,Utility bill ref 5173
+JE00468,2026-09-23,asha,john,6100 Rent,806.71,Monthly rent ref 6726
+JE00469,2026-07-21,ben,maria,6200 Utilities,1167.8,Utility bill ref 3292
+JE00470,2026-11-11,carla,maria,6100 Rent,11286.87,Monthly rent ref 4625
+JE00471,2026-07-30,ben,maria,6500 Professional Fees,1740.49,Consulting invoice ref 1316
+JE00472,2026-08-03,ben,john,6400 Travel,2808.5,Staff travel expense ref 4534
+JE00473,2026-07-24,dev,maria,6500 Professional Fees,3914.18,Consulting invoice ref 8634
+JE00474,2026-01-19,dev,john,6300 Office Supplies,413.27,Office supplies purchase ref 1890
+JE00475,2026-06-29,dev,john,6400 Travel,1375.34,Staff travel expense ref 2154
+JE00476,2026-11-10,asha,john,6100 Rent,2390.02,Monthly rent ref 1510
+JE00477,2026-07-31,carla,john,6400 Travel,247.95,Staff travel expense ref 5255
+JE00478,2026-09-08,carla,maria,6100 Rent,1842.2,Monthly rent ref 9880
+JE00479,2026-04-14,carla,john,6200 Utilities,2795.12,Utility bill ref 5546
+JE00480,2026-05-13,dev,john,6500 Professional Fees,731.22,Consulting invoice ref 8182
+JE00481,2026-09-16,carla,maria,6200 Utilities,907.64,Utility bill ref 7101
+JE00482,2026-03-04,ben,john,6400 Travel,268.31,Staff travel expense ref 1071
+JE00483,2026-09-29,dev,maria,6400 Travel,454.82,Staff travel expense ref 9856
+JE00484,2026-07-31,carla,maria,6200 Utilities,2844.41,Utility bill ref 2998
+JE00485,2026-07-20,ben,john,6100 Rent,1374.11,Monthly rent ref 8878
+JE00486,2026-09-21,carla,maria,6300 Office Supplies,305.38,Office supplies purchase ref 5320
+JE00487,2026-09-17,ben,maria,6500 Professional Fees,301.26,Consulting invoice ref 7930
+JE00488,2026-07-22,ben,john,6200 Utilities,613.5,Utility bill ref 9530
+JE00489,2026-06-02,asha,john,6100 Rent,713.19,Monthly rent ref 7406
+JE00490,2026-06-15,ben,maria,6400 Travel,1830.18,Staff travel expense ref 8363
+JE00491,2026-09-08,asha,john,6500 Professional Fees,2204.92,Consulting invoice ref 4567
+JE00492,2026-01-24,ben,john,6500 Professional Fees,968.55,Consulting invoice ref 5722
+JE00493,2026-03-17,carla,john,6500 Professional Fees,403.73,Consulting invoice ref 8970
+JE00494,2026-06-26,ben,john,6300 Office Supplies,7329.67,Office supplies purchase ref 8158
+JE00495,2026-05-18,asha,maria,6200 Utilities,738.99,Utility bill ref 9625
+JE00496,2026-07-31,ben,john,6100 Rent,1325.39,Monthly rent ref 1925
+JE00497,2026-02-11,ben,maria,6300 Office Supplies,2489.75,Office supplies purchase ref 6763
+JE00498,2026-10-23,dev,john,6100 Rent,177.58,Monthly rent ref 9741
+JE00499,2026-02-12,asha,maria,6300 Office Supplies,1213.52,Office supplies purchase ref 9750
+JE00500,2026-11-04,dev,maria,6400 Travel,1781.18,Staff travel expense ref 3618
+JE00501,2026-02-13,asha,maria,6200 Utilities,645.38,Utility bill ref 2080
+JE00502,2026-11-26,asha,maria,6100 Rent,1185.69,Monthly rent ref 5750
+JE00503,2026-09-02,carla,maria,6500 Professional Fees,1130.05,Consulting invoice ref 7968
+JE00504,2026-10-21,ben,ben,6300 Office Supplies,923.8,Office supplies purchase ref 9448
+JE00505,2026-05-19,ben,john,6400 Travel,366.99,Staff travel expense ref 4114
+JE00506,2026-02-26,ben,john,6100 Rent,1198.8,Monthly rent ref 4796
+JE00507,2026-09-09,asha,john,6100 Rent,383.97,Monthly rent ref 8577
+JE00508,2026-08-18,carla,john,6500 Professional Fees,691.18,Consulting invoice ref 8933
+JE00509,2026-03-11,ben,john,6400 Travel,590.16,Staff travel expense ref 2949
+JE00510,2026-10-30,asha,maria,6400 Travel,697.49,Staff travel expense ref 3238
+JE00511,2026-04-23,carla,maria,6200 Utilities,6728.55,Utility bill ref 6596
+JE00512,2026-07-28,dev,maria,6100 Rent,427.96,Monthly rent ref 6556
+JE00513,2026-07-07,carla,john,6400 Travel,472.71,Staff travel expense ref 1666
+JE00514,2026-05-12,ben,maria,6500 Professional Fees,1218.27,Consulting invoice ref 1371
+JE00515,2026-10-06,carla,john,6300 Office Supplies,855.09,Office supplies purchase ref 3133
+JE00516,2026-07-01,asha,john,6300 Office Supplies,389.06,Office supplies purchase ref 5863
+JE00517,2026-01-28,carla,john,6300 Office Supplies,373.37,Office supplies purchase ref 9350
+JE00518,2026-06-25,carla,john,6500 Professional Fees,3532.93,Consulting invoice ref 2079
+JE00519,2026-05-18,carla,john,6100 Rent,499.33,Monthly rent ref 5333
+JE00520,2026-06-15,carla,maria,6200 Utilities,2663.34,Utility bill ref 5617
+JE00521,2026-07-16,asha,maria,6300 Office Supplies,291.0,Office supplies purchase ref 2952
+JE00522,2026-01-01,carla,maria,6300 Office Supplies,9766.87,Office supplies purchase ref 5848
+JE00523,2026-08-25,asha,maria,6400 Travel,974.13,Staff travel expense ref 6129
+JE00524,2026-11-10,dev,maria,6100 Rent,1062.35,Monthly rent ref 2756
+JE00525,2026-05-13,carla,maria,6200 Utilities,1180.72,Utility bill ref 4709
+JE00526,2026-03-18,asha,john,6100 Rent,1096.14,Monthly rent ref 2407
+JE00527,2026-06-15,dev,maria,6400 Travel,226.09,Staff travel expense ref 9988
+JE00528,2026-04-07,ben,maria,6400 Travel,1256.57,Staff travel expense ref 6748
+JE00529,2026-09-08,dev,maria,6300 Office Supplies,1615.15,Office supplies purchase ref 9911
+JE00530,2026-08-03,carla,john,6200 Utilities,50000.0,Utility bill ref 3901
+JE00531,2026-05-07,carla,john,6200 Utilities,1880.02,Utility bill ref 8494
+JE00532,2026-05-27,asha,john,6500 Professional Fees,544.09,Consulting invoice ref 9272
+JE00533,2026-07-14,dev,john,6500 Professional Fees,448.6,Consulting invoice ref 3421
+JE00534,2026-07-02,asha,asha,6400 Travel,1176.58,Staff travel expense ref 6180
+JE00535,2026-05-19,ben,john,6400 Travel,533.49,Staff travel expense ref 7741
+JE00536,2026-04-21,carla,maria,6300 Office Supplies,2215.34,Office supplies purchase ref 5791
+JE00537,2026-11-25,ben,maria,6500 Professional Fees,1125.7,Consulting invoice ref 3050
+JE00538,2026-07-03,asha,maria,6500 Professional Fees,1861.43,Consulting invoice ref 2007
+JE00539,2026-03-26,carla,john,6100 Rent,1877.49,Monthly rent ref 3475
+JE00540,2026-01-20,dev,john,6100 Rent,958.22,Monthly rent ref 1200
+JE00541,2026-02-04,asha,john,6500 Professional Fees,1852.88,Consulting invoice ref 6458
+JE00542,2026-05-28,ben,maria,6400 Travel,2488.11,Staff travel expense ref 6640
+JE00543,2026-02-12,asha,john,6500 Professional Fees,1887.14,Consulting invoice ref 2607
+JE00544,2026-07-02,carla,maria,6200 Utilities,2202.94,Utility bill ref 8273
+JE00545,2026-02-17,carla,maria,6400 Travel,467.98,misc
+JE00546,2026-06-15,carla,maria,6500 Professional Fees,4661.68,Consulting invoice ref 7943
+JE00547,2026-09-04,asha,john,6200 Utilities,3420.99,Utility bill ref 1413
+JE00548,2026-08-26,ben,maria,6300 Office Supplies,220.01,Office supplies purchase ref 5892
+JE00549,2026-03-24,carla,john,6400 Travel,314.52,Staff travel expense ref 7989
+JE00550,2026-08-26,asha,maria,6200 Utilities,586.08,Utility bill ref 6586
+JE00551,2026-08-20,asha,maria,6400 Travel,688.64,Staff travel expense ref 1382
+JE00552,2026-06-02,asha,maria,6300 Office Supplies,765.11,Office supplies purchase ref 2257
+JE00553,2026-07-09,dev,maria,6500 Professional Fees,1776.41,Consulting invoice ref 2811
+JE00554,2026-01-07,ben,john,6300 Office Supplies,433.23,Office supplies purchase ref 5582
+JE00555,2026-10-19,dev,john,6100 Rent,1553.66,Monthly rent ref 9730
+JE00556,2026-11-20,asha,john,6200 Utilities,1705.28,Utility bill ref 1600
+JE00557,2026-01-21,carla,john,6500 Professional Fees,669.92,Consulting invoice ref 6532
+JE00558,2026-07-10,carla,maria,6400 Travel,339.36,Staff travel expense ref 7378
+JE00559,2026-08-24,carla,maria,6100 Rent,2705.91,Monthly rent ref 8639
+JE00560,2026-06-19,carla,maria,6400 Travel,687.81,Staff travel expense ref 2173
+JE00561,2026-01-08,ben,john,6400 Travel,277.18,Staff travel expense ref 2573
+JE00562,2026-06-04,carla,john,6400 Travel,3086.55,Staff travel expense ref 1881
+JE00563,2026-11-12,dev,john,6200 Utilities,432.88,Utility bill ref 4403
+JE00564,2026-03-28,carla,john,6400 Travel,395.56,Staff travel expense ref 2116
+JE00565,2026-02-02,carla,john,6200 Utilities,809.37,Utility bill ref 9884
+JE00566,2026-01-30,carla,john,6300 Office Supplies,529.92,Office supplies purchase ref 3790
+JE00567,2026-05-19,ben,john,6100 Rent,1334.48,Monthly rent ref 7783
+JE00568,2026-04-22,asha,john,6300 Office Supplies,1302.76,Office supplies purchase ref 3857
+JE00569,2026-01-13,ben,john,6500 Professional Fees,872.1,Consulting invoice ref 9575
+JE00570,2026-02-09,ben,john,6100 Rent,656.95,Monthly rent ref 3545
+JE00571,2026-04-01,asha,maria,6100 Rent,1616.59,Monthly rent ref 7187
+JE00572,2026-04-07,ben,maria,6300 Office Supplies,777.15,Office supplies purchase ref 7209
+JE00573,2026-06-30,carla,maria,6300 Office Supplies,1192.43,misc
+JE00574,2026-07-24,ben,maria,6400 Travel,2030.19,Staff travel expense ref 7836
+JE00575,2026-05-19,asha,maria,6100 Rent,1621.22,Monthly rent ref 3234
+JE00576,2026-05-12,dev,john,6200 Utilities,1124.21,Utility bill ref 8621
+JE00577,2026-03-10,carla,maria,6300 Office Supplies,1285.25,Office supplies purchase ref 1196
+JE00578,2026-04-27,dev,maria,6400 Travel,369.37,Staff travel expense ref 1874
+JE00579,2026-10-06,dev,maria,6400 Travel,2373.54,Staff travel expense ref 1200
+JE00580,2026-09-11,dev,maria,6200 Utilities,9768.32,Utility bill ref 5514
+JE00581,2026-04-01,dev,john,6400 Travel,763.9,Staff travel expense ref 9828
+JE00582,2026-05-28,dev,john,6200 Utilities,1341.42,Utility bill ref 8142
+JE00583,2026-01-30,dev,maria,6200 Utilities,450.9,Utility bill ref 1146
+JE00584,2026-10-08,carla,maria,6100 Rent,398.76,Monthly rent ref 2361
+JE00585,2026-04-08,ben,maria,6500 Professional Fees,1245.68,Consulting invoice ref 2178
+JE00586,2026-06-17,asha,maria,6400 Travel,1746.69,Staff travel expense ref 1075
+JE00587,2026-09-01,carla,john,6500 Professional Fees,1216.76,Consulting invoice ref 9739
+JE00588,2026-06-18,carla,john,6500 Professional Fees,337.83,Consulting invoice ref 2159
+JE00589,2026-05-19,dev,john,6200 Utilities,748.1,Utility bill ref 4508
+JE00590,2026-11-23,asha,maria,6500 Professional Fees,1858.62,Consulting invoice ref 2797
+JE00591,2026-02-03,ben,john,6200 Utilities,1052.31,Utility bill ref 5036
+JE00592,2026-03-03,carla,john,6300 Office Supplies,1388.08,Office supplies purchase ref 5558
+JE00593,2026-05-14,ben,maria,6200 Utilities,595.41,Utility bill ref 7450
+JE00594,2026-04-30,asha,john,6400 Travel,1860.04,Staff travel expense ref 3392
+JE00595,2026-01-14,dev,maria,6200 Utilities,2025.34,Utility bill ref 4083
+JE00596,2026-06-15,carla,maria,6300 Office Supplies,10785.42,Office supplies purchase ref 7105
+JE00597,2026-04-24,asha,maria,6400 Travel,739.31,Staff travel expense ref 8261
+JE00598,2026-07-22,asha,john,6200 Utilities,457.46,Utility bill ref 7165
+JE00599,2026-06-12,ben,john,6500 Professional Fees,1485.86,Consulting invoice ref 2465
+JE00600,2026-06-26,dev,maria,6500 Professional Fees,2372.36,Consulting invoice ref 4128
+JE00601,2026-01-26,dev,john,6100 Rent,834.04,Monthly rent ref 3380
+JE00602,2026-02-05,dev,maria,6500 Professional Fees,889.58,Consulting invoice ref 8419
+JE00603,2026-04-28,ben,maria,6100 Rent,1066.8,Monthly rent ref 2736
+JE00604,2026-05-08,dev,maria,6300 Office Supplies,527.37,Office supplies purchase ref 3942
+JE00605,2026-07-21,asha,maria,6100 Rent,1244.84,Monthly rent ref 2818
+JE00606,2026-11-26,ben,john,6300 Office Supplies,1016.15,Office supplies purchase ref 8188
+JE00607,2026-11-09,ben,maria,6300 Office Supplies,1281.88,Office supplies purchase ref 7964
+JE00608,2026-10-08,ben,john,6400 Travel,2111.2,Staff travel expense ref 2096
+JE00609,2026-08-26,dev,john,6400 Travel,576.16,Staff travel expense ref 3775
+JE00610,2026-02-02,dev,john,6300 Office Supplies,1346.58,Office supplies purchase ref 1326
+JE00611,2026-04-02,carla,maria,6100 Rent,876.78,Monthly rent ref 1307
+JE00612,2026-09-24,dev,john,6400 Travel,474.46,Staff travel expense ref 4131
+JE00613,2026-09-08,ben,john,6100 Rent,1631.21,Monthly rent ref 4727
+JE00614,2026-05-29,ben,maria,6400 Travel,1622.15,Staff travel expense ref 8653
+JE00615,2026-01-16,dev,maria,6300 Office Supplies,1302.55,fix
+JE00616,2026-05-22,dev,maria,6500 Professional Fees,1136.12,Consulting invoice ref 1467
+JE00617,2026-06-05,ben,maria,6300 Office Supplies,1279.91,Office supplies purchase ref 5523
+JE00618,2026-04-28,carla,john,6400 Travel,1537.37,Staff travel expense ref 5349
+JE00619,2026-11-18,ben,john,6500 Professional Fees,810.43,Consulting invoice ref 9726
+JE00620,2026-11-19,carla,john,6300 Office Supplies,827.81,Office supplies purchase ref 9338
+JE00621,2026-07-06,asha,maria,6300 Office Supplies,3002.77,Office supplies purchase ref 8363
+JE00622,2026-03-30,asha,john,6200 Utilities,9539.42,Utility bill ref 4178
+JE00623,2026-05-08,carla,maria,6300 Office Supplies,515.87,Office supplies purchase ref 1529
+JE00624,2026-09-30,asha,maria,6100 Rent,1214.26,Monthly rent ref 3653
+JE00625,2026-01-23,carla,maria,6200 Utilities,463.84,Utility bill ref 2067
+JE00626,2026-10-26,ben,maria,6200 Utilities,9780.65,Utility bill ref 2085
+JE00627,2026-04-22,carla,maria,6300 Office Supplies,722.54,Office supplies purchase ref 4983
+JE00628,2026-02-04,carla,john,6400 Travel,1742.94,Staff travel expense ref 3829
+JE00629,2026-03-27,ben,john,6500 Professional Fees,2974.32,Consulting invoice ref 9300
+JE00630,2026-02-09,carla,john,6500 Professional Fees,607.47,Consulting invoice ref 4098
+JE00631,2026-04-20,ben,john,6200 Utilities,862.88,Utility bill ref 5071
+JE00632,2026-03-05,carla,john,6200 Utilities,1142.94,Utility bill ref 5298
+JE00633,2026-07-23,asha,john,6400 Travel,813.44,Staff travel expense ref 1348
+JE00634,2026-04-23,carla,john,6100 Rent,247.15,Monthly rent ref 8191
+JE00635,2026-10-23,carla,maria,6500 Professional Fees,994.81,Consulting invoice ref 8885
+JE00636,2026-04-17,dev,maria,6500 Professional Fees,1701.37,Consulting invoice ref 5206
+JE00637,2026-10-06,asha,maria,6200 Utilities,1129.4,Utility bill ref 4319
+JE00638,2026-05-08,asha,maria,6400 Travel,949.33,Staff travel expense ref 3764
+JE00639,2026-04-21,ben,maria,6400 Travel,712.21,Staff travel expense ref 4108
+JE00640,2026-09-15,asha,maria,6500 Professional Fees,1779.05,Consulting invoice ref 3390
+JE00641,2026-04-10,carla,maria,6500 Professional Fees,1556.39,Consulting invoice ref 9187
+JE00642,2026-01-20,carla,carla,6200 Utilities,2063.82,Utility bill ref 5847
+JE00643,2026-09-24,ben,maria,6500 Professional Fees,548.32,Consulting invoice ref 1834
+JE00644,2026-02-12,carla,john,6100 Rent,1013.88,Monthly rent ref 1728
+JE00645,2026-10-06,dev,john,6400 Travel,593.07,Staff travel expense ref 6659
+JE00646,2026-09-09,carla,john,6300 Office Supplies,454.99,Office supplies purchase ref 1403
+JE00647,2026-02-03,carla,john,6100 Rent,6302.43,Monthly rent ref 2946
+JE00648,2026-08-05,ben,maria,6400 Travel,463.1,Staff travel expense ref 9072
+JE00649,2026-08-24,carla,maria,6200 Utilities,475.73,Utility bill ref 2839
+JE00650,2026-10-23,carla,carla,6300 Office Supplies,532.72,Office supplies purchase ref 3475
+JE00651,2026-03-06,dev,maria,6200 Utilities,359.63,Utility bill ref 7372
+JE00652,2026-04-14,carla,maria,6200 Utilities,667.53,Utility bill ref 1655
+JE00653,2026-07-24,asha,john,6400 Travel,2786.49,Staff travel expense ref 1043
+JE00654,2026-05-04,ben,john,6200 Utilities,575.45,Utility bill ref 2826
+JE00655,2026-10-19,ben,maria,6300 Office Supplies,1430.24,Office supplies purchase ref 3921
+JE00656,2026-05-25,ben,john,6300 Office Supplies,1704.01,Office supplies purchase ref 6559
+JE00657,2026-10-02,asha,maria,6500 Professional Fees,938.25,Consulting invoice ref 4461
+JE00658,2026-04-28,asha,maria,6400 Travel,1784.26,Staff travel expense ref 1910
+JE00659,2026-10-02,ben,john,6400 Travel,1530.11,Staff travel expense ref 9272
+JE00660,2026-01-22,asha,maria,6500 Professional Fees,2268.14,Consulting invoice ref 3636
+JE00661,2026-05-13,dev,maria,6200 Utilities,4958.96,Utility bill ref 2880
+JE00662,2026-07-10,ben,maria,6100 Rent,2945.98,Monthly rent ref 2396
+JE00663,2026-04-15,dev,maria,6200 Utilities,1582.64,Utility bill ref 2247
+JE00664,2026-08-19,asha,john,6100 Rent,6781.44,Monthly rent ref 5999
+JE00665,2026-08-06,asha,maria,6300 Office Supplies,2733.08,Office supplies purchase ref 2532
+JE00666,2026-09-01,dev,maria,6300 Office Supplies,2784.87,Office supplies purchase ref 1013
+JE00667,2026-11-26,dev,john,6100 Rent,730.76,Monthly rent ref 8518
+JE00668,2026-01-08,dev,maria,6200 Utilities,538.07,Utility bill ref 7614
+JE00669,2026-06-05,carla,john,6200 Utilities,739.09,Utility bill ref 4835
+JE00670,2026-06-12,asha,john,6500 Professional Fees,3080.43,Consulting invoice ref 4608
+JE00671,2026-07-10,dev,john,6100 Rent,3278.13,Monthly rent ref 1465
+JE00672,2026-10-22,asha,john,6100 Rent,1470.07,Monthly rent ref 7868
+JE00673,2026-10-02,ben,maria,6200 Utilities,883.32,Utility bill ref 4298
+JE00674,2026-06-04,ben,maria,6200 Utilities,2730.4,Utility bill ref 7891
+JE00675,2026-10-15,ben,maria,6200 Utilities,185.75,Utility bill ref 2349
+JE00676,2026-07-21,carla,maria,6200 Utilities,2439.97,Utility bill ref 9703
+JE00677,2026-02-03,asha,maria,6500 Professional Fees,1067.55,Consulting invoice ref 2355
+JE00678,2026-01-16,ben,john,6100 Rent,10036.15,Monthly rent ref 3425
+JE00679,2026-04-22,carla,maria,6100 Rent,3581.62,Monthly rent ref 1646
+JE00680,2026-09-09,dev,maria,6200 Utilities,943.06,Utility bill ref 3754
+JE00681,2026-03-06,dev,john,6300 Office Supplies,630.54,Office supplies purchase ref 3318
+JE00682,2026-02-11,ben,john,6300 Office Supplies,1846.84,Office supplies purchase ref 2992
+JE00683,2026-08-19,dev,maria,6400 Travel,424.9,Staff travel expense ref 9031
+JE00684,2026-03-24,carla,john,6200 Utilities,1421.11,Utility bill ref 8852
+JE00685,2026-06-29,dev,john,6200 Utilities,493.53,Utility bill ref 7136
+JE00686,2026-05-20,asha,john,6300 Office Supplies,8312.57,Office supplies purchase ref 4135
+JE00687,2026-05-11,asha,john,6100 Rent,541.01,Monthly rent ref 5748
+JE00688,2026-11-06,dev,maria,6500 Professional Fees,906.19,Consulting invoice ref 7759
+JE00689,2026-10-07,asha,maria,6400 Travel,155.8,Staff travel expense ref 9101
+JE00690,2026-01-23,asha,john,6100 Rent,1134.68,Monthly rent ref 3358
+JE00691,2026-01-21,dev,john,6400 Travel,321.73,Staff travel expense ref 7464
+JE00692,2026-04-17,dev,john,6300 Office Supplies,670.98,fix
+JE00693,2026-03-05,carla,maria,6300 Office Supplies,1057.86,Office supplies purchase ref 4933
+JE00694,2026-11-30,ben,maria,6200 Utilities,290.64,Utility bill ref 7219
+JE00695,2026-04-23,ben,john,6300 Office Supplies,770.06,Office supplies purchase ref 6143
+JE00696,2026-05-15,dev,john,6300 Office Supplies,1756.3,Office supplies purchase ref 4107
+JE00697,2026-07-27,carla,maria,6400 Travel,627.63,fix
+JE00698,2026-07-28,dev,john,6400 Travel,548.53,Staff travel expense ref 7998
+JE00699,2026-02-04,ben,john,6100 Rent,164.39,Monthly rent ref 5746
+JE00700,2026-08-14,ben,maria,6300 Office Supplies,3868.19,Office supplies purchase ref 2639
+JE00701,2026-01-06,carla,john,6200 Utilities,3246.75,Utility bill ref 8446
+JE00702,2026-07-16,ben,maria,6500 Professional Fees,1795.41,Consulting invoice ref 8534
+JE00703,2026-01-13,carla,maria,6500 Professional Fees,3789.21,Consulting invoice ref 5677
+JE00704,2026-01-16,dev,maria,6200 Utilities,2716.31,Utility bill ref 2445
+JE00705,2026-11-03,dev,maria,6200 Utilities,4710.95,Utility bill ref 5545
+JE00706,2026-02-05,asha,maria,6500 Professional Fees,485.58,Consulting invoice ref 8697
+JE00707,2026-10-07,dev,john,6200 Utilities,499.46,Utility bill ref 8223
+JE00708,2026-05-14,asha,maria,6100 Rent,988.52,Monthly rent ref 9384
+JE00709,2026-08-05,carla,john,6500 Professional Fees,1981.79,Consulting invoice ref 5969
+JE00710,2026-10-01,carla,maria,6400 Travel,811.69,Staff travel expense ref 6645
+JE00711,2026-09-15,dev,maria,6400 Travel,714.75,Staff travel expense ref 8461
+JE00712,2026-01-19,carla,john,6500 Professional Fees,565.63,Consulting invoice ref 1505
+JE00713,2026-09-17,carla,john,6300 Office Supplies,676.09,Office supplies purchase ref 5162
+JE00714,2026-02-10,ben,maria,6500 Professional Fees,400.4,Consulting invoice ref 3853
+JE00715,2026-04-30,asha,maria,6500 Professional Fees,625.03,Consulting invoice ref 3040
+JE00716,2026-03-13,ben,maria,6500 Professional Fees,3158.98,Consulting invoice ref 8272
+JE00717,2026-09-15,carla,maria,6200 Utilities,775.43,Utility bill ref 9208
+JE00718,2026-11-02,asha,john,6500 Professional Fees,530.55,Consulting invoice ref 3294
+JE00719,2026-06-30,carla,john,6400 Travel,2017.71,Staff travel expense ref 6752
+JE00720,2026-01-06,asha,john,6300 Office Supplies,541.86,Office supplies purchase ref 2571
+JE00721,2026-02-18,ben,maria,6400 Travel,1000.79,Staff travel expense ref 1111
+JE00722,2026-06-18,asha,maria,6200 Utilities,3301.69,Utility bill ref 8472
+JE00723,2026-02-16,carla,john,6200 Utilities,2105.38,Utility bill ref 4377
+JE00724,2026-02-27,carla,maria,6300 Office Supplies,596.1,Office supplies purchase ref 5950
+JE00725,2026-03-23,ben,maria,6300 Office Supplies,189.8,Office supplies purchase ref 6793
+JE00726,2026-04-06,carla,john,6200 Utilities,1706.95,Utility bill ref 3144
+JE00727,2026-03-26,ben,john,6200 Utilities,2904.98,Utility bill ref 1278
+JE00728,2026-08-14,asha,john,6400 Travel,1461.23,Staff travel expense ref 7091
+JE00729,2026-04-17,ben,maria,6400 Travel,4295.89,Staff travel expense ref 1371
+JE00730,2026-08-06,asha,john,6300 Office Supplies,1210.75,Office supplies purchase ref 6927
+JE00731,2026-08-03,dev,maria,6300 Office Supplies,1709.9,Office supplies purchase ref 8440
+JE00732,2026-07-27,ben,john,6100 Rent,4563.45,Monthly rent ref 9360
+JE00733,2026-02-16,dev,maria,6100 Rent,259.72,Monthly rent ref 1234
+JE00734,2026-01-27,carla,maria,6200 Utilities,1036.9,Utility bill ref 6417
+JE00735,2026-10-16,ben,maria,6300 Office Supplies,2747.94,Office supplies purchase ref 2493
+JE00736,2026-05-14,dev,john,6100 Rent,1232.02,Monthly rent ref 8021
+JE00737,2026-10-15,asha,john,6400 Travel,548.8,Staff travel expense ref 3658
+JE00738,2026-01-30,ben,maria,6300 Office Supplies,1817.09,Office supplies purchase ref 6115
+JE00739,2026-05-26,ben,john,6500 Professional Fees,2059.02,Consulting invoice ref 7005
+JE00740,2026-09-09,ben,maria,6400 Travel,854.47,Staff travel expense ref 5158
+JE00741,2026-09-26,asha,john,6400 Travel,286.21,Staff travel expense ref 6993
+JE00742,2026-10-23,dev,john,6200 Utilities,206.85,Utility bill ref 3803
+JE00743,2026-01-29,ben,maria,6400 Travel,2146.63,Staff travel expense ref 5447
+JE00744,2026-10-14,carla,john,6200 Utilities,1461.42,Utility bill ref 4158
+JE00745,2026-10-30,dev,maria,6500 Professional Fees,2715.84,Consulting invoice ref 3054
+JE00746,2026-07-09,asha,maria,6500 Professional Fees,1558.71,Consulting invoice ref 4108
+JE00747,2026-01-21,ben,john,6200 Utilities,1829.78,Utility bill ref 3171
+JE00748,2026-06-16,dev,john,6300 Office Supplies,1034.24,Office supplies purchase ref 7289
+JE00749,2026-03-04,ben,maria,6300 Office Supplies,3020.1,Office supplies purchase ref 5179
+JE00750,2026-10-01,ben,maria,6200 Utilities,2378.91,Utility bill ref 8434
+JE00751,2026-11-27,carla,maria,6400 Travel,2429.6,Staff travel expense ref 8765
+JE00752,2026-10-21,ben,john,6500 Professional Fees,1404.63,Consulting invoice ref 1044
+JE00753,2026-02-26,dev,maria,6400 Travel,1596.96,Staff travel expense ref 9936
+JE00754,2026-09-29,ben,john,6200 Utilities,567.84,Utility bill ref 9198
+JE00755,2026-03-11,ben,maria,6500 Professional Fees,2516.52,Consulting invoice ref 6088
+JE00756,2026-03-17,ben,john,6400 Travel,1022.22,Staff travel expense ref 9211
+JE00757,2026-07-08,asha,maria,6200 Utilities,495.58,Utility bill ref 5424
+JE00758,2026-10-27,carla,maria,6200 Utilities,378.15,Utility bill ref 4503
+JE00759,2026-04-10,carla,john,6300 Office Supplies,801.29,Office supplies purchase ref 5025
+JE00760,2026-06-08,ben,john,6300 Office Supplies,1090.01,Office supplies purchase ref 2093
+JE00761,2026-09-18,dev,john,6300 Office Supplies,634.19,Office supplies purchase ref 7710
+JE00762,2026-09-24,carla,john,6400 Travel,1298.76,Staff travel expense ref 1777
+JE00763,2026-08-11,ben,john,6300 Office Supplies,3543.83,Office supplies purchase ref 7651
+JE00764,2026-08-12,asha,maria,6400 Travel,1178.65,Staff travel expense ref 2493
+JE00765,2026-05-11,ben,maria,6500 Professional Fees,2730.3,Consulting invoice ref 8880
+JE00766,2026-10-20,asha,maria,6300 Office Supplies,2881.14,Office supplies purchase ref 5887
+JE00767,2026-11-11,ben,john,6100 Rent,686.67,Monthly rent ref 8835
+JE00768,2026-06-26,asha,maria,6400 Travel,504.96,Staff travel expense ref 6035
+JE00769,2026-01-08,ben,john,6400 Travel,4073.6,Staff travel expense ref 9031
+JE00770,2026-02-26,carla,john,6200 Utilities,7436.39,Utility bill ref 1662
+JE00771,2026-04-10,asha,john,6200 Utilities,3069.51,Utility bill ref 2255
+JE00772,2026-03-17,ben,john,6500 Professional Fees,686.27,Consulting invoice ref 4636
+JE00773,2026-05-21,carla,john,6100 Rent,1571.6,Monthly rent ref 5610
+JE00774,2026-04-29,carla,maria,6200 Utilities,830.55,Utility bill ref 3289
+JE00775,2026-10-08,dev,maria,6400 Travel,796.61,Staff travel expense ref 2229
+JE00776,2026-10-26,dev,maria,6300 Office Supplies,648.98,Office supplies purchase ref 2780
+JE00777,2026-01-13,ben,john,6300 Office Supplies,1616.73,Office supplies purchase ref 3448
+JE00778,2026-03-03,asha,john,6400 Travel,3837.68,Staff travel expense ref 1839
+JE00779,2026-11-26,asha,maria,6300 Office Supplies,2940.37,Office supplies purchase ref 8598
+JE00780,2026-09-14,dev,maria,6200 Utilities,631.38,Utility bill ref 2592
+JE00781,2026-09-16,asha,john,6200 Utilities,905.22,Utility bill ref 5472
+JE00782,2026-03-17,asha,john,6500 Professional Fees,394.02,Consulting invoice ref 1975
+JE00783,2026-07-11,dev,maria,6100 Rent,3358.7,Monthly rent ref 8176
+JE00784,2026-08-21,carla,john,6300 Office Supplies,1232.14,Office supplies purchase ref 4930
+JE00785,2026-09-08,dev,john,6400 Travel,450.5,Staff travel expense ref 1904
+JE00786,2026-01-26,carla,john,6100 Rent,1298.15,Monthly rent ref 1797
+JE00787,2026-01-20,dev,john,6400 Travel,1396.61,Staff travel expense ref 9918
+JE00788,2026-09-24,asha,john,6200 Utilities,1929.9,Utility bill ref 2973
+JE00789,2026-07-21,ben,john,6400 Travel,1157.53,Staff travel expense ref 6836
+JE00790,2026-03-27,carla,maria,6100 Rent,2518.69,Monthly rent ref 8084
+JE00791,2026-02-02,carla,maria,6100 Rent,273.78,Monthly rent ref 4162
+JE00792,2026-08-19,asha,john,6400 Travel,815.2,Staff travel expense ref 6204
+JE00793,2026-06-02,ben,john,6500 Professional Fees,398.8,Consulting invoice ref 8521
+JE00794,2026-09-04,asha,john,6300 Office Supplies,4367.45,Office supplies purchase ref 1735
+JE00795,2026-06-25,carla,john,6300 Office Supplies,515.15,Office supplies purchase ref 4179
+JE00796,2026-09-15,ben,john,6400 Travel,3339.77,Staff travel expense ref 6478
+JE00797,2026-06-01,carla,john,6100 Rent,264.78,Monthly rent ref 2071
+JE00798,2026-04-21,carla,john,6400 Travel,2532.2,Staff travel expense ref 9130
+JE00799,2026-01-08,asha,maria,6100 Rent,472.67,Monthly rent ref 8858
+JE00800,2026-01-14,ben,maria,6300 Office Supplies,300.29,Office supplies purchase ref 5691
+JE00801,2026-09-14,carla,maria,6200 Utilities,1828.05,Utility bill ref 4911
+JE00802,2026-04-07,carla,john,6400 Travel,2203.01,Staff travel expense ref 8905
+JE00803,2026-11-20,dev,john,6500 Professional Fees,2233.45,Consulting invoice ref 7650
+JE00804,2026-03-16,dev,john,6200 Utilities,255.42,Utility bill ref 2164
+JE00805,2026-10-14,ben,john,6200 Utilities,2378.39,Utility bill ref 5164
+JE00806,2026-08-17,ben,john,6400 Travel,961.98,Staff travel expense ref 5447
+JE00807,2026-06-24,ben,john,6200 Utilities,756.69,Utility bill ref 1410
+JE00808,2026-05-26,carla,maria,6200 Utilities,3654.1,Utility bill ref 7825
+JE00809,2026-05-05,carla,john,6200 Utilities,1491.91,Utility bill ref 3092
+JE00810,2026-09-14,carla,maria,6100 Rent,1048.22,Monthly rent ref 3494
+JE00811,2026-04-15,dev,maria,6300 Office Supplies,1005.43,Office supplies purchase ref 3887
+JE00812,2026-11-10,ben,john,6200 Utilities,2644.66,Utility bill ref 2798
+JE00813,2026-01-02,ben,john,6400 Travel,892.46,Staff travel expense ref 4729
+JE00814,2026-04-16,carla,maria,6200 Utilities,890.97,Utility bill ref 8513
+JE00815,2026-10-08,ben,john,6100 Rent,553.12,Monthly rent ref 6011
+JE00816,2026-01-13,dev,john,6200 Utilities,236.88,Utility bill ref 1151
+JE00817,2026-05-26,asha,john,6100 Rent,660.19,Monthly rent ref 2066
+JE00818,2026-04-02,asha,maria,6100 Rent,715.49,Monthly rent ref 5833
+JE00819,2026-02-11,asha,maria,6100 Rent,2046.52,Monthly rent ref 1842
+JE00820,2026-04-21,ben,john,6200 Utilities,319.71,Utility bill ref 4684
+JE00821,2026-06-15,dev,maria,6100 Rent,1104.71,Monthly rent ref 1974
+JE00822,2026-02-18,dev,john,6100 Rent,5113.28,Monthly rent ref 6808
+JE00823,2026-07-01,dev,john,6400 Travel,2403.16,Staff travel expense ref 1795
+JE00824,2026-03-10,dev,john,6300 Office Supplies,1627.2,Office supplies purchase ref 2119
+JE00825,2026-08-25,dev,maria,6100 Rent,2836.09,Monthly rent ref 3174
+JE00826,2026-05-07,carla,john,6300 Office Supplies,2635.56,Office supplies purchase ref 6335
+JE00827,2026-05-18,dev,maria,6100 Rent,475.23,Monthly rent ref 6109
+JE00828,2026-02-19,carla,john,6500 Professional Fees,2056.91,Consulting invoice ref 2063
+JE00829,2026-04-21,asha,john,6300 Office Supplies,3277.3,Office supplies purchase ref 3196
+JE00830,2026-01-13,ben,john,6500 Professional Fees,3867.26,Consulting invoice ref 5991
+JE00831,2026-10-19,asha,maria,6100 Rent,538.17,Monthly rent ref 7066
+JE00832,2026-07-16,ben,john,6100 Rent,585.98,Monthly rent ref 5274
+JE00833,2026-04-24,carla,john,6200 Utilities,1649.31,Utility bill ref 6348
+JE00834,2026-07-08,carla,john,6500 Professional Fees,1733.32,Consulting invoice ref 8083
+JE00835,2026-09-03,ben,john,6300 Office Supplies,240.8,Office supplies purchase ref 1772
+JE00836,2026-01-05,asha,john,6400 Travel,380.79,Staff travel expense ref 2177
+JE00837,2026-11-26,asha,john,6500 Professional Fees,1400.33,Consulting invoice ref 3552
+JE00838,2026-04-20,carla,john,6100 Rent,2731.62,Monthly rent ref 6845
+JE00839,2026-11-06,asha,maria,6500 Professional Fees,1228.23,Consulting invoice ref 7989
+JE00840,2026-11-02,dev,john,6300 Office Supplies,570.18,Office supplies purchase ref 7195
+JE00841,2026-06-24,asha,maria,6100 Rent,658.14,Monthly rent ref 3231
+JE00842,2026-09-23,carla,john,6100 Rent,416.41,Monthly rent ref 7688
+JE00843,2026-02-06,ben,john,6300 Office Supplies,2094.01,Office supplies purchase ref 5885
+JE00844,2026-04-06,asha,john,6500 Professional Fees,2482.39,Consulting invoice ref 3297
+JE00845,2026-03-09,carla,maria,6300 Office Supplies,2735.51,Office supplies purchase ref 2153
+JE00846,2026-06-18,ben,john,6500 Professional Fees,1694.43,Consulting invoice ref 7119
+JE00847,2026-03-13,carla,john,6400 Travel,183.46,Staff travel expense ref 8875
+JE00848,2026-04-03,carla,maria,6500 Professional Fees,3868.94,Consulting invoice ref 2732
+JE00849,2026-09-07,asha,maria,6100 Rent,615.48,Monthly rent ref 1546
+JE00850,2026-02-24,asha,john,6500 Professional Fees,654.87,Consulting invoice ref 9351
+JE00851,2026-02-17,ben,john,6500 Professional Fees,1368.48,Consulting invoice ref 5940
+JE00852,2026-06-08,dev,john,6100 Rent,603.72,Monthly rent ref 8688
+JE00853,2026-09-09,asha,john,6500 Professional Fees,599.34,Consulting invoice ref 8462
+JE00854,2026-03-24,ben,john,6300 Office Supplies,3419.68,Office supplies purchase ref 4569
+JE00855,2026-08-07,carla,john,6400 Travel,3017.33,Staff travel expense ref 1996
+JE00856,2026-09-08,ben,maria,6400 Travel,986.65,Staff travel expense ref 5396
+JE00857,2026-05-29,carla,john,6400 Travel,1960.24,Staff travel expense ref 3507
+JE00858,2026-11-12,asha,maria,6400 Travel,2005.98,Staff travel expense ref 4921
+JE00859,2026-05-13,ben,maria,6200 Utilities,199.83,Utility bill ref 7680
+JE00860,2026-07-09,asha,maria,6100 Rent,1201.16,Monthly rent ref 4505
+JE00861,2026-10-12,dev,maria,6200 Utilities,1072.83,Utility bill ref 6421
+JE00862,2026-09-21,ben,maria,6300 Office Supplies,1121.77,Office supplies purchase ref 4444
+JE00863,2026-02-19,dev,maria,6200 Utilities,5569.83,Utility bill ref 7354
+JE00864,2026-01-02,ben,maria,6500 Professional Fees,1050.85,Consulting invoice ref 9080
+JE00865,2026-03-20,dev,john,6200 Utilities,1414.31,misc
+JE00866,2026-09-08,asha,john,6200 Utilities,585.57,Utility bill ref 3831
+JE00867,2026-08-17,dev,john,6400 Travel,1020.67,Staff travel expense ref 3237
+JE00868,2026-02-03,dev,john,6300 Office Supplies,1349.42,Office supplies purchase ref 6465
+JE00869,2026-10-15,ben,maria,6400 Travel,1297.8,Staff travel expense ref 6555
+JE00870,2026-03-13,carla,maria,6500 Professional Fees,3317.53,Consulting invoice ref 8220
+JE00871,2026-02-17,asha,maria,6300 Office Supplies,7421.81,Office supplies purchase ref 8944
+JE00872,2026-05-29,dev,maria,6100 Rent,416.53,Monthly rent ref 2286
+JE00873,2026-01-22,ben,maria,6400 Travel,2978.63,Staff travel expense ref 1146
+JE00874,2026-09-30,carla,john,6100 Rent,317.9,Monthly rent ref 1102
+JE00875,2026-08-07,ben,maria,6500 Professional Fees,2561.28,Consulting invoice ref 6498
+JE00876,2026-03-31,asha,maria,6400 Travel,7243.19,Staff travel expense ref 3247
+JE00877,2026-04-10,dev,john,6400 Travel,2415.83,Staff travel expense ref 7847
+JE00878,2026-03-10,ben,maria,6500 Professional Fees,2554.86,Consulting invoice ref 8194
+JE00879,2026-05-11,dev,maria,6500 Professional Fees,213.62,Consulting invoice ref 9243
+JE00880,2026-11-18,asha,maria,6200 Utilities,1512.54,Utility bill ref 3384
+JE00881,2026-04-17,ben,john,6100 Rent,709.27,Monthly rent ref 3318
+JE00882,2026-11-13,asha,maria,6500 Professional Fees,559.61,Consulting invoice ref 7354
+JE00883,2026-04-08,carla,maria,6400 Travel,410.1,Staff travel expense ref 7083
+JE00884,2026-08-04,ben,maria,6400 Travel,1618.82,Staff travel expense ref 3531
+JE00885,2026-08-17,ben,maria,6200 Utilities,1035.25,Utility bill ref 7399
+JE00886,2026-06-01,ben,john,6100 Rent,538.16,Monthly rent ref 7861
+JE00887,2026-09-29,ben,john,6400 Travel,1616.86,Staff travel expense ref 3455
+JE00888,2026-04-22,dev,maria,6500 Professional Fees,3424.97,Consulting invoice ref 1562
+JE00889,2026-08-17,asha,maria,6100 Rent,1032.13,Monthly rent ref 5875
+JE00890,2026-08-18,carla,john,6400 Travel,770.2,Staff travel expense ref 3105
+JE00891,2026-06-30,asha,john,6500 Professional Fees,2815.12,Consulting invoice ref 1386
+JE00892,2026-09-11,carla,john,6300 Office Supplies,1256.9,Office supplies purchase ref 1641
+JE00893,2026-01-14,ben,maria,6400 Travel,1553.4,Staff travel expense ref 3729
+JE00894,2026-11-30,asha,maria,6300 Office Supplies,2180.34,Office supplies purchase ref 4651
+JE00895,2026-01-13,carla,maria,6400 Travel,3023.28,Staff travel expense ref 7404
+JE00896,2026-03-03,ben,maria,6200 Utilities,275.81,Utility bill ref 3706
+JE00897,2026-09-28,asha,maria,6200 Utilities,451.67,Utility bill ref 2675
+JE00898,2026-01-23,dev,maria,6100 Rent,752.46,Monthly rent ref 5191
+JE00899,2026-09-16,dev,maria,6200 Utilities,1240.49,Utility bill ref 9678
+JE00900,2026-08-27,asha,john,6100 Rent,644.16,Monthly rent ref 3085
+JE00901,2026-01-22,asha,john,6100 Rent,442.74,Monthly rent ref 1689
+JE00902,2026-11-25,carla,john,6200 Utilities,5489.53,Utility bill ref 6032
+JE00903,2026-06-09,carla,maria,6500 Professional Fees,2048.67,Consulting invoice ref 1361
+JE00904,2026-05-01,carla,maria,6400 Travel,1136.52,Staff travel expense ref 6624
+JE00905,2026-09-10,ben,john,6500 Professional Fees,572.28,Consulting invoice ref 5423
+JE00906,2026-01-20,dev,maria,6100 Rent,3994.95,fix
+JE00907,2026-02-18,asha,john,6500 Professional Fees,643.29,Consulting invoice ref 3594
+JE00908,2026-01-09,asha,john,6400 Travel,403.83,Staff travel expense ref 2945
+JE00909,2026-09-10,ben,maria,6400 Travel,1697.46,Staff travel expense ref 5994
+JE00910,2026-02-20,carla,john,6300 Office Supplies,1059.82,Office supplies purchase ref 3787
+JE00911,2026-09-29,dev,john,6500 Professional Fees,1871.95,Consulting invoice ref 6843
+JE00912,2026-08-12,asha,maria,6400 Travel,553.9,Staff travel expense ref 6391
+JE00913,2026-11-24,asha,john,6100 Rent,2572.28,Monthly rent ref 4164
+JE00914,2026-09-22,dev,john,6500 Professional Fees,942.56,Consulting invoice ref 8670
+JE00915,2026-03-26,ben,john,6400 Travel,1345.01,Staff travel expense ref 1116
+JE00916,2026-04-21,dev,maria,6100 Rent,2139.85,Monthly rent ref 1303
+JE00917,2026-04-07,carla,maria,6400 Travel,1361.56,Staff travel expense ref 2250
+JE00918,2026-08-14,ben,maria,6500 Professional Fees,985.13,Consulting invoice ref 4114
+JE00919,2026-02-25,ben,maria,6300 Office Supplies,888.22,Office supplies purchase ref 2008
+JE00920,2026-02-03,carla,maria,6200 Utilities,1052.31,Utility bill ref 5036
+JE00921,2026-03-23,ben,maria,6500 Professional Fees,654.66,Consulting invoice ref 4196
+JE00922,2026-10-27,dev,john,6400 Travel,668.0,Staff travel expense ref 8079
+JE00923,2026-02-13,asha,john,6200 Utilities,1902.43,Utility bill ref 6005
+JE00924,2026-09-24,carla,john,6200 Utilities,2041.51,Utility bill ref 2095
+JE00925,2026-06-19,carla,maria,6500 Professional Fees,1811.1,Consulting invoice ref 3438
+JE00926,2026-01-13,ben,john,6400 Travel,330.82,Staff travel expense ref 8287
+JE00927,2026-01-02,carla,maria,6500 Professional Fees,1050.85,Consulting invoice ref 9080
+JE00928,2026-08-20,ben,maria,6100 Rent,823.99,Monthly rent ref 8560
+JE00929,2026-01-22,asha,maria,6200 Utilities,1174.98,Utility bill ref 2698
+JE00930,2026-11-13,ben,maria,6200 Utilities,2557.65,Utility bill ref 3813
+JE00931,2026-02-27,carla,john,6300 Office Supplies,784.77,Office supplies purchase ref 7388
+JE00932,2026-10-01,asha,maria,6300 Office Supplies,858.37,Office supplies purchase ref 2278
+JE00933,2026-11-16,asha,john,6200 Utilities,1609.62,Utility bill ref 6981
+JE00934,2026-04-02,asha,maria,6100 Rent,707.21,Monthly rent ref 8545
+JE00935,2026-01-12,carla,maria,6400 Travel,482.92,Staff travel expense ref 4789
+JE00936,2026-05-26,ben,maria,6100 Rent,382.4,Monthly rent ref 7557
+JE00937,2026-07-01,ben,maria,6300 Office Supplies,3434.37,Office supplies purchase ref 5382
+JE00938,2026-09-09,dev,maria,6200 Utilities,250.81,Utility bill ref 2190
+JE00939,2026-02-16,dev,maria,6100 Rent,1042.94,Monthly rent ref 3872
+JE00940,2026-11-30,asha,john,6500 Professional Fees,1794.48,Consulting invoice ref 9298
+JE00941,2026-03-11,asha,maria,6100 Rent,463.95,Monthly rent ref 6395
+JE00942,2026-11-09,dev,john,6100 Rent,1697.03,Monthly rent ref 8073
+JE00943,2026-05-26,ben,maria,6400 Travel,436.47,Staff travel expense ref 1575
+JE00944,2026-02-04,asha,maria,6500 Professional Fees,1349.69,Consulting invoice ref 3940
+JE00945,2026-11-20,ben,john,6100 Rent,558.33,Monthly rent ref 7368
+JE00946,2026-07-21,asha,john,6300 Office Supplies,1272.41,Office supplies purchase ref 1832
+JE00947,2026-10-23,carla,john,6500 Professional Fees,2375.36,Consulting invoice ref 3007
+JE00948,2026-04-02,carla,maria,6300 Office Supplies,653.3,Office supplies purchase ref 5055
+JE00949,2026-03-04,ben,maria,6200 Utilities,1195.07,Utility bill ref 5721
+JE00950,2026-04-08,dev,john,6500 Professional Fees,3981.96,Consulting invoice ref 7675
+JE00951,2026-05-06,asha,maria,6500 Professional Fees,1063.01,Consulting invoice ref 1931
+JE00952,2026-08-12,dev,john,6300 Office Supplies,2604.93,Office supplies purchase ref 8941
+JE00953,2026-04-21,ben,john,6400 Travel,236.64,Staff travel expense ref 1295
+JE00954,2026-01-14,asha,maria,6500 Professional Fees,202.76,Consulting invoice ref 3695
+JE00955,2026-07-08,carla,john,6200 Utilities,2028.16,Utility bill ref 5325
+JE00956,2026-08-11,dev,maria,6100 Rent,606.43,Monthly rent ref 3475
+JE00957,2026-10-15,carla,maria,6300 Office Supplies,792.42,Office supplies purchase ref 3831
+JE00958,2026-08-20,ben,john,6300 Office Supplies,1369.05,Office supplies purchase ref 4349
+JE00959,2026-01-01,dev,john,6300 Office Supplies,1801.36,Office supplies purchase ref 1326
+JE00960,2026-02-24,ben,john,6100 Rent,770.39,Monthly rent ref 6504
+JE00961,2026-08-07,dev,john,6100 Rent,2325.14,Monthly rent ref 5093
+JE00962,2026-04-07,asha,john,6100 Rent,1657.0,Monthly rent ref 6985
+JE00963,2026-06-23,asha,john,6300 Office Supplies,768.84,Office supplies purchase ref 7166
+JE00964,2026-11-11,carla,maria,6500 Professional Fees,954.0,Consulting invoice ref 8910
+JE00965,2026-05-13,carla,maria,6100 Rent,963.55,Monthly rent ref 9766
+JE00966,2026-09-04,dev,john,6200 Utilities,2036.75,Utility bill ref 7566
+JE00967,2026-01-27,carla,maria,6100 Rent,2044.82,Monthly rent ref 6831
+JE00968,2026-08-21,ben,john,6300 Office Supplies,1232.14,Office supplies purchase ref 4930
+JE00969,2026-09-30,dev,maria,6500 Professional Fees,1113.42,Consulting invoice ref 5642
+JE00970,2026-06-18,carla,maria,6500 Professional Fees,797.92,Consulting invoice ref 9977
+JE00971,2026-06-30,carla,john,6100 Rent,1620.34,Monthly rent ref 1489
+JE00972,2026-03-19,ben,john,6400 Travel,830.03,Staff travel expense ref 7440
+JE00973,2026-01-22,dev,maria,6100 Rent,338.79,Monthly rent ref 8746
+JE00974,2026-08-07,asha,maria,6200 Utilities,50000.0,Utility bill ref 4175
+JE00975,2026-08-14,asha,john,6300 Office Supplies,1534.96,Office supplies purchase ref 8905
+JE00976,2026-10-01,carla,john,6300 Office Supplies,832.03,Office supplies purchase ref 9111
+JE00977,2026-05-29,asha,john,6500 Professional Fees,720.88,Consulting invoice ref 1683
+JE00978,2026-04-21,ben,maria,6500 Professional Fees,1048.63,Consulting invoice ref 6351
+JE00979,2026-04-16,ben,john,6300 Office Supplies,1617.36,Office supplies purchase ref 2690
+JE00980,2026-05-01,asha,john,6500 Professional Fees,874.34,Consulting invoice ref 1186
+JE00981,2026-08-21,dev,maria,6400 Travel,320.85,Staff travel expense ref 3952
+JE00982,2026-08-19,dev,john,6100 Rent,1089.39,Monthly rent ref 1270
+JE00983,2026-02-23,dev,john,6100 Rent,506.74,Monthly rent ref 8039
+JE00984,2026-10-28,asha,maria,6100 Rent,1422.13,Monthly rent ref 3317
+JE00985,2026-06-08,dev,maria,6300 Office Supplies,1542.1,Office supplies purchase ref 1060
+JE00986,2026-09-08,asha,john,6400 Travel,317.54,Staff travel expense ref 4503
+JE00987,2026-06-10,ben,john,6200 Utilities,580.25,Utility bill ref 9699
+JE00988,2026-05-29,dev,john,6300 Office Supplies,1773.79,Office supplies purchase ref 4375
+JE00989,2026-08-18,ben,john,6300 Office Supplies,738.43,Office supplies purchase ref 8439
+JE00990,2026-11-06,ben,john,6100 Rent,619.9,Monthly rent ref 4060
+JE00991,2026-01-28,dev,john,6400 Travel,1934.74,Staff travel expense ref 6066
+JE00992,2026-09-08,asha,john,6100 Rent,4175.11,Monthly rent ref 8118
+JE00993,2026-07-24,ben,maria,6200 Utilities,1061.81,Utility bill ref 6293
+JE00994,2026-10-13,carla,john,6500 Professional Fees,1216.25,Consulting invoice ref 6142
+JE00995,2026-03-19,carla,john,6500 Professional Fees,1202.44,Consulting invoice ref 7823
+JE00996,2026-10-13,dev,maria,6300 Office Supplies,2929.88,Office supplies purchase ref 4465
+JE00997,2026-07-23,carla,john,6100 Rent,501.32,Monthly rent ref 7462
+JE00998,2026-06-16,ben,john,6400 Travel,1487.22,Staff travel expense ref 5176
+JE00999,2026-06-23,dev,john,6200 Utilities,303.67,Utility bill ref 7364
+JE01000,2026-11-20,ben,john,6200 Utilities,1194.79,Utility bill ref 9246
+JE01001,2026-10-12,asha,maria,6400 Travel,1188.13,Staff travel expense ref 5889
+JE01002,2026-06-23,carla,john,6300 Office Supplies,5355.12,Office supplies purchase ref 6361
+JE01003,2026-09-24,carla,john,6200 Utilities,2656.61,Utility bill ref 4890
+JE01004,2026-02-20,ben,john,6500 Professional Fees,2399.16,Consulting invoice ref 5362
+JE01005,2026-11-23,asha,maria,6100 Rent,1926.29,Monthly rent ref 5260
+JE01006,2026-08-24,ben,john,6400 Travel,3531.36,Staff travel expense ref 7411
+JE01007,2026-09-29,asha,maria,6300 Office Supplies,913.96,Office supplies purchase ref 3731
+JE01008,2026-07-01,carla,john,6400 Travel,354.21,Staff travel expense ref 2231
+JE01009,2026-08-06,ben,maria,6200 Utilities,5716.52,Utility bill ref 5320
+JE01010,2026-02-09,asha,john,6100 Rent,3418.17,Monthly rent ref 6820
+JE01011,2026-04-06,ben,maria,6300 Office Supplies,2634.42,Office supplies purchase ref 5672
+JE01012,2026-09-24,dev,maria,6100 Rent,1787.54,Monthly rent ref 5602
+JE01013,2026-05-22,carla,john,6400 Travel,1112.89,Staff travel expense ref 7398
+JE01014,2026-10-29,dev,maria,6100 Rent,2391.8,Monthly rent ref 3889
+JE01015,2026-09-21,dev,maria,6500 Professional Fees,1971.06,Consulting invoice ref 5345
+JE01016,2026-04-14,asha,john,6200 Utilities,907.05,Utility bill ref 3097
+JE01017,2026-10-23,ben,maria,6200 Utilities,1330.3,Utility bill ref 3900
+JE01018,2026-10-01,ben,maria,6100 Rent,2447.4,Monthly rent ref 2395
+JE01019,2026-01-15,dev,john,6100 Rent,902.51,Monthly rent ref 8127
+JE01020,2026-08-28,ben,john,6300 Office Supplies,423.1,Office supplies purchase ref 9929
+JE01021,2026-02-09,ben,john,6200 Utilities,25000.0,Utility bill ref 8013
+JE01022,2026-09-25,asha,maria,6300 Office Supplies,1650.06,Office supplies purchase ref 5226
+JE01023,2026-03-30,asha,maria,6100 Rent,1458.85,Monthly rent ref 9978
+JE01024,2026-05-27,carla,maria,6200 Utilities,1045.16,Utility bill ref 1037
+JE01025,2026-11-25,asha,maria,6300 Office Supplies,1132.6,Office supplies purchase ref 9419
+JE01026,2026-02-18,asha,maria,6300 Office Supplies,525.12,Office supplies purchase ref 3266
+JE01027,2026-04-29,carla,maria,6200 Utilities,319.81,Utility bill ref 3947
+JE01028,2026-10-23,dev,john,6100 Rent,944.44,Monthly rent ref 4967
+JE01029,2026-04-28,asha,john,6200 Utilities,376.69,Utility bill ref 3884
+JE01030,2026-07-27,asha,maria,6300 Office Supplies,2187.41,Office supplies purchase ref 2329
+JE01031,2026-05-14,carla,maria,6500 Professional Fees,969.49,Consulting invoice ref 6045
+JE01032,2026-08-13,dev,john,6200 Utilities,652.46,Utility bill ref 2825
+JE01033,2026-09-09,dev,john,6100 Rent,1728.06,Monthly rent ref 6389
+JE01034,2026-07-16,ben,maria,6300 Office Supplies,2507.52,Office supplies purchase ref 1658
+JE01035,2026-11-19,dev,john,6300 Office Supplies,2721.23,Office supplies purchase ref 9860
+JE01036,2026-01-12,asha,john,6400 Travel,566.19,Staff travel expense ref 4948
+JE01037,2026-08-12,dev,maria,6100 Rent,957.28,Monthly rent ref 4150
+JE01038,2026-03-24,ben,john,6200 Utilities,1946.68,Utility bill ref 9484
+JE01039,2026-10-30,ben,john,6200 Utilities,1959.74,Utility bill ref 2828
+JE01040,2026-01-28,carla,maria,6500 Professional Fees,1034.91,Consulting invoice ref 5820
+JE01041,2026-03-16,asha,john,6100 Rent,1272.63,Monthly rent ref 9174
+JE01042,2026-08-14,ben,maria,6200 Utilities,1837.23,Utility bill ref 4056
+JE01043,2026-04-22,asha,john,6200 Utilities,1404.17,Utility bill ref 4419
+JE01044,2026-04-30,dev,john,6500 Professional Fees,1290.22,Consulting invoice ref 1332
+JE01045,2026-11-05,dev,john,6200 Utilities,3222.33,Utility bill ref 8903
+JE01046,2026-07-10,ben,maria,6500 Professional Fees,811.37,Consulting invoice ref 1555
+JE01047,2026-01-01,asha,john,6400 Travel,265.08,Staff travel expense ref 4830
+JE01048,2026-03-03,dev,maria,6100 Rent,7587.4,Monthly rent ref 4332
+JE01049,2026-07-22,carla,maria,6500 Professional Fees,2089.92,Consulting invoice ref 4432
+JE01050,2026-07-20,carla,maria,6200 Utilities,2057.43,Utility bill ref 3139
+JE01051,2026-11-26,ben,maria,6400 Travel,689.83,Staff travel expense ref 3694
+JE01052,2026-01-08,asha,maria,6300 Office Supplies,1219.55,Office supplies purchase ref 1788
+JE01053,2026-05-21,carla,john,6200 Utilities,625.73,Utility bill ref 7158
+JE01054,2026-02-20,carla,maria,6100 Rent,1425.99,Monthly rent ref 8337
+JE01055,2026-10-21,carla,john,6300 Office Supplies,1042.01,Office supplies purchase ref 8807
+JE01056,2026-11-27,carla,john,6500 Professional Fees,522.77,Consulting invoice ref 9079
+JE01057,2026-05-07,carla,maria,6500 Professional Fees,2842.62,Consulting invoice ref 8215
+JE01058,2026-06-09,asha,john,6300 Office Supplies,956.08,Office supplies purchase ref 7086
+JE01059,2026-02-19,ben,john,6500 Professional Fees,1325.93,Consulting invoice ref 8376
+JE01060,2026-11-17,carla,maria,6500 Professional Fees,4153.97,Consulting invoice ref 1906
+JE01061,2026-07-01,dev,maria,6400 Travel,336.35,Staff travel expense ref 9161
+JE01062,2026-07-13,dev,maria,6400 Travel,3274.5,Staff travel expense ref 2980
+JE01063,2026-06-09,carla,john,6200 Utilities,2170.23,Utility bill ref 8161
+JE01064,2026-03-12,ben,maria,6400 Travel,1448.59,Staff travel expense ref 8241
+JE01065,2026-01-06,asha,maria,6300 Office Supplies,1100.42,Office supplies purchase ref 7452
+JE01066,2026-10-20,dev,maria,6500 Professional Fees,777.76,Consulting invoice ref 8720
+JE01067,2026-09-07,carla,john,6100 Rent,1105.05,Monthly rent ref 5056
+JE01068,2026-06-04,ben,maria,6400 Travel,1223.53,Staff travel expense ref 3540
+JE01069,2026-01-06,dev,maria,6200 Utilities,233.67,Utility bill ref 2485
+JE01070,2026-04-20,ben,maria,6300 Office Supplies,474.49,Office supplies purchase ref 8228
+JE01071,2026-05-22,dev,john,6100 Rent,660.76,Monthly rent ref 5612
+JE01072,2026-08-10,ben,john,6200 Utilities,766.14,Utility bill ref 4332
+JE01073,2026-05-14,carla,john,6500 Professional Fees,1543.77,Consulting invoice ref 8359
+JE01074,2026-06-12,ben,john,6200 Utilities,1948.23,Utility bill ref 8280
+JE01075,2026-02-04,dev,john,6400 Travel,3060.2,Staff travel expense ref 1764
+JE01076,2026-11-09,ben,maria,6200 Utilities,960.52,Utility bill ref 7192
+JE01077,2026-03-06,dev,john,6500 Professional Fees,537.42,Consulting invoice ref 2150
+JE01078,2026-08-21,asha,maria,6400 Travel,1665.51,Staff travel expense ref 1083
+JE01079,2026-10-02,asha,maria,6100 Rent,978.84,Monthly rent ref 6060
+JE01080,2026-08-05,ben,john,6300 Office Supplies,1871.62,Office supplies purchase ref 1138
+JE01081,2026-02-13,asha,maria,6200 Utilities,550.85,Utility bill ref 2859
+JE01082,2026-03-02,ben,maria,6300 Office Supplies,1578.51,Office supplies purchase ref 5075
+JE01083,2026-09-21,carla,john,6400 Travel,2317.14,Staff travel expense ref 9420
+JE01084,2026-07-09,dev,maria,6500 Professional Fees,3326.23,Consulting invoice ref 2993
+JE01085,2026-08-28,ben,maria,6100 Rent,1336.23,Monthly rent ref 4511
+JE01086,2026-04-03,asha,john,6100 Rent,10681.15,Monthly rent ref 6695
+JE01087,2026-05-20,carla,maria,6400 Travel,742.17,Staff travel expense ref 5844
+JE01088,2026-08-31,ben,john,6300 Office Supplies,750.5,Office supplies purchase ref 2165
+JE01089,2026-09-25,dev,john,6200 Utilities,1817.91,Utility bill ref 6618
+JE01090,2026-07-27,dev,maria,6300 Office Supplies,289.05,Office supplies purchase ref 3569
+JE01091,2026-01-27,ben,john,6200 Utilities,875.13,Utility bill ref 7169
+JE01092,2026-09-23,ben,maria,6400 Travel,9723.7,Staff travel expense ref 8758
+JE01093,2026-06-22,carla,maria,6400 Travel,976.67,Staff travel expense ref 6472
+JE01094,2026-09-02,carla,john,6200 Utilities,262.6,Utility bill ref 1659
+JE01095,2026-06-25,ben,john,6200 Utilities,1758.57,Utility bill ref 3499
+JE01096,2026-05-12,ben,john,6500 Professional Fees,2297.92,Consulting invoice ref 4412
+JE01097,2026-02-18,ben,john,6500 Professional Fees,771.57,Consulting invoice ref 7355
+JE01098,2026-06-05,dev,maria,6100 Rent,1697.43,Monthly rent ref 1072
+JE01099,2026-03-16,dev,john,6200 Utilities,1584.34,Utility bill ref 3916
+JE01100,2026-03-28,asha,john,6100 Rent,1480.43,Monthly rent ref 2260
+JE01101,2026-10-08,asha,maria,6200 Utilities,4721.6,Utility bill ref 2003
+JE01102,2026-11-30,carla,maria,6300 Office Supplies,1134.67,Office supplies purchase ref 2399
+JE01103,2026-02-18,asha,john,6500 Professional Fees,3785.68,Consulting invoice ref 4766
+JE01104,2026-11-02,ben,john,6300 Office Supplies,336.39,Office supplies purchase ref 3558
+JE01105,2026-03-17,asha,john,6500 Professional Fees,471.37,Consulting invoice ref 9881
+JE01106,2026-11-06,ben,maria,6500 Professional Fees,849.56,Consulting invoice ref 8584
+JE01107,2026-06-11,carla,john,6400 Travel,2407.47,Staff travel expense ref 5707
+JE01108,2026-07-27,carla,maria,6500 Professional Fees,1245.48,Consulting invoice ref 8844
+JE01109,2026-07-01,asha,maria,6100 Rent,859.29,Monthly rent ref 2290
+JE01110,2026-08-24,asha,john,6400 Travel,2749.0,Staff travel expense ref 1871
+JE01111,2026-06-03,dev,john,6500 Professional Fees,3821.05,Consulting invoice ref 5922
+JE01112,2026-06-19,asha,maria,6100 Rent,2938.29,Monthly rent ref 3551
+JE01113,2026-07-03,ben,maria,6200 Utilities,893.67,Utility bill ref 3743
+JE01114,2026-07-01,ben,john,6500 Professional Fees,1323.76,Consulting invoice ref 5402
+JE01115,2026-10-15,dev,maria,6200 Utilities,951.21,Utility bill ref 4113
+JE01116,2026-03-11,ben,john,6100 Rent,1373.95,Monthly rent ref 7724
+JE01117,2026-02-03,asha,maria,6500 Professional Fees,957.5,Consulting invoice ref 9188
+JE01118,2026-07-15,asha,john,6400 Travel,1389.68,Staff travel expense ref 6456
+JE01119,2026-01-23,ben,maria,6300 Office Supplies,1017.2,Office supplies purchase ref 4083
+JE01120,2026-06-16,dev,maria,6300 Office Supplies,573.23,Office supplies purchase ref 9345
+JE01121,2026-10-01,asha,maria,6100 Rent,829.9,Monthly rent ref 6474
+JE01122,2026-10-21,ben,maria,6200 Utilities,437.32,Utility bill ref 8801
+JE01123,2026-10-13,ben,maria,6500 Professional Fees,414.99,Consulting invoice ref 4828
+JE01124,2026-11-11,dev,john,6400 Travel,4081.37,Staff travel expense ref 1418
+JE01125,2026-03-10,dev,maria,6300 Office Supplies,4152.17,Office supplies purchase ref 9521
+JE01126,2026-05-13,ben,maria,6100 Rent,1112.13,Monthly rent ref 2164
+JE01127,2026-11-26,ben,john,6400 Travel,394.27,Staff travel expense ref 4103
+JE01128,2026-06-16,carla,maria,6300 Office Supplies,446.51,Office supplies purchase ref 1626
+JE01129,2026-07-29,dev,john,6100 Rent,741.78,Monthly rent ref 2304
+JE01130,2026-03-06,carla,maria,6400 Travel,2947.25,Staff travel expense ref 9184
+JE01131,2026-08-06,asha,john,6100 Rent,787.7,Monthly rent ref 5440
+JE01132,2026-01-29,carla,maria,6200 Utilities,414.72,Utility bill ref 2889
+JE01133,2026-06-04,ben,maria,6200 Utilities,2730.4,Utility bill ref 7891
+JE01134,2026-06-05,asha,john,6100 Rent,4594.98,Monthly rent ref 8931
+JE01135,2026-07-01,ben,john,6500 Professional Fees,1863.14,Consulting invoice ref 1726
+JE01136,2026-03-20,asha,maria,6100 Rent,300.49,Monthly rent ref 8619
+JE01137,2026-08-27,ben,maria,6300 Office Supplies,477.0,Office supplies purchase ref 2623
+JE01138,2026-04-29,dev,john,6200 Utilities,7615.63,Utility bill ref 3711
+JE01139,2026-07-08,asha,maria,6300 Office Supplies,902.09,Office supplies purchase ref 5457
+JE01140,2026-02-24,asha,john,6300 Office Supplies,1309.11,Office supplies purchase ref 9959
+JE01141,2026-03-05,dev,john,6100 Rent,454.27,Monthly rent ref 1386
+JE01142,2026-07-02,carla,maria,6200 Utilities,2232.07,Utility bill ref 9670
+JE01143,2026-04-20,carla,john,6100 Rent,599.18,Monthly rent ref 2995
+JE01144,2026-04-15,ben,john,6300 Office Supplies,1452.51,Office supplies purchase ref 3285
+JE01145,2026-05-26,carla,john,6500 Professional Fees,2863.45,Consulting invoice ref 6965
+JE01146,2026-10-29,ben,john,6400 Travel,3584.46,Staff travel expense ref 7947
+JE01147,2026-03-12,carla,john,6400 Travel,1284.58,Staff travel expense ref 2116
+JE01148,2026-04-15,dev,john,6400 Travel,1053.14,Staff travel expense ref 1375
+JE01149,2026-10-27,ben,john,6500 Professional Fees,1062.02,Consulting invoice ref 7780
+JE01150,2026-11-05,dev,maria,6400 Travel,1040.07,Staff travel expense ref 6946
+JE01151,2026-04-24,ben,maria,6200 Utilities,220.91,Utility bill ref 4300
+JE01152,2026-11-13,asha,john,6300 Office Supplies,663.05,Office supplies purchase ref 5417
+JE01153,2026-08-06,dev,maria,6300 Office Supplies,1658.37,Office supplies purchase ref 8646
+JE01154,2026-11-13,asha,maria,6200 Utilities,576.33,Utility bill ref 5372
+JE01155,2026-09-04,carla,john,6500 Professional Fees,479.25,Consulting invoice ref 2453
+JE01156,2026-02-10,asha,john,6200 Utilities,1323.03,Utility bill ref 7634
+JE01157,2026-09-30,dev,john,6400 Travel,1408.34,Staff travel expense ref 2628
+JE01158,2026-08-05,carla,maria,6300 Office Supplies,2038.94,Office supplies purchase ref 1872
+JE01159,2026-09-29,ben,maria,6100 Rent,367.16,Monthly rent ref 6842
+JE01160,2026-02-23,dev,maria,6100 Rent,446.22,Monthly rent ref 4012
+JE01161,2026-04-08,carla,maria,6200 Utilities,1375.75,Utility bill ref 3786
+JE01162,2026-11-04,ben,john,6500 Professional Fees,631.27,misc
+JE01163,2026-08-12,asha,maria,6100 Rent,900.93,Monthly rent ref 1908
+JE01164,2026-10-06,ben,maria,6300 Office Supplies,1342.87,Office supplies purchase ref 2802
+JE01165,2026-03-13,carla,maria,6200 Utilities,3442.08,Utility bill ref 6595
+JE01166,2026-10-29,ben,maria,6300 Office Supplies,1596.8,Office supplies purchase ref 4952
+JE01167,2026-06-08,ben,maria,6300 Office Supplies,1346.37,Office supplies purchase ref 9165
+JE01168,2026-08-26,asha,john,6500 Professional Fees,1257.35,Consulting invoice ref 5403
+JE01169,2026-04-15,ben,john,6300 Office Supplies,848.28,Office supplies purchase ref 8448
+JE01170,2026-06-17,ben,john,6400 Travel,1464.77,Staff travel expense ref 8809
+JE01171,2026-04-29,dev,john,6300 Office Supplies,506.85,Office supplies purchase ref 3861
+JE01172,2026-11-13,carla,john,6400 Travel,958.01,Staff travel expense ref 4640
+JE01173,2026-05-21,dev,john,6200 Utilities,1754.27,Utility bill ref 2372
+JE01174,2026-06-10,carla,john,6500 Professional Fees,1248.04,Consulting invoice ref 6740
+JE01175,2026-09-17,carla,maria,6400 Travel,954.31,Staff travel expense ref 4846
+JE01176,2026-06-19,ben,maria,6100 Rent,1069.47,Monthly rent ref 1709
+JE01177,2026-09-10,carla,maria,6500 Professional Fees,960.82,Consulting invoice ref 8160
+JE01178,2026-06-25,dev,maria,6100 Rent,1151.49,Monthly rent ref 5603
+JE01179,2026-05-22,ben,maria,6300 Office Supplies,711.03,Office supplies purchase ref 1281
+JE01180,2026-05-26,asha,maria,6400 Travel,2192.18,Staff travel expense ref 5245
+JE01181,2026-08-27,carla,maria,6300 Office Supplies,25000.0,Office supplies purchase ref 1056
+JE01182,2026-01-23,carla,maria,6100 Rent,663.33,Monthly rent ref 6984
+JE01183,2026-07-31,ben,john,6300 Office Supplies,1032.97,Office supplies purchase ref 8739
+JE01184,2026-08-03,asha,maria,6100 Rent,919.96,Monthly rent ref 9900
+JE01185,2026-05-13,carla,john,6300 Office Supplies,414.62,Office supplies purchase ref 5135
+JE01186,2026-08-25,ben,john,6200 Utilities,746.4,Utility bill ref 7427
+JE01187,2026-02-12,carla,maria,6400 Travel,2183.08,Staff travel expense ref 6505
+JE01188,2026-08-06,carla,john,6500 Professional Fees,2492.28,Consulting invoice ref 7947
+JE01189,2026-10-21,carla,maria,6100 Rent,770.43,fix
+JE01190,2026-09-28,carla,maria,6500 Professional Fees,1152.04,Consulting invoice ref 2501
+JE01191,2026-11-12,ben,maria,6100 Rent,267.28,Monthly rent ref 1726
+JE01192,2026-07-03,carla,john,6500 Professional Fees,1554.68,Consulting invoice ref 9926
+JE01193,2026-11-06,asha,maria,6300 Office Supplies,588.46,Office supplies purchase ref 8960
+JE01194,2026-02-04,carla,maria,6500 Professional Fees,2039.79,Consulting invoice ref 8625
+JE01195,2026-02-02,carla,maria,6100 Rent,1123.12,adj
+JE01196,2026-03-05,carla,maria,6200 Utilities,655.75,Utility bill ref 7700
+JE01197,2026-09-11,carla,maria,6200 Utilities,2701.48,Utility bill ref 4209
+JE01198,2026-02-09,carla,john,6200 Utilities,609.8,Utility bill ref 1743
+JE01199,2026-04-23,asha,maria,6400 Travel,1458.8,Staff travel expense ref 9782
+JE01200,2026-03-03,ben,maria,6300 Office Supplies,2460.33,Office supplies purchase ref 5492
+JE01201,2026-10-02,asha,john,6100 Rent,2474.37,Monthly rent ref 8853
+JE01202,2026-02-27,dev,john,6500 Professional Fees,1035.82,Consulting invoice ref 7703
+JE01203,2026-08-19,asha,maria,6500 Professional Fees,1288.62,Consulting invoice ref 7590
+JE01204,2026-01-22,carla,maria,6400 Travel,975.65,Staff travel expense ref 8261
+JE01205,2026-06-03,carla,john,6500 Professional Fees,808.76,Consulting invoice ref 6897
+JE01206,2026-10-05,asha,maria,6500 Professional Fees,1182.58,Consulting invoice ref 5755
+JE01207,2026-05-21,ben,maria,6400 Travel,798.92,Staff travel expense ref 8689
+JE01208,2026-03-06,carla,john,6500 Professional Fees,560.55,Consulting invoice ref 3524
+JE01209,2026-02-20,asha,maria,6100 Rent,3198.88,Monthly rent ref 5776
+JE01210,2026-01-23,dev,maria,6400 Travel,377.92,Staff travel expense ref 5518
+JE01211,2026-11-05,ben,john,6500 Professional Fees,915.57,Consulting invoice ref 9631
+JE01212,2026-04-06,carla,john,6300 Office Supplies,483.28,Office supplies purchase ref 7358
+JE01213,2026-04-17,ben,maria,6300 Office Supplies,1782.27,Office supplies purchase ref 8338
+JE01214,2026-09-10,carla,john,6100 Rent,541.22,Monthly rent ref 2147
+JE01215,2026-08-21,dev,maria,6500 Professional Fees,1522.26,Consulting invoice ref 2904
+JE01216,2026-05-15,dev,john,6300 Office Supplies,584.91,Office supplies purchase ref 6286
+JE01217,2026-11-19,asha,john,6400 Travel,7220.34,Staff travel expense ref 4197
+JE01218,2026-02-12,asha,john,6400 Travel,1509.63,Staff travel expense ref 9135
+JE01219,2026-11-30,asha,john,6500 Professional Fees,2446.87,Consulting invoice ref 9947
+JE01220,2026-01-29,ben,maria,6100 Rent,491.44,Monthly rent ref 7859
+JE01221,2026-06-23,dev,maria,6300 Office Supplies,295.45,Office supplies purchase ref 4626
+JE01222,2026-07-16,dev,john,6100 Rent,574.05,Monthly rent ref 8379
+JE01223,2026-03-25,carla,maria,6300 Office Supplies,3333.07,Office supplies purchase ref 9974
+JE01224,2026-01-05,asha,maria,6400 Travel,2230.91,Staff travel expense ref 2616
+JE01225,2026-09-15,dev,maria,6200 Utilities,1394.78,Utility bill ref 6646
+JE01226,2026-09-23,asha,maria,6500 Professional Fees,996.18,Consulting invoice ref 4999
+JE01227,2026-05-28,dev,john,6400 Travel,4338.51,Staff travel expense ref 8089
+JE01228,2026-05-13,carla,john,6400 Travel,1692.59,Staff travel expense ref 1372
+JE01229,2026-08-14,asha,john,6400 Travel,1533.09,Staff travel expense ref 2813
+JE01230,2026-01-20,asha,john,6200 Utilities,642.46,Utility bill ref 3074
+JE01231,2026-11-11,asha,john,6500 Professional Fees,508.37,Consulting invoice ref 9456
+JE01232,2026-06-08,asha,john,6500 Professional Fees,1771.65,Consulting invoice ref 3327
+JE01233,2026-11-16,asha,john,6100 Rent,1831.02,Monthly rent ref 5600
+JE01234,2026-02-12,asha,maria,6500 Professional Fees,447.22,Consulting invoice ref 1754
+JE01235,2026-06-29,carla,maria,6200 Utilities,1309.9,Utility bill ref 9545
+JE01236,2026-10-20,carla,john,6300 Office Supplies,1637.05,Office supplies purchase ref 6013
+JE01237,2026-11-30,asha,john,6100 Rent,775.31,Monthly rent ref 6902
+JE01238,2026-10-26,asha,john,6300 Office Supplies,582.64,as discussed
+JE01239,2026-08-21,ben,john,6200 Utilities,3673.53,Utility bill ref 7674
+JE01240,2026-06-30,dev,john,6400 Travel,2684.55,Staff travel expense ref 9949
+JE01241,2026-07-20,asha,maria,6400 Travel,641.03,Staff travel expense ref 5277
+JE01242,2026-02-18,carla,maria,6300 Office Supplies,1442.48,Office supplies purchase ref 8914
+JE01243,2026-05-15,carla,maria,6100 Rent,461.2,Monthly rent ref 2490
+JE01244,2026-02-26,ben,john,6200 Utilities,1502.64,Utility bill ref 7529
+JE01245,2026-03-17,asha,john,6500 Professional Fees,810.27,Consulting invoice ref 5697
+JE01246,2026-03-17,asha,maria,6200 Utilities,143.83,Utility bill ref 5600
+JE01247,2026-06-17,ben,john,6500 Professional Fees,4246.51,Consulting invoice ref 2388
+JE01248,2026-07-14,carla,maria,6100 Rent,988.0,Monthly rent ref 3376
+JE01249,2026-03-24,carla,maria,6300 Office Supplies,548.64,Office supplies purchase ref 4233
+JE01250,2026-03-02,ben,john,6400 Travel,1573.2,Staff travel expense ref 8628
+JE01251,2026-08-14,dev,john,6400 Travel,943.36,Staff travel expense ref 7718
+JE01252,2026-04-02,dev,maria,6300 Office Supplies,615.3,Office supplies purchase ref 5954
+JE01253,2026-06-09,ben,maria,6500 Professional Fees,1349.77,Consulting invoice ref 8874
+JE01254,2026-05-05,carla,maria,6300 Office Supplies,163.62,Office supplies purchase ref 3039
+JE01255,2026-07-29,ben,john,6100 Rent,1475.01,Monthly rent ref 7976
+JE01256,2026-01-06,ben,maria,6500 Professional Fees,1051.43,Consulting invoice ref 3588
+JE01257,2026-08-04,asha,john,6200 Utilities,12320.57,Utility bill ref 6521
+JE01258,2026-07-16,ben,maria,6200 Utilities,331.45,Utility bill ref 6119
+JE01259,2026-02-17,asha,maria,6100 Rent,2530.2,Monthly rent ref 1268
+JE01260,2026-10-28,dev,john,6500 Professional Fees,265.88,Consulting invoice ref 7714
+JE01261,2026-01-02,carla,john,6300 Office Supplies,2483.03,Office supplies purchase ref 8457
+JE01262,2026-04-09,ben,maria,6200 Utilities,1238.02,Utility bill ref 3476
+JE01263,2026-02-20,dev,john,6200 Utilities,214.67,Utility bill ref 9206
+JE01264,2026-06-03,carla,maria,6500 Professional Fees,744.09,Consulting invoice ref 3562
+JE01265,2026-09-02,asha,maria,6300 Office Supplies,180.52,Office supplies purchase ref 8579
+JE01266,2026-08-06,dev,john,6400 Travel,934.76,Staff travel expense ref 3120
+JE01267,2026-08-14,asha,john,6200 Utilities,482.13,Utility bill ref 6255
+JE01268,2026-10-02,carla,maria,6400 Travel,820.5,Staff travel expense ref 4223
+JE01269,2026-03-12,dev,john,6200 Utilities,1438.27,Utility bill ref 2574
+JE01270,2026-02-25,ben,john,6300 Office Supplies,190.73,Office supplies purchase ref 9059
+JE01271,2026-02-02,dev,john,6200 Utilities,982.62,Utility bill ref 3507
+JE01272,2026-01-14,dev,maria,6100 Rent,684.09,Monthly rent ref 4322
+JE01273,2026-10-27,asha,john,6300 Office Supplies,188.26,Office supplies purchase ref 8455
+JE01274,2026-06-03,dev,john,6300 Office Supplies,751.48,Office supplies purchase ref 7410
+JE01275,2026-05-13,dev,john,6200 Utilities,1603.35,Utility bill ref 3521
+JE01276,2026-02-06,dev,maria,6100 Rent,808.88,Monthly rent ref 9979
+JE01277,2026-10-16,dev,maria,6300 Office Supplies,20000.0,Office supplies purchase ref 9964
+JE01278,2026-04-01,asha,maria,6100 Rent,463.9,Monthly rent ref 1215
+JE01279,2026-03-16,dev,maria,6300 Office Supplies,1156.08,Office supplies purchase ref 7934
+JE01280,2026-06-02,dev,john,6400 Travel,398.11,Staff travel expense ref 1071
+JE01281,2026-06-03,ben,john,6100 Rent,3780.73,Monthly rent ref 4704
+JE01282,2026-09-10,asha,maria,6200 Utilities,715.8,Utility bill ref 8001
+JE01283,2026-10-14,dev,john,6300 Office Supplies,3438.09,Office supplies purchase ref 2098
+JE01284,2026-04-10,carla,maria,6200 Utilities,600.87,Utility bill ref 6554
+JE01285,2026-11-24,asha,john,6400 Travel,1406.88,Staff travel expense ref 1762
+JE01286,2026-09-16,dev,john,6500 Professional Fees,2765.77,Consulting invoice ref 1274
+JE01287,2026-01-16,carla,john,6300 Office Supplies,491.22,Office supplies purchase ref 7131
+JE01288,2026-07-03,carla,john,6500 Professional Fees,360.54,Consulting invoice ref 6502
+JE01289,2026-10-14,ben,john,6400 Travel,291.69,Staff travel expense ref 5527
+JE01290,2026-08-11,ben,john,6100 Rent,1267.15,Monthly rent ref 1900
+JE01291,2026-11-04,asha,asha,6200 Utilities,2110.03,Utility bill ref 1266
+JE01292,2026-06-15,asha,maria,6400 Travel,1431.55,Staff travel expense ref 7344
+JE01293,2026-03-11,ben,maria,6500 Professional Fees,1189.21,Consulting invoice ref 7530
+JE01294,2026-01-23,ben,john,6200 Utilities,1113.72,Utility bill ref 5259
+JE01295,2026-04-27,ben,maria,6400 Travel,900.09,Staff travel expense ref 7714
+JE01296,2026-08-31,ben,maria,6300 Office Supplies,1757.91,Office supplies purchase ref 6825
+JE01297,2026-11-30,asha,maria,6500 Professional Fees,691.87,Consulting invoice ref 3467
+JE01298,2026-02-24,carla,john,6100 Rent,1050.79,Monthly rent ref 2906
+JE01299,2026-07-30,carla,john,6100 Rent,1687.15,Monthly rent ref 6182
+JE01300,2026-10-20,dev,maria,6100 Rent,7641.39,Monthly rent ref 4932
+JE01301,2026-10-08,asha,maria,6500 Professional Fees,4575.62,Consulting invoice ref 8391
+JE01302,2026-06-12,carla,maria,6500 Professional Fees,1652.55,Consulting invoice ref 6963
+JE01303,2026-11-12,dev,john,6400 Travel,1497.34,Staff travel expense ref 9830
+JE01304,2026-09-15,asha,john,6300 Office Supplies,1548.19,Office supplies purchase ref 1652
+JE01305,2026-03-03,dev,john,6400 Travel,4251.44,Staff travel expense ref 3118
+JE01306,2026-09-01,asha,maria,6500 Professional Fees,848.79,Consulting invoice ref 2191
+JE01307,2026-10-16,ben,maria,6500 Professional Fees,504.79,Consulting invoice ref 2636
+JE01308,2026-05-13,ben,john,6100 Rent,747.83,Monthly rent ref 6791
+JE01309,2026-05-04,carla,maria,6500 Professional Fees,333.47,Consulting invoice ref 7298
+JE01310,2026-10-14,dev,maria,6500 Professional Fees,2074.66,Consulting invoice ref 1949
+JE01311,2026-02-20,dev,maria,6500 Professional Fees,489.59,Consulting invoice ref 3732
+JE01312,2026-06-05,dev,maria,6400 Travel,889.0,Staff travel expense ref 6239
+JE01313,2026-06-09,carla,john,6100 Rent,1179.72,Monthly rent ref 5018
+JE01314,2026-03-13,carla,john,6200 Utilities,965.18,Utility bill ref 9292
+JE01315,2026-06-18,asha,john,6500 Professional Fees,2055.5,Consulting invoice ref 6605
+JE01316,2026-08-06,ben,maria,6300 Office Supplies,1210.75,Office supplies purchase ref 6927
+JE01317,2026-02-20,ben,john,6200 Utilities,907.83,Utility bill ref 3933
+JE01318,2026-08-05,dev,maria,6400 Travel,3446.73,Staff travel expense ref 1594
+JE01319,2026-02-26,asha,john,6400 Travel,330.59,Staff travel expense ref 2988
+JE01320,2026-09-01,asha,maria,6100 Rent,1043.66,Monthly rent ref 7369
+JE01321,2026-07-09,dev,john,6200 Utilities,2556.18,Utility bill ref 9264
+JE01322,2026-04-14,dev,maria,6400 Travel,506.01,Staff travel expense ref 5953
+JE01323,2026-06-01,asha,john,6500 Professional Fees,860.02,Consulting invoice ref 2119
+JE01324,2026-10-19,ben,john,6400 Travel,569.49,Staff travel expense ref 9940
+JE01325,2026-06-01,asha,maria,6300 Office Supplies,1460.72,Office supplies purchase ref 7174
+JE01326,2026-06-02,asha,maria,6300 Office Supplies,1462.3,Office supplies purchase ref 1938
+JE01327,2026-08-03,dev,john,6300 Office Supplies,1835.95,Office supplies purchase ref 4062
+JE01328,2026-04-13,dev,maria,6300 Office Supplies,914.18,Office supplies purchase ref 1325
+JE01329,2026-08-14,asha,maria,6400 Travel,1265.36,Staff travel expense ref 2002
+JE01330,2026-01-27,dev,john,6400 Travel,534.52,Staff travel expense ref 9452
+JE01331,2026-04-24,dev,maria,6100 Rent,1406.84,Monthly rent ref 7633
+JE01332,2026-06-01,ben,john,6200 Utilities,1465.68,Utility bill ref 1046
+JE01333,2026-09-01,asha,maria,6300 Office Supplies,2015.77,Office supplies purchase ref 7542
+JE01334,2026-05-14,ben,john,6300 Office Supplies,1235.19,Office supplies purchase ref 2514
+JE01335,2026-03-20,carla,john,6300 Office Supplies,1643.7,Office supplies purchase ref 7980
+JE01336,2026-05-28,dev,maria,6500 Professional Fees,759.97,Consulting invoice ref 8582
+JE01337,2026-09-29,asha,john,6200 Utilities,867.69,Utility bill ref 4850
+JE01338,2026-04-27,ben,john,6100 Rent,2009.61,Monthly rent ref 3362
+JE01339,2026-05-26,dev,maria,6400 Travel,2819.8,Staff travel expense ref 6101
+JE01340,2026-04-27,ben,john,6500 Professional Fees,1136.05,Consulting invoice ref 4115
+JE01341,2026-05-20,ben,maria,6100 Rent,1276.29,Monthly rent ref 5887
+JE01342,2026-07-23,dev,maria,6500 Professional Fees,440.47,Consulting invoice ref 7390
+JE01343,2026-03-25,ben,maria,6500 Professional Fees,782.0,Consulting invoice ref 6445
+JE01344,2026-04-16,ben,john,6100 Rent,4134.48,Monthly rent ref 6741
+JE01345,2026-10-22,dev,maria,6200 Utilities,1759.36,Utility bill ref 7712
+JE01346,2026-01-16,ben,maria,6100 Rent,1157.44,Monthly rent ref 6298
+JE01347,2026-01-07,asha,maria,6200 Utilities,712.07,Utility bill ref 8011
+JE01348,2026-01-26,asha,maria,6300 Office Supplies,9783.95,Office supplies purchase ref 6242
+JE01349,2026-05-16,dev,john,6400 Travel,427.42,Staff travel expense ref 1997
+JE01350,2026-06-26,asha,maria,6200 Utilities,88.68,Utility bill ref 8331
+JE01351,2026-03-12,carla,maria,6500 Professional Fees,3698.27,Consulting invoice ref 4735
+JE01352,2026-01-22,dev,john,6300 Office Supplies,1080.11,Office supplies purchase ref 8762
+JE01353,2026-06-10,dev,john,6300 Office Supplies,594.62,Office supplies purchase ref 5565
+JE01354,2026-04-01,carla,john,6400 Travel,515.07,Staff travel expense ref 7637
+JE01355,2026-07-02,carla,maria,6200 Utilities,1232.0,Utility bill ref 6796
+JE01356,2026-01-02,asha,maria,6400 Travel,25000.0,Staff travel expense ref 8098
+JE01357,2026-06-12,ben,maria,6100 Rent,823.13,Monthly rent ref 1737
+JE01358,2026-08-07,carla,maria,6400 Travel,8238.45,Staff travel expense ref 9307
+JE01359,2026-03-16,carla,maria,6500 Professional Fees,4828.5,Consulting invoice ref 9701
+JE01360,2026-04-16,carla,john,6100 Rent,1010.43,Monthly rent ref 2232
+JE01361,2026-06-02,ben,john,6400 Travel,1367.01,Staff travel expense ref 1151
+JE01362,2026-11-16,carla,maria,6500 Professional Fees,2077.94,Consulting invoice ref 9991
+JE01363,2026-05-29,ben,john,6100 Rent,1188.83,Monthly rent ref 8583
+JE01364,2026-05-26,asha,maria,6300 Office Supplies,652.43,Office supplies purchase ref 3846
+JE01365,2026-06-08,dev,john,6300 Office Supplies,938.23,Office supplies purchase ref 7566
+JE01366,2026-07-17,ben,maria,6400 Travel,1386.39,Staff travel expense ref 2608
+JE01367,2026-03-10,carla,john,6300 Office Supplies,1463.81,Office supplies purchase ref 5568
+JE01368,2026-10-12,asha,maria,6100 Rent,3079.28,Monthly rent ref 7227
+JE01369,2026-11-30,carla,john,6300 Office Supplies,257.22,Office supplies purchase ref 5970
+JE01370,2026-04-02,ben,john,6300 Office Supplies,1737.63,Office supplies purchase ref 9825
+JE01371,2026-04-09,ben,john,6300 Office Supplies,1705.11,Office supplies purchase ref 2610
+JE01372,2026-09-21,dev,john,6500 Professional Fees,2663.88,Consulting invoice ref 1890
+JE01373,2026-01-14,carla,john,6200 Utilities,2197.04,Utility bill ref 7660
+JE01374,2026-10-02,dev,maria,6400 Travel,1241.2,Staff travel expense ref 8365
+JE01375,2026-10-01,asha,maria,6100 Rent,824.45,Monthly rent ref 8909
+JE01376,2026-04-02,carla,maria,6400 Travel,847.91,Staff travel expense ref 1055
+JE01377,2026-07-16,asha,maria,6200 Utilities,967.92,Utility bill ref 6902
+JE01378,2026-09-16,asha,maria,6400 Travel,182.63,Staff travel expense ref 1666
+JE01379,2026-04-17,asha,john,6500 Professional Fees,2252.65,Consulting invoice ref 1780
+JE01380,2026-06-04,carla,john,6300 Office Supplies,883.12,Office supplies purchase ref 5965
+JE01381,2026-09-28,carla,maria,6200 Utilities,943.5,Utility bill ref 8975
+JE01382,2026-09-16,dev,john,6500 Professional Fees,9938.67,Consulting invoice ref 6399
+JE01383,2026-05-13,asha,maria,6200 Utilities,1339.78,Utility bill ref 4982
+JE01384,2026-05-26,carla,maria,6200 Utilities,4573.15,Utility bill ref 3188
+JE01385,2026-08-25,carla,maria,6300 Office Supplies,497.91,Office supplies purchase ref 5989
+JE01386,2026-08-14,ben,maria,6300 Office Supplies,10785.72,Office supplies purchase ref 6383
+JE01387,2026-11-05,carla,john,6100 Rent,1472.05,Monthly rent ref 6423
+JE01388,2026-10-14,asha,john,6400 Travel,330.8,Staff travel expense ref 1973
+JE01389,2026-10-08,ben,john,6400 Travel,4773.76,Staff travel expense ref 9996
+JE01390,2026-04-03,ben,maria,6500 Professional Fees,907.22,Consulting invoice ref 7110
+JE01391,2026-03-09,ben,maria,6400 Travel,1035.71,Staff travel expense ref 2987
+JE01392,2026-10-23,carla,john,6400 Travel,2927.29,Staff travel expense ref 6692
+JE01393,2026-10-23,asha,john,6200 Utilities,315.65,Utility bill ref 8904
+JE01394,2026-07-10,ben,john,6500 Professional Fees,5350.58,Consulting invoice ref 3243
+JE01395,2026-06-02,asha,john,6400 Travel,1971.29,Staff travel expense ref 2085
+JE01396,2026-05-11,dev,john,6100 Rent,542.09,Monthly rent ref 1583
+JE01397,2026-05-05,carla,maria,6500 Professional Fees,766.65,Consulting invoice ref 7010
+JE01398,2026-05-18,dev,maria,6100 Rent,1520.74,Monthly rent ref 7554
+JE01399,2026-07-10,dev,john,6200 Utilities,757.82,Utility bill ref 5268
+JE01400,2026-03-13,carla,maria,6500 Professional Fees,676.07,Consulting invoice ref 4258
+JE01401,2026-06-25,dev,john,6200 Utilities,804.85,Utility bill ref 6667
+JE01402,2026-03-25,ben,john,6200 Utilities,1261.25,Utility bill ref 8024
+JE01403,2026-10-20,carla,john,6200 Utilities,1744.98,Utility bill ref 6684
+JE01404,2026-10-14,ben,maria,6200 Utilities,640.43,Utility bill ref 6661
+JE01405,2026-11-09,carla,john,6500 Professional Fees,651.75,Consulting invoice ref 8205
+JE01406,2026-09-18,dev,john,6300 Office Supplies,3062.77,Office supplies purchase ref 6220
+JE01407,2026-04-06,carla,john,6200 Utilities,459.44,Utility bill ref 3140
+JE01408,2026-03-18,dev,maria,6400 Travel,609.53,Staff travel expense ref 5685
+JE01409,2026-01-28,ben,john,6200 Utilities,1514.55,Utility bill ref 7431
+JE01410,2026-02-23,asha,maria,6400 Travel,320.9,Staff travel expense ref 2900
+JE01411,2026-04-24,asha,maria,6200 Utilities,2257.23,Utility bill ref 4333
+JE01412,2026-01-12,carla,john,6300 Office Supplies,1118.38,Office supplies purchase ref 8282
+JE01413,2026-02-26,ben,john,6100 Rent,267.84,Monthly rent ref 8854
+JE01414,2026-05-19,asha,maria,6300 Office Supplies,339.44,Office supplies purchase ref 7910
+JE01415,2026-04-10,dev,maria,6500 Professional Fees,305.89,Consulting invoice ref 9195
+JE01416,2026-04-14,dev,maria,6400 Travel,1646.98,Staff travel expense ref 2796
+JE01417,2026-07-21,carla,john,6200 Utilities,840.44,Utility bill ref 2706
+JE01418,2026-02-04,ben,maria,6200 Utilities,424.1,Utility bill ref 3406
+JE01419,2026-06-12,ben,john,6400 Travel,476.8,Staff travel expense ref 6358
+JE01420,2026-02-26,dev,maria,6500 Professional Fees,1741.88,Consulting invoice ref 6088
+JE01421,2026-04-23,asha,john,6400 Travel,1363.21,Staff travel expense ref 6965
+JE01422,2026-02-25,dev,maria,6400 Travel,1561.01,Staff travel expense ref 6883
+JE01423,2026-08-18,carla,john,6400 Travel,955.77,Staff travel expense ref 7316
+JE01424,2026-03-19,carla,john,6200 Utilities,339.07,Utility bill ref 9706
+JE01425,2026-09-09,asha,maria,6400 Travel,1020.21,Staff travel expense ref 3621
+JE01426,2026-06-11,ben,john,6400 Travel,1403.24,Staff travel expense ref 6361
+JE01427,2026-09-11,dev,john,6300 Office Supplies,1256.9,Office supplies purchase ref 1641
+JE01428,2026-07-31,ben,john,6200 Utilities,2958.62,Utility bill ref 4862
+JE01429,2026-09-01,carla,john,6200 Utilities,1016.5,Utility bill ref 1229
+JE01430,2026-10-12,asha,maria,6500 Professional Fees,1459.03,Consulting invoice ref 3780
+JE01431,2026-03-21,asha,maria,6400 Travel,274.99,Staff travel expense ref 9060
+JE01432,2026-10-22,dev,john,6300 Office Supplies,2388.05,Office supplies purchase ref 2967
+JE01433,2026-02-27,ben,john,6100 Rent,382.97,Monthly rent ref 4581
+JE01434,2026-11-30,carla,maria,6100 Rent,2854.89,Monthly rent ref 9700
+JE01435,2026-08-03,dev,john,6100 Rent,1894.87,Monthly rent ref 3029
+JE01436,2026-07-06,dev,maria,6300 Office Supplies,1684.19,Office supplies purchase ref 5935
+JE01437,2026-01-20,carla,john,6200 Utilities,288.06,Utility bill ref 5946
+JE01438,2026-01-20,carla,maria,6300 Office Supplies,1475.11,Office supplies purchase ref 9159
+JE01439,2026-05-26,asha,maria,6200 Utilities,963.93,Utility bill ref 9296
+JE01440,2026-07-28,asha,maria,6500 Professional Fees,1456.2,Consulting invoice ref 3170
+JE01441,2026-05-06,ben,maria,6300 Office Supplies,564.62,Office supplies purchase ref 4092
+JE01442,2026-06-18,carla,john,6500 Professional Fees,2693.19,Consulting invoice ref 4585
+JE01443,2026-06-08,asha,maria,6300 Office Supplies,1784.89,Office supplies purchase ref 4149
+JE01444,2026-02-27,ben,john,6500 Professional Fees,1810.32,Consulting invoice ref 4237
+JE01445,2026-10-14,dev,maria,6100 Rent,1212.78,Monthly rent ref 4722
+JE01446,2026-05-20,carla,john,6500 Professional Fees,840.46,Consulting invoice ref 8356
+JE01447,2026-01-07,dev,john,6300 Office Supplies,2419.34,Office supplies purchase ref 4092
+JE01448,2026-11-27,asha,john,6100 Rent,667.7,Monthly rent ref 9106
+JE01449,2026-07-22,dev,john,6400 Travel,620.22,Staff travel expense ref 8755
+JE01450,2026-04-09,carla,maria,6500 Professional Fees,278.88,Consulting invoice ref 7687
+JE01451,2026-03-16,ben,john,6500 Professional Fees,1498.12,Consulting invoice ref 2482
+JE01452,2026-06-19,carla,john,6300 Office Supplies,2125.58,Office supplies purchase ref 4805
+JE01453,2026-09-08,dev,maria,6400 Travel,637.89,Staff travel expense ref 9423
+JE01454,2026-11-05,asha,john,6100 Rent,833.3,Monthly rent ref 9538
+JE01455,2026-05-15,carla,john,6100 Rent,892.15,Monthly rent ref 6603
+JE01456,2026-05-25,ben,john,6100 Rent,1545.01,Monthly rent ref 6246
+JE01457,2026-08-04,ben,maria,6100 Rent,1540.32,Monthly rent ref 2924
+JE01458,2026-11-23,asha,maria,6300 Office Supplies,2048.26,Office supplies purchase ref 6933
+JE01459,2026-04-21,ben,maria,6200 Utilities,1096.08,Utility bill ref 8869
+JE01460,2026-01-20,asha,maria,6300 Office Supplies,519.49,Office supplies purchase ref 4065
+JE01461,2026-08-26,carla,maria,6500 Professional Fees,589.1,Consulting invoice ref 6066
+JE01462,2026-11-06,ben,maria,6400 Travel,475.95,Staff travel expense ref 1699
+JE01463,2026-09-16,ben,john,6500 Professional Fees,957.1,Consulting invoice ref 9047
+JE01464,2026-08-07,asha,maria,6100 Rent,2778.02,Monthly rent ref 6856
+JE01465,2026-02-04,asha,maria,6200 Utilities,2467.89,Utility bill ref 1033
+JE01466,2026-07-16,ben,maria,6300 Office Supplies,591.74,Office supplies purchase ref 9802
+JE01467,2026-06-11,dev,john,6500 Professional Fees,567.11,Consulting invoice ref 2130
+JE01468,2026-08-05,ben,john,6400 Travel,200.0,Staff travel expense ref 3680
+JE01469,2026-03-25,asha,john,6400 Travel,473.69,Staff travel expense ref 3985
+JE01470,2026-07-28,carla,john,6500 Professional Fees,1533.58,Consulting invoice ref 7688
+JE01471,2026-10-26,asha,maria,6100 Rent,1124.33,Monthly rent ref 2728
+JE01472,2026-06-18,dev,john,6100 Rent,802.84,Monthly rent ref 5965
+JE01473,2026-07-16,asha,maria,6200 Utilities,2082.73,Utility bill ref 7064
+JE01474,2026-10-16,ben,maria,6100 Rent,865.91,Monthly rent ref 5062
+JE01475,2026-04-15,carla,john,6500 Professional Fees,638.04,Consulting invoice ref 6475
+JE01476,2026-02-11,asha,john,6400 Travel,1054.61,Staff travel expense ref 1985
+JE01477,2026-08-12,ben,maria,6500 Professional Fees,1131.43,Consulting invoice ref 4100
+JE01478,2026-07-01,dev,maria,6200 Utilities,2160.9,Utility bill ref 8505
+JE01479,2026-04-09,ben,maria,6100 Rent,1187.69,Monthly rent ref 2530
+JE01480,2026-01-19,ben,john,6500 Professional Fees,3114.38,Consulting invoice ref 7694
+JE01481,2026-10-28,ben,john,6100 Rent,5565.26,Monthly rent ref 3205
+JE01482,2026-10-30,ben,maria,6400 Travel,375.34,Staff travel expense ref 3183
+JE01483,2026-07-22,asha,maria,6200 Utilities,2592.98,Utility bill ref 3635
+JE01484,2026-02-04,ben,john,6300 Office Supplies,484.12,Office supplies purchase ref 4911
+JE01485,2026-05-25,ben,john,6100 Rent,983.95,Monthly rent ref 4980
+JE01486,2026-01-02,ben,maria,6100 Rent,2235.06,Monthly rent ref 9773
+JE01487,2026-01-07,dev,maria,6500 Professional Fees,943.51,Consulting invoice ref 4653
+JE01488,2026-08-26,carla,john,6400 Travel,2072.03,Staff travel expense ref 4560
+JE01489,2026-03-19,ben,john,6400 Travel,830.03,Staff travel expense ref 7440
+JE01490,2026-04-08,asha,maria,6500 Professional Fees,1257.64,Consulting invoice ref 9880
+JE01491,2026-10-15,carla,maria,6300 Office Supplies,728.97,Office supplies purchase ref 5583
+JE01492,2026-02-04,carla,john,6300 Office Supplies,3289.66,Office supplies purchase ref 6895
+JE01493,2026-05-11,ben,maria,6100 Rent,1107.15,Monthly rent ref 8235
+JE01494,2026-10-20,dev,john,6300 Office Supplies,712.21,Office supplies purchase ref 8427
+JE01495,2026-06-23,asha,john,6300 Office Supplies,688.8,Office supplies purchase ref 6856
+JE01496,2026-02-20,dev,john,6300 Office Supplies,110.42,Office supplies purchase ref 3307
+JE01497,2026-09-02,ben,john,6100 Rent,1200.09,Monthly rent ref 8827
+JE01498,2026-06-12,ben,john,6100 Rent,1098.52,Monthly rent ref 6361
+JE01499,2026-10-12,dev,maria,6500 Professional Fees,9955.54,Consulting invoice ref 4436
+JE01500,2026-07-13,dev,john,6500 Professional Fees,544.3,Consulting invoice ref 6101
+JE01501,2026-09-11,dev,maria,6400 Travel,201.58,Staff travel expense ref 3723
+JE01502,2026-05-07,dev,maria,6100 Rent,9855.16,Monthly rent ref 2604
+JE01503,2026-07-22,carla,john,6400 Travel,241.89,Staff travel expense ref 3763
+JE01504,2026-04-22,carla,maria,6400 Travel,6538.28,Staff travel expense ref 4542
+JE01505,2026-11-11,dev,john,6400 Travel,510.2,Staff travel expense ref 6250
+JE01506,2026-03-23,ben,maria,6400 Travel,5958.08,Staff travel expense ref 7658
+JE01507,2026-01-26,carla,john,6300 Office Supplies,642.11,Office supplies purchase ref 7532
+JE01508,2026-01-05,ben,john,6100 Rent,12052.06,Monthly rent ref 9657
+JE01509,2026-11-16,ben,maria,6100 Rent,1095.25,Monthly rent ref 4828
+JE01510,2026-07-31,carla,maria,6200 Utilities,1194.15,Utility bill ref 5863
+JE01511,2026-01-27,dev,maria,6100 Rent,3395.09,Monthly rent ref 4661
+JE01512,2026-01-29,dev,john,6300 Office Supplies,429.49,Office supplies purchase ref 4156
+JE01513,2026-04-27,asha,john,6100 Rent,747.95,Monthly rent ref 2317
+JE01514,2026-04-07,dev,maria,6300 Office Supplies,777.15,Office supplies purchase ref 7209
+JE01515,2026-03-30,carla,maria,6400 Travel,800.21,Staff travel expense ref 3220
+JE01516,2026-04-30,ben,john,6300 Office Supplies,1982.63,Office supplies purchase ref 7481
+JE01517,2026-04-01,dev,maria,6400 Travel,619.43,Staff travel expense ref 3493
+JE01518,2026-01-15,carla,john,6400 Travel,2224.64,Staff travel expense ref 8640
+JE01519,2026-05-06,asha,john,6200 Utilities,3239.16,Utility bill ref 7509
+JE01520,2026-08-11,dev,maria,6100 Rent,1494.77,Monthly rent ref 4732
+JE01521,2026-06-26,carla,john,6400 Travel,854.57,Staff travel expense ref 6857
+JE01522,2026-11-05,carla,carla,6200 Utilities,711.05,Utility bill ref 6863
+JE01523,2026-04-07,dev,maria,6200 Utilities,541.28,Utility bill ref 6800
+JE01524,2026-02-17,dev,john,6500 Professional Fees,945.31,Consulting invoice ref 4844
+JE01525,2026-03-21,ben,maria,6500 Professional Fees,2117.06,Consulting invoice ref 8055
+JE01526,2026-04-16,carla,maria,6100 Rent,14661.9,Monthly rent ref 6325
+JE01527,2026-01-23,carla,john,6300 Office Supplies,1014.7,Office supplies purchase ref 7135
+JE01528,2026-08-28,asha,maria,6400 Travel,3578.37,Staff travel expense ref 2815
+JE01529,2026-09-28,carla,john,6200 Utilities,406.21,Utility bill ref 8049
+JE01530,2026-03-20,asha,john,6200 Utilities,1666.63,Utility bill ref 2783
+JE01531,2026-05-14,ben,maria,6100 Rent,498.84,Monthly rent ref 9370
+JE01532,2026-05-11,dev,john,6300 Office Supplies,220.81,Office supplies purchase ref 2072
+JE01533,2026-07-24,ben,maria,6300 Office Supplies,2661.59,Office supplies purchase ref 3809
+JE01534,2026-08-18,asha,maria,6200 Utilities,646.18,Utility bill ref 3328
+JE01535,2026-07-28,ben,john,6200 Utilities,771.19,Utility bill ref 2318
+JE01536,2026-09-01,carla,maria,6200 Utilities,1489.65,Utility bill ref 7801
+JE01537,2026-06-17,dev,john,6200 Utilities,1485.45,Utility bill ref 3408
+JE01538,2026-04-21,carla,carla,6400 Travel,2302.61,Staff travel expense ref 3694
+JE01539,2026-04-22,asha,maria,6300 Office Supplies,1438.2,Office supplies purchase ref 9638
+JE01540,2026-04-29,dev,maria,6100 Rent,3531.48,Monthly rent ref 7874
+JE01541,2026-01-09,asha,john,6400 Travel,1506.98,Staff travel expense ref 9391
+JE01542,2026-11-13,ben,john,6500 Professional Fees,2417.83,Consulting invoice ref 2320
+JE01543,2026-01-08,ben,maria,6400 Travel,1221.33,Staff travel expense ref 4985
+JE01544,2026-05-22,ben,john,6200 Utilities,1940.02,Utility bill ref 5560
+JE01545,2026-06-09,asha,maria,6500 Professional Fees,951.63,Consulting invoice ref 9494
+JE01546,2026-02-12,ben,john,6100 Rent,2012.69,Monthly rent ref 1017
+JE01547,2026-04-06,dev,maria,6400 Travel,1911.71,Staff travel expense ref 3434
+JE01548,2026-04-28,carla,john,6300 Office Supplies,559.82,Office supplies purchase ref 1575
+JE01549,2026-01-14,carla,john,6100 Rent,571.67,Monthly rent ref 7726
+JE01550,2026-11-06,carla,john,6500 Professional Fees,1495.33,Consulting invoice ref 1167
+JE01551,2026-05-26,asha,maria,6400 Travel,2649.09,Staff travel expense ref 1571
+JE01552,2026-02-06,asha,maria,6400 Travel,2239.26,Staff travel expense ref 3653
+JE01553,2026-04-17,dev,maria,6100 Rent,1287.39,Monthly rent ref 8164
+JE01554,2026-06-23,carla,maria,6500 Professional Fees,1028.32,Consulting invoice ref 6807
+JE01555,2026-07-21,dev,john,6100 Rent,1641.5,Monthly rent ref 2869
+JE01556,2026-02-12,dev,maria,6100 Rent,1389.83,Monthly rent ref 5729
+JE01557,2026-08-07,dev,john,6300 Office Supplies,1092.41,Office supplies purchase ref 1233
+JE01558,2026-04-28,dev,maria,6200 Utilities,1047.27,Utility bill ref 3342
+JE01559,2026-09-16,dev,john,6500 Professional Fees,1224.27,Consulting invoice ref 2288
+JE01560,2026-09-07,carla,maria,6400 Travel,1384.88,Staff travel expense ref 8968
+JE01561,2026-10-07,ben,maria,6200 Utilities,1101.31,Utility bill ref 8743
+JE01562,2026-11-18,ben,maria,6500 Professional Fees,1402.04,Consulting invoice ref 5975
+JE01563,2026-10-12,asha,john,6200 Utilities,2248.21,Utility bill ref 5560
+JE01564,2026-07-28,ben,john,6300 Office Supplies,3329.3,Office supplies purchase ref 1277
+JE01565,2026-06-09,ben,john,6100 Rent,2922.31,Monthly rent ref 8072
+JE01566,2026-02-04,carla,john,6300 Office Supplies,1485.47,Office supplies purchase ref 7584
+JE01567,2026-04-29,asha,maria,6200 Utilities,887.79,Utility bill ref 9829
+JE01568,2026-03-05,ben,maria,6300 Office Supplies,3958.13,Office supplies purchase ref 6700
+JE01569,2026-04-07,asha,maria,6300 Office Supplies,565.19,Office supplies purchase ref 4864
+JE01570,2026-04-06,dev,john,6100 Rent,1556.13,Monthly rent ref 2234
+JE01571,2026-02-13,dev,john,6100 Rent,50000.0,Monthly rent ref 8294
+JE01572,2026-10-08,dev,john,6300 Office Supplies,1968.83,Office supplies purchase ref 4721
+JE01573,2026-05-06,dev,maria,6500 Professional Fees,2764.46,Consulting invoice ref 3680
+JE01574,2026-05-04,carla,maria,6300 Office Supplies,460.27,Office supplies purchase ref 6971
+JE01575,2026-01-06,carla,maria,6300 Office Supplies,714.78,Office supplies purchase ref 6398
+JE01576,2026-04-08,asha,john,6300 Office Supplies,294.54,Office supplies purchase ref 7903
+JE01577,2026-02-13,ben,john,6400 Travel,416.29,Staff travel expense ref 3590
+JE01578,2026-04-28,carla,maria,6200 Utilities,950.81,Utility bill ref 3561
+JE01579,2026-10-19,ben,john,6500 Professional Fees,634.18,Consulting invoice ref 3995
+JE01580,2026-02-19,ben,john,6200 Utilities,6836.01,Utility bill ref 6658
+JE01581,2026-03-31,asha,john,6100 Rent,2477.61,Monthly rent ref 9393
+JE01582,2026-08-10,dev,maria,6400 Travel,684.43,Staff travel expense ref 6117
+JE01583,2026-01-21,asha,john,6500 Professional Fees,1091.58,Consulting invoice ref 1168
+JE01584,2026-10-15,dev,maria,6200 Utilities,1051.14,Utility bill ref 1966
+JE01585,2026-07-20,carla,maria,6500 Professional Fees,1067.18,Consulting invoice ref 8655
+JE01586,2026-08-21,carla,maria,6300 Office Supplies,934.74,Office supplies purchase ref 9574
+JE01587,2026-09-03,carla,maria,6400 Travel,613.81,Staff travel expense ref 9554
+JE01588,2026-04-09,carla,maria,6100 Rent,3040.18,Monthly rent ref 4702
+JE01589,2026-07-23,dev,maria,6300 Office Supplies,964.01,Office supplies purchase ref 6260
+JE01590,2026-07-09,asha,john,6500 Professional Fees,502.61,Consulting invoice ref 1306
+JE01591,2026-03-02,carla,john,6300 Office Supplies,1476.48,Office supplies purchase ref 5274
+JE01592,2026-01-23,ben,john,6300 Office Supplies,747.98,Office supplies purchase ref 5793
+JE01593,2026-05-25,carla,maria,6300 Office Supplies,469.21,Office supplies purchase ref 1517
+JE01594,2026-05-25,ben,john,6300 Office Supplies,2229.1,Office supplies purchase ref 5070
+JE01595,2026-09-18,ben,john,6400 Travel,1111.21,Staff travel expense ref 6864
+JE01596,2026-03-17,asha,maria,6500 Professional Fees,2072.89,Consulting invoice ref 9733
+JE01597,2026-11-24,asha,john,6400 Travel,615.42,Staff travel expense ref 4985
+JE01598,2026-08-03,asha,john,6300 Office Supplies,928.95,Office supplies purchase ref 8904
+JE01599,2026-04-24,carla,john,6400 Travel,678.2,Staff travel expense ref 7917
+JE01600,2026-04-13,asha,maria,6400 Travel,592.98,Staff travel expense ref 9757
+JE01601,2026-02-19,asha,john,6300 Office Supplies,605.48,Office supplies purchase ref 2018
+JE01602,2026-03-30,asha,john,6300 Office Supplies,727.23,Office supplies purchase ref 2630
+JE01603,2026-02-26,ben,maria,6300 Office Supplies,1513.06,Office supplies purchase ref 8171
+JE01604,2026-05-06,ben,john,6100 Rent,3113.57,Monthly rent ref 7926
+JE01605,2026-10-02,asha,john,6300 Office Supplies,20000.0,Office supplies purchase ref 4911
+JE01606,2026-10-22,asha,maria,6500 Professional Fees,2099.97,Consulting invoice ref 2701
+JE01607,2026-05-04,ben,john,6200 Utilities,575.45,Utility bill ref 2826
+JE01608,2026-09-24,asha,maria,6400 Travel,354.97,Staff travel expense ref 7676
+JE01609,2026-06-24,asha,maria,6300 Office Supplies,1064.26,Office supplies purchase ref 5754
+JE01610,2026-03-11,dev,john,6100 Rent,1059.17,Monthly rent ref 6389
+JE01611,2026-04-28,carla,john,6500 Professional Fees,536.24,Consulting invoice ref 8489
+JE01612,2026-10-16,carla,maria,6300 Office Supplies,415.81,Office supplies purchase ref 3058
+JE01613,2026-07-28,dev,john,6300 Office Supplies,418.55,Office supplies purchase ref 2484
+JE01614,2026-09-09,ben,maria,6200 Utilities,4321.91,Utility bill ref 5714
+JE01615,2026-10-15,asha,john,6200 Utilities,1948.66,Utility bill ref 6255
+JE01616,2026-01-06,dev,maria,6500 Professional Fees,660.98,Consulting invoice ref 9670
+JE01617,2026-02-04,dev,maria,6400 Travel,1627.79,Staff travel expense ref 5910
+JE01618,2026-06-29,carla,john,6200 Utilities,4023.18,Utility bill ref 2574
+JE01619,2026-07-15,dev,john,6100 Rent,590.78,Monthly rent ref 8685
+JE01620,2026-10-02,asha,maria,6200 Utilities,415.59,Utility bill ref 9634
+JE01621,2026-08-11,carla,maria,6400 Travel,833.07,Staff travel expense ref 4730
+JE01622,2026-10-07,dev,maria,6300 Office Supplies,2696.84,Office supplies purchase ref 5885
+JE01623,2026-10-23,carla,maria,6400 Travel,557.45,Staff travel expense ref 9846
+JE01624,2026-02-04,ben,maria,6400 Travel,1623.43,Staff travel expense ref 3020
+JE01625,2026-02-12,asha,john,6500 Professional Fees,1244.32,Consulting invoice ref 1902
+JE01626,2026-01-22,ben,maria,6200 Utilities,943.96,Utility bill ref 9972
+JE01627,2026-09-16,dev,john,6500 Professional Fees,2316.34,Consulting invoice ref 6853
+JE01628,2026-10-29,ben,maria,6300 Office Supplies,1416.91,Office supplies purchase ref 6342
+JE01629,2026-02-16,carla,john,6500 Professional Fees,840.08,Consulting invoice ref 9060
+JE01630,2026-11-13,dev,john,6300 Office Supplies,1819.42,Office supplies purchase ref 1583
+JE01631,2026-02-26,ben,maria,6500 Professional Fees,922.48,Consulting invoice ref 7475
+JE01632,2026-09-21,ben,john,6500 Professional Fees,1596.6,Consulting invoice ref 5559
+JE01633,2026-01-01,asha,john,6100 Rent,3500.58,Monthly rent ref 9584
+JE01634,2026-11-19,asha,maria,6100 Rent,1006.5,Monthly rent ref 3630
+JE01635,2026-04-22,dev,dev,6400 Travel,8333.13,Staff travel expense ref 1773
+JE01636,2026-02-18,carla,maria,6200 Utilities,284.52,Utility bill ref 1159
+JE01637,2026-08-17,asha,maria,6100 Rent,32.74,Monthly rent ref 9197
+JE01638,2026-05-19,dev,maria,6400 Travel,222.13,Staff travel expense ref 6792
+JE01639,2026-10-06,carla,john,6200 Utilities,1089.07,Utility bill ref 8211
+JE01640,2026-03-28,dev,john,6500 Professional Fees,2753.62,Consulting invoice ref 4282
+JE01641,2026-08-19,carla,john,6100 Rent,247.37,Monthly rent ref 5940
+JE01642,2026-01-29,ben,john,6500 Professional Fees,2707.19,Consulting invoice ref 2649
+JE01643,2026-02-13,dev,john,6300 Office Supplies,306.62,Office supplies purchase ref 3191
+JE01644,2026-10-21,dev,john,6500 Professional Fees,349.25,Consulting invoice ref 9987
+JE01645,2026-09-10,dev,maria,6300 Office Supplies,955.26,Office supplies purchase ref 7215
+JE01646,2026-02-09,dev,john,6100 Rent,1103.13,Monthly rent ref 6943
+JE01647,2026-07-22,dev,john,6300 Office Supplies,887.6,Office supplies purchase ref 6935
+JE01648,2026-05-19,dev,john,6500 Professional Fees,1015.97,Consulting invoice ref 7622
+JE01649,2026-07-24,carla,maria,6300 Office Supplies,1666.2,Office supplies purchase ref 7541
+JE01650,2026-10-05,ben,maria,6400 Travel,1121.7,Staff travel expense ref 8340
+JE01651,2026-09-17,asha,john,6300 Office Supplies,293.94,Office supplies purchase ref 7110
+JE01652,2026-06-24,carla,john,6300 Office Supplies,2164.05,Office supplies purchase ref 4769
+JE01653,2026-04-22,ben,maria,6200 Utilities,544.52,Utility bill ref 4690
+JE01654,2026-10-09,ben,john,6200 Utilities,3737.24,Utility bill ref 5081
+JE01655,2026-06-16,asha,maria,6200 Utilities,4670.47,Utility bill ref 7179
+JE01656,2026-06-25,carla,john,6200 Utilities,3462.71,Utility bill ref 8952
+JE01657,2026-10-01,ben,maria,6200 Utilities,798.21,Utility bill ref 6879
+JE01658,2026-02-02,dev,john,6200 Utilities,877.54,Utility bill ref 8959
+JE01659,2026-01-26,asha,maria,6300 Office Supplies,494.75,Office supplies purchase ref 4392
+JE01660,2026-04-01,carla,john,6400 Travel,1547.78,Staff travel expense ref 1948
+JE01661,2026-08-24,dev,john,6500 Professional Fees,89.52,Consulting invoice ref 2975
+JE01662,2026-09-18,carla,john,6500 Professional Fees,328.09,Consulting invoice ref 1901
+JE01663,2026-11-17,ben,maria,6100 Rent,2512.67,Monthly rent ref 1390
+JE01664,2026-07-14,carla,john,6500 Professional Fees,2075.21,Consulting invoice ref 9422
+JE01665,2026-06-05,carla,john,6200 Utilities,1282.06,Utility bill ref 1275
+JE01666,2026-09-02,dev,john,6400 Travel,2746.0,Staff travel expense ref 4333
+JE01667,2026-06-05,carla,maria,6500 Professional Fees,3283.27,Consulting invoice ref 2154
+JE01668,2026-07-31,carla,maria,6400 Travel,247.95,Staff travel expense ref 5255
+JE01669,2026-01-27,asha,maria,6100 Rent,2717.93,Monthly rent ref 5299
+JE01670,2026-02-27,asha,john,6300 Office Supplies,1749.04,Office supplies purchase ref 2842
+JE01671,2026-03-13,asha,maria,6200 Utilities,255.95,Utility bill ref 8066
+JE01672,2026-06-15,ben,maria,6200 Utilities,988.46,Utility bill ref 5308
+JE01673,2026-09-04,dev,john,6100 Rent,2748.46,Monthly rent ref 1763
+JE01674,2026-07-16,ben,john,6500 Professional Fees,556.54,Consulting invoice ref 5764
+JE01675,2026-08-21,dev,maria,6100 Rent,7547.68,Monthly rent ref 2049
+JE01676,2026-06-25,dev,maria,6300 Office Supplies,5125.05,Office supplies purchase ref 5860
+JE01677,2026-08-24,asha,john,6100 Rent,4111.71,Monthly rent ref 8179
+JE01678,2026-10-21,carla,john,6200 Utilities,2872.75,Utility bill ref 6220
+JE01679,2026-09-14,asha,john,6200 Utilities,8356.43,Utility bill ref 9649
+JE01680,2026-06-25,carla,maria,6300 Office Supplies,1257.02,Office supplies purchase ref 6020
+JE01681,2026-08-04,dev,john,6300 Office Supplies,320.55,Office supplies purchase ref 7993
+JE01682,2026-04-08,carla,maria,6200 Utilities,1048.64,Utility bill ref 2250
+JE01683,2026-10-01,ben,maria,6400 Travel,612.54,Staff travel expense ref 6052
+JE01684,2026-10-01,carla,john,6300 Office Supplies,1121.61,Office supplies purchase ref 3248
+JE01685,2026-02-09,dev,john,6100 Rent,1500.61,Monthly rent ref 3229
+JE01686,2026-03-25,asha,maria,6300 Office Supplies,1292.44,Office supplies purchase ref 1186
+JE01687,2026-07-09,ben,john,6200 Utilities,359.5,Utility bill ref 6899
+JE01688,2026-08-19,carla,john,6200 Utilities,855.15,Utility bill ref 4376
+JE01689,2026-10-26,asha,maria,6500 Professional Fees,699.32,Consulting invoice ref 3377
+JE01690,2026-08-11,carla,maria,6300 Office Supplies,1592.71,Office supplies purchase ref 9174
+JE01691,2026-03-20,ben,john,6200 Utilities,788.01,Utility bill ref 5121
+JE01692,2026-05-25,asha,john,6300 Office Supplies,1557.4,Office supplies purchase ref 1764
+JE01693,2026-05-21,carla,maria,6100 Rent,1232.73,Monthly rent ref 3779
+JE01694,2026-02-23,dev,maria,6100 Rent,1646.04,Monthly rent ref 9723
+JE01695,2026-03-17,asha,maria,6400 Travel,712.68,Staff travel expense ref 7954
+JE01696,2026-07-27,carla,john,6200 Utilities,1289.3,Utility bill ref 4497
+JE01697,2026-09-03,carla,maria,6100 Rent,2301.01,Monthly rent ref 9957
+JE01698,2026-03-16,carla,john,6400 Travel,350.25,Staff travel expense ref 8515
+JE01699,2026-01-06,carla,john,6100 Rent,1609.67,Monthly rent ref 5507
+JE01700,2026-10-02,carla,maria,6200 Utilities,2367.84,Utility bill ref 7107
+JE01701,2026-07-09,asha,maria,6200 Utilities,2458.46,Utility bill ref 4401
+JE01702,2026-06-11,carla,maria,6500 Professional Fees,342.51,Consulting invoice ref 7144
+JE01703,2026-06-04,dev,john,6500 Professional Fees,1078.06,Consulting invoice ref 6147
+JE01704,2026-07-14,dev,john,6400 Travel,2862.17,Staff travel expense ref 4215
+JE01705,2026-06-18,ben,maria,6500 Professional Fees,754.58,Consulting invoice ref 2069
+JE01706,2026-02-23,carla,maria,6300 Office Supplies,293.17,Office supplies purchase ref 6551
+JE01707,2026-11-24,dev,maria,6400 Travel,5509.6,Staff travel expense ref 8044
+JE01708,2026-09-10,dev,john,6200 Utilities,1263.98,Utility bill ref 2534
+JE01709,2026-06-30,asha,john,6400 Travel,733.85,adj
+JE01710,2026-10-01,carla,john,6300 Office Supplies,2769.93,Office supplies purchase ref 5175
+JE01711,2026-06-22,dev,john,6500 Professional Fees,1045.36,Consulting invoice ref 2196
+JE01712,2026-10-07,asha,john,6100 Rent,1472.21,Monthly rent ref 7537
+JE01713,2026-07-09,dev,maria,6100 Rent,2128.07,Monthly rent ref 2564
+JE01714,2026-06-02,ben,maria,6100 Rent,896.98,Monthly rent ref 9234
+JE01715,2026-05-04,dev,maria,6500 Professional Fees,1738.64,Consulting invoice ref 9210
+JE01716,2026-03-16,dev,maria,6400 Travel,1577.55,Staff travel expense ref 8179
+JE01717,2026-09-08,dev,john,6100 Rent,704.36,Monthly rent ref 9969
+JE01718,2026-05-11,dev,maria,6300 Office Supplies,4335.01,Office supplies purchase ref 3855
+JE01719,2026-05-26,carla,john,6200 Utilities,1945.56,Utility bill ref 4886
+JE01720,2026-10-12,dev,maria,6100 Rent,1290.38,Monthly rent ref 4279
+JE01721,2026-11-09,asha,john,6100 Rent,1409.76,Monthly rent ref 6133
+JE01722,2026-10-23,carla,john,6100 Rent,1574.26,Monthly rent ref 3534
+JE01723,2026-11-05,ben,john,6100 Rent,9589.63,Monthly rent ref 3991
+JE01724,2026-06-11,dev,maria,6200 Utilities,509.93,Utility bill ref 6314
+JE01725,2026-04-22,dev,maria,6100 Rent,1258.44,Monthly rent ref 1453
+JE01726,2026-03-03,asha,john,6100 Rent,902.08,Monthly rent ref 7346
+JE01727,2026-08-06,ben,john,6400 Travel,447.08,Staff travel expense ref 1618
+JE01728,2026-03-05,asha,maria,6100 Rent,1787.99,Monthly rent ref 6950
+JE01729,2026-11-11,asha,john,6100 Rent,118.76,Monthly rent ref 8202
+JE01730,2026-03-23,dev,maria,6100 Rent,2153.13,fix
+JE01731,2026-01-19,asha,maria,6100 Rent,177.94,Monthly rent ref 6545
+JE01732,2026-11-20,carla,maria,6100 Rent,669.99,Monthly rent ref 1493
+JE01733,2026-01-08,carla,maria,6300 Office Supplies,528.82,Office supplies purchase ref 2256
+JE01734,2026-03-09,carla,john,6400 Travel,2961.08,Staff travel expense ref 7509
+JE01735,2026-10-24,dev,maria,6300 Office Supplies,1039.12,Office supplies purchase ref 9816
+JE01736,2026-05-04,dev,john,6100 Rent,579.1,Monthly rent ref 5644
+JE01737,2026-06-10,ben,maria,6200 Utilities,1556.22,Utility bill ref 9567
+JE01738,2026-09-11,ben,maria,6100 Rent,1053.16,Monthly rent ref 5798
+JE01739,2026-06-04,asha,maria,6500 Professional Fees,698.12,Consulting invoice ref 1503
+JE01740,2026-08-18,asha,maria,6100 Rent,601.66,Monthly rent ref 3229
+JE01741,2026-06-19,asha,john,6200 Utilities,1926.63,Utility bill ref 1048
+JE01742,2026-02-09,asha,maria,6100 Rent,963.83,Monthly rent ref 3800
+JE01743,2026-04-08,ben,ben,6400 Travel,200.52,Staff travel expense ref 3962
+JE01744,2026-11-16,carla,maria,6200 Utilities,853.07,Utility bill ref 2458
+JE01745,2026-08-19,asha,john,6300 Office Supplies,3986.83,Office supplies purchase ref 2410
+JE01746,2026-08-03,ben,john,6300 Office Supplies,1313.03,Office supplies purchase ref 4571
+JE01747,2026-09-02,ben,john,6400 Travel,100.62,Staff travel expense ref 9264
+JE01748,2026-09-25,ben,john,6400 Travel,351.64,Staff travel expense ref 9409
+JE01749,2026-10-08,ben,maria,6200 Utilities,1926.89,Utility bill ref 1873
+JE01750,2026-01-15,ben,maria,6300 Office Supplies,547.79,Office supplies purchase ref 2370
+JE01751,2026-01-02,carla,john,6400 Travel,2569.78,Staff travel expense ref 4069
+JE01752,2026-10-26,dev,john,6200 Utilities,279.65,Utility bill ref 7616
+JE01753,2026-11-19,ben,maria,6300 Office Supplies,376.48,Office supplies purchase ref 7286
+JE01754,2026-05-22,carla,maria,6200 Utilities,655.24,Utility bill ref 8051
+JE01755,2026-03-17,dev,john,6300 Office Supplies,4006.0,Office supplies purchase ref 7360
+JE01756,2026-05-05,dev,maria,6500 Professional Fees,861.48,Consulting invoice ref 9761
+JE01757,2026-05-11,dev,john,6300 Office Supplies,574.91,Office supplies purchase ref 6944
+JE01758,2026-09-01,asha,john,6100 Rent,1043.66,Monthly rent ref 7369
+JE01759,2026-09-18,carla,maria,6400 Travel,1045.45,Staff travel expense ref 8557
+JE01760,2026-03-06,carla,maria,6500 Professional Fees,2131.32,Consulting invoice ref 1960
+JE01761,2026-06-08,dev,john,6300 Office Supplies,420.88,Office supplies purchase ref 2338
+JE01762,2026-11-26,asha,john,6500 Professional Fees,1836.49,Consulting invoice ref 3596
+JE01763,2026-10-08,carla,maria,6100 Rent,2646.4,Monthly rent ref 4561
+JE01764,2026-01-12,asha,john,6500 Professional Fees,1241.87,Consulting invoice ref 5407
+JE01765,2026-04-27,ben,john,6400 Travel,4081.74,Staff travel expense ref 6387
+JE01766,2026-02-20,carla,john,6200 Utilities,1949.68,Utility bill ref 4389
+JE01767,2026-06-30,ben,maria,6100 Rent,377.77,Monthly rent ref 5001
+JE01768,2026-07-08,asha,maria,6200 Utilities,1168.64,Utility bill ref 6874
+JE01769,2026-10-13,ben,maria,6100 Rent,5661.53,Monthly rent ref 3804
+JE01770,2026-05-26,ben,john,6300 Office Supplies,188.24,Office supplies purchase ref 9666
+JE01771,2026-10-01,asha,maria,6500 Professional Fees,365.76,Consulting invoice ref 4168
+JE01772,2026-05-21,dev,john,6400 Travel,4673.33,Staff travel expense ref 5464
+JE01773,2026-11-18,carla,maria,6300 Office Supplies,838.8,Office supplies purchase ref 2595
+JE01774,2026-09-22,asha,maria,6100 Rent,2474.06,Monthly rent ref 3300
+JE01775,2026-07-30,dev,maria,6500 Professional Fees,1058.63,Consulting invoice ref 6545
+JE01776,2026-10-06,asha,maria,6100 Rent,700.68,Monthly rent ref 3824
+JE01777,2026-04-09,dev,john,6200 Utilities,889.09,Utility bill ref 9277
+JE01778,2026-02-06,dev,dev,6500 Professional Fees,615.94,Consulting invoice ref 1859
+JE01779,2026-05-29,asha,john,6500 Professional Fees,625.79,Consulting invoice ref 1488
+JE01780,2026-06-01,ben,john,6400 Travel,383.41,Staff travel expense ref 2411
+JE01781,2026-06-05,asha,maria,6500 Professional Fees,5425.0,Consulting invoice ref 1252
+JE01782,2026-03-16,carla,john,6100 Rent,887.59,Monthly rent ref 1624
+JE01783,2026-05-12,carla,john,6100 Rent,1624.32,Monthly rent ref 2891
+JE01784,2026-09-08,ben,maria,6100 Rent,926.43,Monthly rent ref 7265
+JE01785,2026-09-10,ben,maria,6200 Utilities,338.26,Utility bill ref 1779
+JE01786,2026-07-07,dev,john,6100 Rent,470.17,Monthly rent ref 3419
+JE01787,2026-05-05,dev,john,6200 Utilities,4187.03,Utility bill ref 7476
+JE01788,2026-10-30,dev,john,6500 Professional Fees,1059.6,Consulting invoice ref 2019
+JE01789,2026-04-16,dev,john,6400 Travel,637.78,Staff travel expense ref 6798
+JE01790,2026-11-18,dev,maria,6300 Office Supplies,656.35,Office supplies purchase ref 4047
+JE01791,2026-10-08,asha,maria,6400 Travel,4495.33,Staff travel expense ref 7237
+JE01792,2026-04-28,asha,john,6100 Rent,825.87,Monthly rent ref 3915
+JE01793,2026-01-14,dev,john,6500 Professional Fees,659.01,Consulting invoice ref 2374
+JE01794,2026-06-18,asha,john,6100 Rent,3989.4,Monthly rent ref 8925
+JE01795,2026-08-03,carla,john,6300 Office Supplies,1039.58,Office supplies purchase ref 3077
+JE01796,2026-10-15,ben,maria,6400 Travel,250.22,Staff travel expense ref 4372
+JE01797,2026-10-12,dev,john,6100 Rent,1333.31,Monthly rent ref 6210
+JE01798,2026-03-25,ben,maria,6100 Rent,593.34,Monthly rent ref 3413
+JE01799,2026-06-04,ben,john,6300 Office Supplies,1129.08,Office supplies purchase ref 7715
+JE01800,2026-05-22,carla,maria,6200 Utilities,808.42,Utility bill ref 6254
+JE01801,2026-06-25,dev,john,6400 Travel,1156.07,Staff travel expense ref 9149
+JE01802,2026-06-01,ben,maria,6200 Utilities,955.96,Utility bill ref 9701
+JE01803,2026-05-20,carla,john,6500 Professional Fees,1678.86,Consulting invoice ref 5453
+JE01804,2026-09-15,carla,john,6500 Professional Fees,981.29,Consulting invoice ref 4530
+JE01805,2026-09-18,ben,john,6300 Office Supplies,498.37,Office supplies purchase ref 5498
+JE01806,2026-11-11,asha,john,6300 Office Supplies,3613.22,Office supplies purchase ref 6093
+JE01807,2026-02-16,carla,john,6200 Utilities,1042.73,Utility bill ref 5679
+JE01808,2026-10-16,dev,maria,6500 Professional Fees,590.23,Consulting invoice ref 3111
+JE01809,2026-05-08,carla,maria,6200 Utilities,994.56,Utility bill ref 7317
+JE01810,2026-01-19,ben,john,6200 Utilities,2428.69,Utility bill ref 8588
+JE01811,2026-08-03,asha,maria,6200 Utilities,1089.32,Utility bill ref 3664
+JE01812,2026-04-08,dev,maria,6200 Utilities,629.72,Utility bill ref 2238
+JE01813,2026-05-01,carla,maria,6500 Professional Fees,2012.2,Consulting invoice ref 7777
+JE01814,2026-10-20,carla,maria,6100 Rent,1070.61,Monthly rent ref 9278
+JE01815,2026-05-12,asha,maria,6500 Professional Fees,1105.7,Consulting invoice ref 2229
+JE01816,2026-04-16,asha,maria,6500 Professional Fees,4659.39,Consulting invoice ref 1599
+JE01817,2026-06-03,dev,maria,6400 Travel,382.48,Staff travel expense ref 2399
+JE01818,2026-09-29,dev,maria,6300 Office Supplies,2720.75,Office supplies purchase ref 1960
+JE01819,2026-01-28,carla,maria,6100 Rent,3793.11,Monthly rent ref 2751
+JE01820,2026-11-18,asha,maria,6400 Travel,737.89,Staff travel expense ref 2170
+JE01821,2026-05-21,asha,maria,6200 Utilities,1948.23,misc
+JE01822,2026-11-12,carla,john,6300 Office Supplies,1307.08,Office supplies purchase ref 1863
+JE01823,2026-04-16,asha,maria,6300 Office Supplies,449.66,Office supplies purchase ref 8901
+JE01824,2026-04-24,carla,john,6100 Rent,1606.31,Monthly rent ref 4719
+JE01825,2026-03-27,asha,john,6400 Travel,438.09,Staff travel expense ref 1202
+JE01826,2026-05-13,asha,maria,6200 Utilities,1029.3,Utility bill ref 9338
+JE01827,2026-07-17,ben,maria,6300 Office Supplies,1684.89,Office supplies purchase ref 1981
+JE01828,2026-07-20,carla,maria,6300 Office Supplies,996.95,Office supplies purchase ref 8819
+JE01829,2026-10-19,dev,maria,6200 Utilities,195.49,Utility bill ref 6174
+JE01830,2026-10-30,carla,john,6400 Travel,1804.34,Staff travel expense ref 8670
+JE01831,2026-01-07,asha,maria,6200 Utilities,2940.23,Utility bill ref 7210
+JE01832,2026-08-17,ben,john,6100 Rent,552.13,Monthly rent ref 1492
+JE01833,2026-11-04,ben,maria,6200 Utilities,701.09,Utility bill ref 3461
+JE01834,2026-09-07,carla,maria,6500 Professional Fees,403.02,Consulting invoice ref 8277
+JE01835,2026-01-30,carla,john,6300 Office Supplies,3852.34,Office supplies purchase ref 3024
+JE01836,2026-08-27,carla,maria,6200 Utilities,462.36,Utility bill ref 4669
+JE01837,2026-04-30,asha,john,6500 Professional Fees,5872.34,Consulting invoice ref 7623
+JE01838,2026-10-16,dev,maria,6400 Travel,3016.41,Staff travel expense ref 7883
+JE01839,2026-08-17,carla,john,6500 Professional Fees,1167.46,Consulting invoice ref 2035
+JE01840,2026-05-21,ben,maria,6200 Utilities,5212.12,Utility bill ref 7252
+JE01841,2026-02-03,ben,john,6400 Travel,2396.04,Staff travel expense ref 8815
+JE01842,2026-11-20,carla,john,6100 Rent,1190.53,Monthly rent ref 1124
+JE01843,2026-06-03,asha,maria,6400 Travel,994.98,Staff travel expense ref 9918
+JE01844,2026-08-15,ben,john,6400 Travel,1328.32,Staff travel expense ref 3924
+JE01845,2026-01-30,asha,john,6500 Professional Fees,263.23,Consulting invoice ref 4977
+JE01846,2026-05-06,asha,john,6100 Rent,1485.45,Monthly rent ref 1609
+JE01847,2026-03-30,carla,john,6200 Utilities,902.03,Utility bill ref 8896
+JE01848,2026-01-14,dev,john,6100 Rent,576.17,Monthly rent ref 7124
+JE01849,2026-10-23,carla,john,6300 Office Supplies,908.74,Office supplies purchase ref 8076
+JE01850,2026-03-02,asha,john,6400 Travel,1489.82,Staff travel expense ref 1121
+JE01851,2026-07-31,carla,john,6300 Office Supplies,3807.82,Office supplies purchase ref 6860
+JE01852,2026-04-13,asha,john,6200 Utilities,1973.13,Utility bill ref 4212
+JE01853,2026-10-28,asha,maria,6100 Rent,4803.75,Monthly rent ref 4081
+JE01854,2026-01-09,asha,john,6200 Utilities,721.44,Utility bill ref 3622
+JE01855,2026-05-21,dev,maria,6200 Utilities,516.1,Utility bill ref 7341
+JE01856,2026-05-29,carla,maria,6300 Office Supplies,5980.72,Office supplies purchase ref 9511
+JE01857,2026-01-13,carla,john,6300 Office Supplies,1229.84,Office supplies purchase ref 7685
+JE01858,2026-03-24,asha,john,6100 Rent,9929.15,Monthly rent ref 7010
+JE01859,2026-01-24,dev,john,6200 Utilities,1962.88,Utility bill ref 1319
+JE01860,2026-08-28,dev,maria,6100 Rent,5765.0,Monthly rent ref 4205
+JE01861,2026-01-29,dev,john,6200 Utilities,1536.34,Utility bill ref 1706
+JE01862,2026-05-07,ben,john,6100 Rent,1492.57,Monthly rent ref 6256
+JE01863,2026-08-15,asha,maria,6500 Professional Fees,2791.69,Consulting invoice ref 5072
+JE01864,2026-02-10,carla,john,6100 Rent,1953.41,Monthly rent ref 9380
+JE01865,2026-08-27,carla,john,6400 Travel,363.12,Staff travel expense ref 5514
+JE01866,2026-10-27,ben,john,6400 Travel,774.36,Staff travel expense ref 9087
+JE01867,2026-03-31,carla,maria,6400 Travel,4476.02,Staff travel expense ref 4897
+JE01868,2026-09-10,ben,john,6500 Professional Fees,852.51,Consulting invoice ref 4168
+JE01869,2026-11-12,carla,john,6500 Professional Fees,978.49,Consulting invoice ref 7743
+JE01870,2026-06-10,carla,maria,6200 Utilities,1065.52,Utility bill ref 1278
+JE01871,2026-10-12,dev,maria,6500 Professional Fees,1054.49,Consulting invoice ref 5622
+JE01872,2026-08-19,ben,maria,6400 Travel,442.77,Staff travel expense ref 9881
+JE01873,2026-09-15,ben,john,6500 Professional Fees,889.05,Consulting invoice ref 3199
+JE01874,2026-02-02,asha,maria,6300 Office Supplies,932.42,Office supplies purchase ref 8614
+JE01875,2026-11-30,ben,maria,6100 Rent,2254.13,Monthly rent ref 2438
+JE01876,2026-02-05,carla,john,6100 Rent,3413.76,Monthly rent ref 5907
+JE01877,2026-04-13,asha,maria,6100 Rent,1019.72,Monthly rent ref 7436
+JE01878,2026-06-19,asha,maria,6300 Office Supplies,4013.98,Office supplies purchase ref 7505
+JE01879,2026-04-10,ben,maria,6100 Rent,2080.44,Monthly rent ref 8663
+JE01880,2026-03-31,carla,john,6100 Rent,1429.9,Monthly rent ref 3239
+JE01881,2026-01-06,ben,john,6100 Rent,1356.06,Monthly rent ref 1112
+JE01882,2026-08-03,carla,john,6500 Professional Fees,3075.02,Consulting invoice ref 4383
+JE01883,2026-08-10,carla,john,6400 Travel,1167.21,Staff travel expense ref 1544
+JE01884,2026-07-13,asha,john,6400 Travel,1232.63,Staff travel expense ref 5408
+JE01885,2026-11-05,carla,maria,6100 Rent,1338.54,Monthly rent ref 8144
+JE01886,2026-01-08,carla,john,6400 Travel,272.82,Staff travel expense ref 7741
+JE01887,2026-09-03,carla,maria,6200 Utilities,709.49,Utility bill ref 1899
+JE01888,2026-01-09,dev,john,6200 Utilities,645.88,Utility bill ref 7678
+JE01889,2026-07-14,dev,john,6400 Travel,700.48,Staff travel expense ref 7024
+JE01890,2026-06-23,dev,maria,6200 Utilities,593.26,Utility bill ref 8065
+JE01891,2026-07-01,dev,maria,6500 Professional Fees,456.8,Consulting invoice ref 4817
+JE01892,2026-10-22,ben,maria,6400 Travel,226.29,Staff travel expense ref 9413
+JE01893,2026-08-28,carla,john,6200 Utilities,6527.87,Utility bill ref 8255
+JE01894,2026-03-05,dev,john,6100 Rent,50000.0,Monthly rent ref 3206
+JE01895,2026-08-03,carla,maria,6200 Utilities,701.07,Utility bill ref 4915
+JE01896,2026-02-16,ben,maria,6100 Rent,1507.77,Monthly rent ref 6838
+JE01897,2026-02-03,ben,john,6100 Rent,982.24,Monthly rent ref 6944
+JE01898,2026-07-17,asha,john,6300 Office Supplies,437.99,Office supplies purchase ref 3869
+JE01899,2026-01-09,dev,john,6200 Utilities,2571.45,Utility bill ref 8972
+JE01900,2026-06-09,carla,maria,6300 Office Supplies,1784.18,Office supplies purchase ref 2733
+JE01901,2026-10-21,dev,maria,6500 Professional Fees,1481.6,Consulting invoice ref 5105
+JE01902,2026-04-24,ben,maria,6400 Travel,869.25,Staff travel expense ref 6148
+JE01903,2026-11-02,asha,maria,6300 Office Supplies,343.73,Office supplies purchase ref 6606
+JE01904,2026-02-11,ben,maria,6100 Rent,440.11,Monthly rent ref 4933
+JE01905,2026-05-26,carla,john,6100 Rent,1844.39,Monthly rent ref 6453
+JE01906,2026-02-20,carla,john,6100 Rent,775.29,Monthly rent ref 1716
+JE01907,2026-01-14,carla,maria,6400 Travel,113.59,Staff travel expense ref 8551
+JE01908,2026-10-08,carla,john,6300 Office Supplies,460.15,Office supplies purchase ref 8560
+JE01909,2026-01-08,ben,maria,6200 Utilities,1154.68,Utility bill ref 4765
+JE01910,2026-05-21,asha,maria,6200 Utilities,763.14,Utility bill ref 3253
+JE01911,2026-02-18,dev,maria,6200 Utilities,1586.43,Utility bill ref 6200
+JE01912,2026-07-01,dev,john,6300 Office Supplies,1759.6,Office supplies purchase ref 5160
+JE01913,2026-07-23,dev,maria,6100 Rent,405.87,Monthly rent ref 1132
+JE01914,2026-09-22,ben,maria,6200 Utilities,3604.7,Utility bill ref 2210
+JE01915,2026-04-13,asha,john,6200 Utilities,1751.95,Utility bill ref 1076
+JE01916,2026-02-03,ben,john,6200 Utilities,1622.46,Utility bill ref 7946
+JE01917,2026-02-06,carla,maria,6300 Office Supplies,1529.25,Office supplies purchase ref 1151
+JE01918,2026-09-17,carla,john,6100 Rent,2155.24,Monthly rent ref 8582
+JE01919,2026-05-01,dev,maria,6100 Rent,1490.01,Monthly rent ref 8965
+JE01920,2026-03-23,dev,maria,6500 Professional Fees,2897.62,Consulting invoice ref 6346
+JE01921,2026-11-17,carla,john,6500 Professional Fees,20000.0,Consulting invoice ref 3854
+JE01922,2026-10-06,ben,maria,6100 Rent,2223.15,Monthly rent ref 3411
+JE01923,2026-01-14,ben,maria,6200 Utilities,1950.54,Utility bill ref 6246
+JE01924,2026-11-23,asha,john,6500 Professional Fees,1046.88,Consulting invoice ref 8473
+JE01925,2026-01-20,carla,maria,6200 Utilities,461.57,Utility bill ref 4193
+JE01926,2026-05-07,asha,maria,6200 Utilities,4217.5,Utility bill ref 3638
+JE01927,2026-07-13,carla,maria,6100 Rent,2652.74,Monthly rent ref 5544
+JE01928,2026-08-28,carla,john,6400 Travel,458.79,Staff travel expense ref 4146
+JE01929,2026-09-21,ben,maria,6200 Utilities,622.65,Utility bill ref 7428
+JE01930,2026-07-30,asha,john,6100 Rent,897.33,Monthly rent ref 9788
+JE01931,2026-02-09,carla,john,6100 Rent,9772.8,Monthly rent ref 2422
+JE01932,2026-08-11,ben,maria,6200 Utilities,1166.91,Utility bill ref 1189
+JE01933,2026-04-02,dev,john,6500 Professional Fees,1995.0,Consulting invoice ref 5736
+JE01934,2026-05-21,dev,john,6400 Travel,904.57,Staff travel expense ref 6694
+JE01935,2026-01-27,ben,maria,6200 Utilities,1114.01,Utility bill ref 1952
+JE01936,2026-03-05,dev,john,6200 Utilities,506.56,Utility bill ref 2111
+JE01937,2026-01-08,dev,maria,6100 Rent,561.37,Monthly rent ref 6923
+JE01938,2026-06-12,ben,maria,6200 Utilities,3294.22,Utility bill ref 4342
+JE01939,2026-09-03,asha,john,6300 Office Supplies,257.66,Office supplies purchase ref 8750
+JE01940,2026-09-07,dev,maria,6100 Rent,125.83,Monthly rent ref 2089
+JE01941,2026-09-22,dev,maria,6200 Utilities,784.69,Utility bill ref 4606
+JE01942,2026-01-20,asha,john,6200 Utilities,529.15,Utility bill ref 9023
+JE01943,2026-08-31,carla,john,6500 Professional Fees,293.83,Consulting invoice ref 9914
+JE01944,2026-04-23,ben,john,6100 Rent,982.52,Monthly rent ref 1692
+JE01945,2026-07-14,asha,maria,6300 Office Supplies,1744.02,Office supplies purchase ref 9580
+JE01946,2026-05-05,carla,john,6500 Professional Fees,796.98,Consulting invoice ref 3967
+JE01947,2026-01-08,ben,john,6100 Rent,459.87,Monthly rent ref 3100
+JE01948,2026-03-13,asha,maria,6300 Office Supplies,899.1,Office supplies purchase ref 8480
+JE01949,2026-05-05,asha,maria,6500 Professional Fees,736.16,Consulting invoice ref 3922
+JE01950,2026-04-29,ben,john,6200 Utilities,755.52,Utility bill ref 5307
+JE01951,2026-08-13,carla,john,6400 Travel,4394.1,Staff travel expense ref 7128
+JE01952,2026-05-27,asha,maria,6200 Utilities,486.28,Utility bill ref 4774
+JE01953,2026-11-11,asha,john,6300 Office Supplies,2082.0,Office supplies purchase ref 3953
+JE01954,2026-02-05,dev,maria,6500 Professional Fees,793.23,Consulting invoice ref 5336
+JE01955,2026-02-02,dev,john,6200 Utilities,438.32,Utility bill ref 9434
+JE01956,2026-05-22,carla,maria,6500 Professional Fees,237.59,Consulting invoice ref 4962
+JE01957,2026-04-02,carla,maria,6400 Travel,686.67,Staff travel expense ref 3895
+JE01958,2026-03-11,asha,maria,6400 Travel,171.75,Staff travel expense ref 8493
+JE01959,2026-07-15,asha,john,6500 Professional Fees,275.46,Consulting invoice ref 6416
+JE01960,2026-04-30,dev,john,6300 Office Supplies,841.48,Office supplies purchase ref 8554
+JE01961,2026-01-26,ben,john,6200 Utilities,4573.81,Utility bill ref 8353
+JE01962,2026-09-28,dev,john,6500 Professional Fees,491.23,Consulting invoice ref 4927
+JE01963,2026-03-20,carla,john,6400 Travel,3583.82,Staff travel expense ref 6998
+JE01964,2026-09-08,dev,john,6100 Rent,1669.13,Monthly rent ref 1417
+JE01965,2026-01-30,ben,john,6400 Travel,1083.14,Staff travel expense ref 6350
+JE01966,2026-09-22,carla,maria,6100 Rent,977.33,Monthly rent ref 5952
+JE01967,2026-03-17,asha,maria,6200 Utilities,1621.53,Utility bill ref 3344
+JE01968,2026-04-14,asha,john,6100 Rent,4394.28,Monthly rent ref 4727
+JE01969,2026-11-16,carla,maria,6400 Travel,862.42,Staff travel expense ref 7271
+JE01970,2026-08-25,asha,john,6100 Rent,661.13,Monthly rent ref 6813
+JE01971,2026-10-20,ben,maria,6100 Rent,358.27,Monthly rent ref 7373
+JE01972,2026-07-02,ben,john,6300 Office Supplies,1123.05,Office supplies purchase ref 7956
+JE01973,2026-10-12,carla,john,6400 Travel,592.23,Staff travel expense ref 7427
+JE01974,2026-10-23,dev,john,6500 Professional Fees,3810.5,Consulting invoice ref 4421
+JE01975,2026-10-22,carla,maria,6100 Rent,3747.06,Monthly rent ref 7451
+JE01976,2026-04-07,dev,john,6200 Utilities,267.82,Utility bill ref 3183
+JE01977,2026-04-08,ben,maria,6500 Professional Fees,1989.28,Consulting invoice ref 2581
+JE01978,2026-05-13,carla,maria,6300 Office Supplies,614.82,Office supplies purchase ref 3048
+JE01979,2026-10-12,asha,john,6300 Office Supplies,25000.0,Office supplies purchase ref 6378
+JE01980,2026-09-16,dev,maria,6400 Travel,3699.99,Staff travel expense ref 8597
+JE01981,2026-04-09,carla,john,6500 Professional Fees,1788.73,Consulting invoice ref 1244
+JE01982,2026-03-06,dev,john,6500 Professional Fees,2626.81,Consulting invoice ref 6635
+JE01983,2026-01-15,dev,john,6500 Professional Fees,1450.47,Consulting invoice ref 3469
+JE01984,2026-04-16,dev,john,6500 Professional Fees,464.17,Consulting invoice ref 8215
+JE01985,2026-01-27,asha,john,6100 Rent,1049.4,Monthly rent ref 1519
+JE01986,2026-03-27,dev,john,6100 Rent,989.3,Monthly rent ref 7963
+JE01987,2026-02-20,dev,john,6400 Travel,1364.41,Staff travel expense ref 7613
+JE01988,2026-10-15,carla,john,6500 Professional Fees,141.72,Consulting invoice ref 1803
+JE01989,2026-06-22,carla,maria,6500 Professional Fees,1292.75,Consulting invoice ref 5756
+JE01990,2026-06-02,dev,john,6400 Travel,1509.76,Staff travel expense ref 3281
+JE01991,2026-07-10,carla,john,6100 Rent,3315.98,Monthly rent ref 1662
+JE01992,2026-01-02,ben,john,6300 Office Supplies,582.71,Office supplies purchase ref 8403
+JE01993,2026-06-19,ben,john,6500 Professional Fees,1818.65,Consulting invoice ref 1245
+JE01994,2026-07-03,carla,john,6100 Rent,94.6,Monthly rent ref 8263
+JE01995,2026-11-05,ben,john,6200 Utilities,861.21,Utility bill ref 1904
+JE01996,2026-07-20,asha,maria,6200 Utilities,389.9,Utility bill ref 9851
+JE01997,2026-09-28,asha,john,6500 Professional Fees,4100.48,Consulting invoice ref 3060
+JE01998,2026-02-11,carla,maria,6300 Office Supplies,1087.14,Office supplies purchase ref 2616
+JE01999,2026-09-25,carla,maria,6100 Rent,870.15,Monthly rent ref 8982
